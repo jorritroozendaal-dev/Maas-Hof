@@ -1,0 +1,66 @@
+/* More colour within the existing green identity. */
+:root{--cream:#eef4e9;--sage:#c6d9b8;--accent:#d5e4bc;--line:#ccdac2;--leaf-panel:#e1ecda;--warm-panel:#f4ebd5;--forest-edge:#5d8052}
+
+/* Colour is carried by surfaces; the page structure and photographs stay intact. */
+.hero{background:linear-gradient(120deg,#e1ecda 0%,#edf4e7 65%,#f6f9f0 100%);border:1px solid #c6d6bb;border-radius:12px}
+.hero-copy{padding-inline:30px}
+.trust-bar,.concept-notice{background:#dfead5;border-color:#c0d2b4}
+.page-intro,.article-intro{background:var(--leaf-panel);border-color:#b9cdae;border-top:4px solid var(--forest-edge)}
+.site-header{border-bottom:2px solid #b7cbae}
+.desktop-nav>a[aria-current=page],.desktop-nav>.nav-dropdown:has([aria-current])>summary{background:#e6efdf;border-radius:4px;box-shadow:0 0 0 6px #e6efdf}
+.nav-submenu{border-color:#b7cbae}
+.nav-submenu>a:hover,.nav-submenu>a:focus-visible{background:#e4eedb}
+.nav-submenu>a[aria-current=page]{background:#c6d9b8}
+
+/* Green and warm gold distinguish cards without assigning financial meaning. */
+.service-entry-grid>a{background:#e1ecda;border-color:#b9cdae;border-top:4px solid var(--forest-edge)}
+.service-entry-grid>a:nth-child(even){background:var(--warm-panel);border-top-color:#a78949}
+.service-entry-grid>a:hover{background:#d2e2c8}
+.criteria-grid>article{background:#e5eedf;border-left:4px solid var(--forest-edge);border-radius:0 8px 8px 0}
+.criteria-grid>article:nth-child(even){background:var(--warm-panel);border-left-color:#a78949}
+.next-step,.blog-next{background:#d5e4cb;border-color:#aec49f;border-left:5px solid #426d4d}
+
+/* Reading pages and team stories receive clear, contained colour accents. */
+.blog-feature,.blog-sidebar,.blog-takeaway{background:#e1ecda;border-color:#bfd1b4}
+.blog-card{background:#e8f0e1;border-color:#bfd1b4;border-top:4px solid var(--forest-edge)}
+.blog-card:nth-child(3n+2){background:var(--warm-panel);border-top-color:#a78949}
+.blog-card:nth-child(3n){background:#dce9d3}
+.blog-card:hover{background:#d2e2c8}
+.purpose-grid .purpose-card{background:#e5eedc;padding-inline:28px}
+.purpose-grid .purpose-card:nth-child(even){background:var(--warm-panel)}
+.values-list>div{background:#e6efdf;padding:17px;border-radius:6px;border-top:3px solid var(--forest-edge)}
+.values-list>div:nth-child(even){background:var(--warm-panel);border-top-color:#a78949}
+.sustainability-note{background:#dce9d1;border:1px solid #bfd1b2}
+.team-profile .team-story{background:#eaf1e4;padding:28px;border:1px solid #c5d6b9;border-top:4px solid #7c9b68;border-radius:8px}
+.team-profile-reversed .team-story{background:#f5eedc;border-top-color:#a78949}
+
+/* White inputs remain easy to identify against the coloured form panels. */
+.contact-page-form,.intranet-card{background:#e2edd9;border-color:#b9cdae;border-top:4px solid var(--forest-edge)}
+.mortgage-form,.budget-form,.savings-tool{background:#f1f6eb}
+.mortgage-result-panel,.budget-result-panel,.savings-result{background:#d8e8cf}
+.budget-tool-callout{background:#dce9d1;border-color:#b9cdae}
+.content-table thead{background:#bfd3b3}
+.content-table tbody tr:nth-child(even){background:#eef4e7}
+.journey-list details[open],.faq-list details[open]{background:#e4eedc}
+.journey-list summary:hover,.faq-list summary:hover{background:#edf3e7}
+
+/* A strong green mission-and-vision band anchors every footer. */
+.site-footer .brand-promise{background:#16463b;border-color:#16463b}
+.site-footer .brand-promise p:not(.eyebrow){color:#fff}
+.site-footer .brand-promise .eyebrow{color:#dcebcf}
+.site-footer .brand-promise a{color:#f4f8ef}
+.site-footer .brand-promise a:hover{color:#e7d8a4}
+.site-footer .brand-promise a:focus-visible{outline-color:#f4ebd5}
+.site-footer .brand-promise>div+div{border-color:#6a8a72}
+
+@media(max-width:800px){.hero-copy{padding-inline:24px}.team-profile .team-story{padding:24px}.purpose-grid .purpose-card{padding-inline:24px}}
+@media(max-width:500px){.hero-copy{padding-inline:22px}.team-profile .team-story{padding:22px}.values-list>div{padding:15px}.purpose-grid .purpose-card{padding-inline:20px}}
+
+/* Clear control boundaries and focus indicators on both light and dark surfaces. */
+.contact-page-form input,.contact-page-form select,.contact-page-form textarea,.intranet-card input,.budget-money-input,.mortgage-input-wrap,.mortgage-field select{border-color:#65835b}
+:is(a,button,input,select,textarea,summary):focus-visible{outline-color:var(--green)}
+.mortgage-input-wrap:focus-within{outline-color:var(--green)}
+.contact-section :focus-visible,.tools-section :focus-visible,.page-tool-teaser :focus-visible{outline-color:#f4ebd5}
+.text-link:hover{color:#2b5a3e}
+.mortgage-result-panel .mortgage-result-heading>.small-label,.mortgage-result-panel .mortgage-example,.mortgage-result-panel .mortgage-main-result>span,.mortgage-result-panel .mortgage-result-context,.mortgage-result-panel .mortgage-budget-limit,.mortgage-result-panel .mortgage-breakdown span,.mortgage-result-panel .mortgage-chart figcaption,.mortgage-result-panel .mortgage-chart-labels,.mortgage-result-panel .mortgage-schedule caption,.mortgage-result-panel .mortgage-schedule thead th,.savings-result>span{color:var(--green)}
+.contact-page-form .form-note,.contact-page-form .email-fallback,.contact-page-form .optional,.contact-page-form .form-status{color:var(--muted)}
