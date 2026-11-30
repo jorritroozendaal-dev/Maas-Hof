@@ -1,20 +1,33 @@
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const header = await readFile(path.join(root, 'templates/header.html'), 'utf8');
 const footer = await readFile(path.join(root, 'templates/footer.html'), 'utf8');
 const files = (await readdir(path.join(root, 'src/pages'))).filter(p => p.endsWith('.html')).sort();
+const sources = new Map(await Promise.all(files.map(async name => [name, await readFile(path.join(root, 'src/pages', name), 'utf8')])));
+const assets = (await readdir(root)).filter(name => /\.(css|js|mjs)$/.test(name)).sort();
+const assetContents = await Promise.all(assets.map(name => readFile(path.join(root, name))));
+const revision = createHash('sha256').update(header).update(footer);
+for (const source of sources.values()) revision.update(source);
+for (const asset of assetContents) revision.update(asset);
+const version = revision.digest('hex').slice(0, 10);
+const aboutPages = new Set(['over-ons.html', 'voor-wie.html', 'missie-visie-strategie.html', 'duurzaamheidsstrategie.html', 'team.html']);
+const servicePages = new Set(['diensten.html', 'tarieven.html', 'hypotheekadvies.html', 'beleggen.html', 'partners.html', 'werkwijze.html', 'vergelijkingskaart.html']);
 for (const name of files) {
-  const source = await readFile(path.join(root, 'src/pages', name), 'utf8');
-  const navPage = name.startsWith('blog-') ? 'blog.html' : name === 'budgetplanner.html' ? 'rekentools.html' : name;
-  const current = name.startsWith('blog-') || name === 'budgetplanner.html' ? 'true' : 'page';
-  const active = header.replaceAll(`href="${navPage}"`, `href="${navPage}" aria-current="${current}"`);
-  const page = source.replace('{{header}}', active).replace('{{footer}}', footer);
+  const source = sources.get(name);
+  const parent = aboutPages.has(name) ? 'over-ons.html' : servicePages.has(name) ? 'diensten.html' : name.startsWith('blog-') ? 'blog.html' : name === 'budgetplanner.html' ? 'rekentools.html' : null;
+  let active = header.replaceAll(`href="${name}"`, `href="${name}" aria-current="page"`);
+  if (parent && parent !== name) active = active.replaceAll(`href="${parent}"`, `href="${parent}" aria-current="true"`);
+  const page = source.replace('{{header}}', active).replace('{{footer}}', footer)
+    // Refresh local navigation and assets together after a content update.
+    .replace(/(<a\b[^>]*\bhref=")([a-z0-9-]+\.html)(#[^"]*)?(")/g, (_, start, target, hash = '', end) => `${start}${target}?v=${version}${hash}${end}`)
+    .replace(/((?:src|href)=")([a-z0-9-]+\.(?:css|js|mjs))(")/g, (_, start, target, end) => `${start}${target}?v=${version}${end}`);
   if (/\{\{\w+\}\}/.test(page)) throw new Error(`Unresolved template: ${name}`);
   await writeFile(path.join(root, name), page);
 }
 const base = 'https://jorritroozendaal-dev.github.io/Maas-Hof/';
 await writeFile(path.join(root, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + files.filter(name => name !== 'intranet.html').map(name => `  <url><loc>${base}${name === 'index.html' ? '' : name}</loc></url>`).join('\n') + '\n</urlset>\n');
 await writeFile(path.join(root, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${base}sitemap.xml\n`);
-console.log(`Built ${files.length} pages, sitemap and robots.txt.`);
+console.log(`Built ${files.length} pages, sitemap and robots.txt. Version ${version}.`);
