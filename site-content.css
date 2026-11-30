@@ -1,25 +1,25 @@
 /* Shared editorial layout for every page introduction. */
-.page-intro{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:stretch;gap:0;padding:0;margin-block:32px 36px;background:var(--cream);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.page-intro{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:stretch;gap:0;padding:0;margin-block:32px 36px;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .page-intro-copy{min-width:0;padding:clamp(28px,3.6vw,48px);align-self:center}
 .page-intro .eyebrow{font-size:14px!important;line-height:1.7;margin-bottom:18px}
-.page-intro h1{font-size:clamp(38px,4.1vw,56px);line-height:1.14;letter-spacing:-.04em;overflow-wrap:break-word;text-wrap:balance;color:var(--green)}
-.page-intro h1 em,.blog-heading h1 em{color:#3c6a56}
+.page-intro h1{font-size:clamp(38px,4.1vw,56px);line-height:1.14;letter-spacing:-.04em;overflow-wrap:break-word;text-wrap:balance;color:var(--blue)}
+.page-intro h1 em,.blog-heading h1 em{color:#2866b5}
 .page-intro-copy>p:not(.eyebrow){font-size:17px;line-height:1.8;color:var(--muted);margin-top:22px;max-width:650px}
 .page-intro-copy>.inline-actions{gap:18px 26px;margin-top:24px}
 .page-intro-copy>.inline-actions .button{margin:0}
-.intro-media{position:relative;min-width:0;min-height:410px;margin:0;background:var(--sage);isolation:isolate}
+.intro-media{position:relative;min-width:0;min-height:410px;margin:0;background:var(--sky);isolation:isolate}
 .intro-media>img{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;object-position:center}
 .intro-media.intro-planning>img{object-position:center 62%}
 .intro-media.intro-investment>img{object-position:58% center}
-.intro-media:after{content:'';position:absolute;inset:52% 0 0;background:linear-gradient(transparent,rgba(13,44,36,.86));pointer-events:none;z-index:0}
+.intro-media:after{content:'';position:absolute;inset:52% 0 0;background:linear-gradient(transparent,rgba(13,37,76,.86));pointer-events:none;z-index:0}
 .intro-media figcaption{position:absolute;left:28px;right:28px;bottom:25px;color:#fff;font-size:16px;line-height:1.55;z-index:1;max-width:32ch}
 .intro-media figcaption span{display:block;font-family:var(--serif);font-size:27px;line-height:1.25;margin-bottom:8px}
 .intro-team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));min-height:430px}
 .intro-team>img{position:static;height:100%;min-height:430px;object-position:center 24%}
 .intro-team figcaption{max-width:none}
-main p a:not(.button):not(.text-link):not(.tool-external),main li a:not(.button):not(.text-link),.brand-promise a{color:var(--green);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
-main p a:not(.button):hover,main li a:hover,.brand-promise a:hover{color:#426e55;text-decoration-thickness:2px}
-.hero-description a{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+main p a:not(.button):not(.text-link):not(.tool-external),main li a:not(.button):not(.text-link),.brand-promise a{color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+main p a:not(.button):hover,main li a:hover,.brand-promise a:hover{color:#10458f;text-decoration-thickness:2px}
+.hero-description a{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
 .hero h1{font-size:clamp(46px,5.1vw,72px);text-wrap:balance}
 .hero-description{font-size:17px;line-height:1.8;max-width:550px}
 .hero{align-items:stretch}
@@ -36,16 +36,16 @@ main p a:not(.button):hover,main li a:hover,.brand-promise a:hover{color:#426e55
 .intranet-intro-note{margin-top:0!important;margin-bottom:25px!important}
 .blog-heading{padding-block:28px 0;border-bottom:0;margin-bottom:25px}
 .blog-breadcrumb{margin-bottom:24px}
-.article-intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);border:1px solid var(--line);border-radius:10px;background:var(--cream);overflow:hidden}
+.article-intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}
 .article-intro .page-intro-copy{padding:clamp(26px,3.5vw,45px)}
-.blog-heading h1{font-size:clamp(36px,3.6vw,49px);line-height:1.18;letter-spacing:-.035em;text-wrap:balance;color:var(--green)}
+.blog-heading h1{font-size:clamp(36px,3.6vw,49px);line-height:1.18;letter-spacing:-.035em;text-wrap:balance;color:var(--blue)}
 .blog-heading .eyebrow{font-size:14px!important;margin-bottom:18px}
 .blog-heading .blog-lead{font-size:17px;line-height:1.8;margin-top:24px}
 .blog-heading .blog-byline{font-size:14px;margin-top:22px}
 .article-intro .intro-media{min-height:440px}
-.brand-promise{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px 55px;padding:34px 38px;background:var(--cream);border:1px solid var(--line);border-radius:8px;margin-bottom:48px}
+.brand-promise{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px 55px;padding:34px 38px;background:var(--surface);border:1px solid var(--line);border-radius:8px;margin-bottom:48px}
 .brand-promise .eyebrow{font-size:14px;margin-bottom:12px}
-.brand-promise p:not(.eyebrow){font-size:16px;line-height:1.8;color:var(--green)}
+.brand-promise p:not(.eyebrow){font-size:16px;line-height:1.8;color:var(--blue)}
 .brand-promise a{display:inline-block;margin-top:15px;font-size:14px}
 .site-footer{padding-top:45px}
 [id]{scroll-margin-top:24px}
@@ -58,7 +58,7 @@ main p a:not(.button):hover,main li a:hover,.brand-promise a:hover{color:#426e55
 .intro-team.intro-team-four{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr)) auto;min-height:500px;height:100%}
 .intro-team-four>img{min-height:0;height:100%;object-position:center 28%}
 .intro-team-four:after{display:none}
-.intro-team-four figcaption{position:static;grid-column:1/-1;max-width:none;background:var(--green);padding:18px 24px;font-size:14px}
+.intro-team-four figcaption{position:static;grid-column:1/-1;max-width:none;background:var(--blue);padding:18px 24px;font-size:14px}
 .intro-team-four figcaption span{font-size:23px;margin-bottom:5px}
 @media(max-width:800px){.intro-team.intro-team-four{height:480px;min-height:0}.intro-team-four>img{height:100%;min-height:0;object-position:center 25%}}
 @media(max-width:500px){.intro-team.intro-team-four{height:430px}.intro-team-four figcaption{padding:16px 23px}.intro-team-four figcaption span{font-size:22px}}
@@ -66,3 +66,13 @@ main p a:not(.button):hover,main li a:hover,.brand-promise a:hover{color:#426e55
 /* The About introduction uses the full width without a photo column. */
 .page-over-ons .page-intro{grid-template-columns:minmax(0,1fr)}
 .page-over-ons .page-intro-copy>p:not(.eyebrow){max-width:900px}
+
+/* Entrepreneur imagery and blue identity. */
+.hero-photo{object-position:60% center}
+.hero-seal span{font-size:8px;letter-spacing:1.2px}
+.intro-media.intro-business>img{object-position:72% center}
+.intro-media.intro-founders>img{object-position:76% center}
+.intro-media.intro-independent>img{object-position:60% center}
+
+.page-tool-teaser p:not(.eyebrow),.contact-inner>p:not(.eyebrow),.contact-note,.tools-copy>p:not(.eyebrow),.tool-external small{color:var(--sky)}
+.hero-visual:after{background:linear-gradient(transparent,rgba(8,29,65,.78))}

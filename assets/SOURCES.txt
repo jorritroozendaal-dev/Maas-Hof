@@ -30,3 +30,27 @@ Calculator, printed financial charts and magnifying glass on a desk. Reused from
 
 wessel-stolk.jpg
 Original portrait supplied by the user in Adviseurs.zip on 25 November 2026, named Adviseur Wessel.jpeg, for the Wessel Stolk team profile. Copied byte-for-byte without alteration.
+
+
+Entrepreneur-focused imagery selected 30 November 2026 (illustrative stock photos, not Maas & Hof staff, customers, endorsements or testimonials):
+
+independent-professional.jpg
+Vitaly Gariev / Unsplash. Young adult working at a laptop in a home workspace.
+Photo page: https://unsplash.com/photos/man-working-on-a-laptop-at-a-desk-sayAJQXfLSs
+Image: https://images.unsplash.com/photo-1758611971148-891783785fa2?auto=format&fit=max&w=1600&q=85&fm=jpg
+License: https://unsplash.com/license (free Unsplash License, confirmed on the photo page).
+Downloaded as provided by the image service; no local retouching. Layout uses CSS cropping.
+
+business-collaboration.jpg
+Thirdman / Pexels. Young professionals collaborating around a laptop.
+Photo page: https://www.pexels.com/photo/young-business-people-working-and-discussing-in-front-of-a-laptop-inside-an-office-7652186/
+Image: https://images.pexels.com/photos/7652186/pexels-photo-7652186.jpeg?auto=compress&cs=tinysrgb&w=1600
+License: https://www.pexels.com/license/ (free Pexels License).
+Downloaded as provided by the image service; no local retouching. Layout uses CSS cropping.
+
+founders-planning.jpg
+Andrea Piacquadio / Pexels. Two professionals discussing plans at a laptop.
+Photo page: https://www.pexels.com/photo/thoughtful-coworking-women-discussing-project-in-home-office-3831879/
+Image: https://images.pexels.com/photos/3831879/pexels-photo-3831879.jpeg?auto=compress&cs=tinysrgb&w=1600
+License: https://www.pexels.com/license/ (free Pexels License).
+Downloaded as provided by the image service; no local retouching. Layout uses CSS cropping.

@@ -4,7 +4,7 @@ De teksten spreken werkenden van 25 tot 40 jaar direct aan met je/jij. Korte zin
 
 De homepage volgt deze volgorde:
 
-1. Herkenning: “Niet goed geholpen? Wij kijken verder.”
+1. Herkenning en knipoog: “Voorbij de blauwe envelop.”, gevolgd door “Eerder geen passend advies gekregen?”
 2. Reden om te helpen: persoonlijke aandacht en samenhang voor bezoekers die zich eerder onvoldoende geholpen voelden.
 3. Ambities: een huis, onderneming, vermogen en financiële vrijheid.
 4. Beoogde hulp: je verhaal, overzicht, afweging en volgende stap.
