@@ -4,7 +4,7 @@ De teksten spreken werkenden van 25 tot 40 jaar direct aan met je/jij. Korte zin
 
 De homepage volgt deze volgorde:
 
-1. Herkenning: “Niet goed geholpen? Wij kijken verder.”
+1. Openingskop: “Voorbij de blauwe envelop.”, gevolgd door herkenning voor bezoekers die zich eerder onvoldoende geholpen voelden.
 2. Reden om te helpen: persoonlijke aandacht en samenhang voor bezoekers die zich eerder onvoldoende geholpen voelden.
 3. Ambities: een huis, onderneming, vermogen en financiële vrijheid.
 4. Beoogde hulp: je verhaal, overzicht, afweging en volgende stap.
@@ -24,3 +24,7 @@ Bekeken op 30 november 2026:
 - https://www.fisherinvestments.com/nl-nl
 - https://www.fisherinvestments.com/nl-NL/persoonlijk-vermogensbeheer/hoe-wij-u-helpen
 - https://www.fisherinvestments.com/nl-NL/persoonlijk-vermogensbeheer/financiele-doelstellingen
+
+## Aanvulling na terugdraaien van de blauwe vormgeving
+
+De gebruiker wil de openingskop “Voorbij de blauwe envelop.” alsnog gebruiken, met de groene huisstijl en bestaande fotografie. De pagina-introducties zijn iets uitgebreid met concrete vragen en voorbeelden. De vier blogs bevatten aanvullende praktische voorbereiding. Korte zinnen, eigen biografieën, financiële uitgangspunten en nog niet vastgestelde tarieven blijven het uitgangspunt.
