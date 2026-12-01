@@ -12,6 +12,7 @@ De volledige website staat in de hoofdmap van deze repository:
 - `mortgage-tool.mjs` en `mortgage.css`: hypotheekrekentool en bijbehorende vormgeving.
 - `mortgage-math.mjs`: onafhankelijke rekenlogica voor annuïtaire en lineaire hypotheken.
 - `mortgage-income.mjs` en `mortgage-income-data.mjs`: inkomensindicatie met officiële financieringslastpercentages van 2026.
+- `mortgage-maximum.mjs`: vaste uitgangspunten voor Maximaal lenen en de aankoopruimte per energielabel voor 2026.
 - `tests/*.test.mjs`: automatische tests voor de financiële berekeningen en inkomensnormen.
 - `assets/`: lokale fotografie, lettertypen en favicon. Bronnen staan in `assets/SOURCES.txt`.
 
@@ -39,9 +40,9 @@ node --check app.js
 
 ## Hypotheekrekentool
 
-De tool berekent een basisindicatie van de maximale hypotheek op bruto jaarinkomen, bruto maandlasten bij een leningbedrag of een theoretisch leningbedrag bij een zelfgekozen bruto maandbudget. Annuïtair en lineair aflossen worden ondersteund. De uitsplitsing toont rente en aflossing in de eerste maand, de laatste maandlast, totale rente en de jaarlijkse restschuld.
+De tool berekent een indicatie van de maximale hypotheek op bruto jaarinkomen en energielabel, bruto maandlasten bij een leningbedrag of een theoretisch leningbedrag bij een zelfgekozen bruto maandbudget. Maximaal lenen vraagt alleen eigen bruto inkomen, optioneel partnerinkomen en het energielabel. De uitkomst toont het leningbedrag, de bijbehorende bruto maandlast en de vaste uitgangspunten onder “Op basis van:”. In de twee andere standen blijven annuïtair en lineair aflossen, een instelbare rente en looptijd beschikbaar, met een uitsplitsing en jaarlijkse restschuld.
 
-Dit is een rekenvoorbeeld met één leningdeel en een vaste rente voor de hele looptijd. De standaardrente van 4% is een instelbaar voorbeeld en geen renteaanbieding. De stand “Maximaal lenen” gebruikt de officiële financieringslastpercentages van 2026. De andere twee standen toetsen geen leencapaciteit. Een geldverstrekker moet bestendigheid van inkomsten, persoonlijke verplichtingen, woningwaarde en acceptatievoorwaarden apart beoordelen. Bij de budgetmodus wordt voor lineair aflossen de hoogste, eerste maandlast gebruikt. Bedragen worden alleen bij weergave afgerond; het budgetbedrag van de lening wordt naar beneden afgerond op hele euro’s.
+Dit is een rekenvoorbeeld met één leningdeel en een constante rekenrente voor de hele looptijd. Maximaal lenen rekent vast met 4,00%, 10 jaar rentevast en 30 jaar annuïtair aflossen, zonder overige verplichtingen. De 4,00% is een illustratie, geen actuele bankrente of aanbieding; NHG en kortingen zijn niet getoetst. De stand gebruikt de officiële financieringslastpercentages en labelruimte van 2026. Instellingen uit de andere standen beïnvloeden deze vaste berekening niet. Die andere twee standen toetsen geen leencapaciteit. Een geldverstrekker moet bestendigheid van inkomsten, persoonlijke verplichtingen, woningwaarde en acceptatievoorwaarden apart beoordelen. Bij de budgetmodus wordt voor lineair aflossen de hoogste, eerste maandlast gebruikt. Maximaal lenen rondt het totale leningbedrag naar beneden af op hele euro’s en berekent de getoonde maandlast bij precies dat bedrag. De budgetmodus rondt het leningbedrag alleen bij weergave naar beneden af.
 
 De financiële tests worden ook in GitHub Actions uitgevoerd vóór publicatie:
 
@@ -53,13 +54,14 @@ Achtergrondinformatie: [AFM over betaalbaarheid](https://www.afm.nl/nl-nl/consum
 
 ### Inkomensindicatie — normen 2026
 
-- Eigen bruto toetsinkomen en een eventueel meelenend partnerinkomen tellen voor 100% mee. Een uitgeschakeld partnerinkomen wordt genegeerd. Geen inkomen wordt als bestendig gevalideerd door de tool.
+- Eigen bruto toetsinkomen en een eventueel meelenend partnerinkomen tellen voor 100% mee. Een leeg partnerinkomen wordt als nul verwerkt. Geen inkomen wordt als bestendig gevalideerd door de tool. Nul partnerinkomen bewijst geen alleenstaandenstatus.
 - Alleen aanvragers die niet binnen tien jaar de AOW-leeftijd bereiken, volledig aftrekbare rente, één leningdeel en dertig jaar annuïtair aflossen vallen binnen dit model.
 - De financieringslastpercentages komen integraal uit tabel 1 van de [Wijzigingsregeling hypothecair krediet 2026](https://zoek.officielebekendmakingen.nl/stcrt-2025-36471.html) en zijn vergeleken met de [geconsolideerde regeling](https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0032503/2026-01-01_0/xml/BWBR0032503_2026-01-01_0.xml). Er worden geen inkomensmultiples of geïnterpoleerde percentages gebruikt.
 - De lookup gebruikt de hoogste inkomensrij die niet boven het werkelijke gezamenlijke inkomen ligt. Boven €125.000 blijft het percentage uit de laatste tabelrij gelden; het model ondersteunt gezamenlijk maximaal €500.000. Dit sluit aan bij de benaderende MATCH-formule in de oorspronkelijke Nibud-rekenhulp (gespiegeld op [Adviesforum](https://adviesforum.nl/documenten/Bijlage-financieringslastnormen-2026.xlsx)); alle tabelcellen zijn gecontroleerd tegen de primaire overheidspublicatie.
-- Bij minder dan tien jaar rentevast wordt de hoogste van de opgegeven rente en de AFM-toetsrente van 5% voor kwartaal 4 van 2026 gebruikt. De getoonde bruto maandlast rekent vervolgens met de opgegeven voorbeeldrente.
-- De reeds bepaalde bruto toetslast van overige verplichtingen wordt van de maandruimte afgetrokken. Het veld is geen omzetting van gewone DUO-, lease- of BKR-maandbetalingen; zulke verplichtingen vragen een afzonderlijke toets en waar nodig brutering.
-- Extra leenruimte voor alleenstaanden of energielabels wordt niet meegenomen. De berekening bevat geen woningwaardetoets, NHG-beoordeling, pensioenberekening of individuele uitzonderingen. De uitkomst is een basisindicatie op inkomen en geen financieringsaanbod.
+- De publieke inkomensstand gebruikt vast tien jaar rentevast en 4,00% toetsrente. De onderliggende inkomensmodule ondersteunt voor intern gebruik ook kortere rentevaste perioden met de hoogste van de opgegeven rente en de AFM-toetsrente van 5% voor kwartaal 4 van 2026. Die instellingen zijn niet beschikbaar in de eenvoudige interface.
+- De publieke inkomensstand rekent zonder verplichtingen en toont dit expliciet. De onderliggende inkomensmodule kan een reeds bepaalde bruto toetslast van overige verplichtingen aftrekken; zij zet geen gewone DUO-, lease- of BKR-maandbetalingen om. Zulke verplichtingen vragen een afzonderlijke toets en waar nodig brutering.
+- De aankoopruimte uit artikel 4 lid 3 voor het energielabel wordt eenmaal opgeteld: onbekend/E/F/G €0, C/D €5.000, A/B €10.000, A+/A++ €20.000, A+++ €25.000 en A++++ €30.000. De aanvullende ruimte voor een energieprestatiegarantie, alleenstaandenruimte en financiering voor verduurzaming worden niet meegenomen. De labelbedragen zijn gecontroleerd op 1 december 2026 met de officiële wijzigingsregeling en de geconsolideerde regeling.
+- De berekening bevat geen woningwaardetoets, NHG-beoordeling, pensioenberekening of individuele uitzonderingen. De uitkomst is een indicatie op inkomen en label, geen financieringsaanbod.
 - Dit is een vast 2026-model; de versie claimt geen actuele normen voor latere jaren. De pagina toont de normversie bij de uitkomst en een extra melding wanneer het browserjaar afwijkt van 2026.
 
 ## Paginastructuur
