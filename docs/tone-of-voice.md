@@ -4,7 +4,7 @@ De teksten spreken jonge ondernemers van 25 tot 40 jaar direct aan met je/jij. O
 
 De homepage volgt deze volgorde:
 
-1. Openingskop: “Jij onderneemt. Wij kijken financieel vooruit.” De doelgroep staat direct erboven: jonge ondernemers van 25 tot 40 jaar.
+1. Openingskop: “Jij onderneemt. Wij kijken vooruit.” Achter het sterretje erboven staat de slogan “Voor jou. Met jou. Voor later.” De doelgroep blijft benoemd in de verdere pagina-inhoud.
 2. Reden om te helpen: persoonlijke aandacht en samenhang tussen onderneming, privéleven en vermogen.
 3. Ambities: een huis, onderneming, vermogen en financiële vrijheid.
 4. Beoogde hulp: je verhaal, overzicht, afweging en volgende stap.
