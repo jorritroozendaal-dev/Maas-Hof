@@ -1,4 +1,4 @@
-Photographs reused from the supplied Maas & Hof website, https://www.maasenhof.nl/ .
+Original photographs reused from the supplied Maas & Hof website, https://www.maasenhof.nl/ . User-supplied adviser portraits and additional illustrative Pexels photographs are documented separately below.
 
 hero-couple.webp
 https://primary.jwwb.nl/pexels/76/7641858.jpeg?width=1920
@@ -30,3 +30,34 @@ Calculator, printed financial charts and magnifying glass on a desk. Reused from
 
 wessel-stolk.jpg
 Original portrait supplied by the user in Adviseurs.zip on 25 November 2026, named Adviseur Wessel.jpeg, for the Wessel Stolk team profile. Copied byte-for-byte without alteration.
+
+Additional supporting photographs — added 3 December 2026
+All five source pages and the Pexels License were reviewed on 3 December 2026.
+License: https://www.pexels.com/license/
+Illustrative stock photography. Depicted people are not identified as Maas & Hof advisers, partners or clients and do not endorse the company. Printed charts are illustrative, not Maas & Hof investment returns. Houses are illustrative examples, not customer properties or certified results.
+Files are locally hosted WebP renditions delivered by the Pexels CDN at 1200px wide, q=80, without changing the depicted scene. No third-party image requests are made by visitors.
+
+ondernemer-laptop.webp — Mikhail Nilov
+Photo: https://www.pexels.com/photo/man-using-electronics-at-office-work-7989027/
+File: https://images.pexels.com/photos/7989027/pexels-photo-7989027.jpeg?auto=compress&cs=tinysrgb&w=1200&fm=webp&q=80
+Young adult working with a laptop and taking notes. Used alongside the homepage's entrepreneurship section. 1200 × 801.
+
+zelfstandig-werken.webp — Anna Shvets
+Photo: https://www.pexels.com/photo/laptop-freelancer-adult-web-design-12662868/
+File: https://images.pexels.com/photos/12662868/pexels-photo-12662868.jpeg?auto=compress&cs=tinysrgb&w=1200&fm=webp&q=80
+Young woman working at a laptop in a shared workspace. Used on Voor wie. 1200 × 800.
+
+duurzaam-wonen.webp — MARIANNE RIXHON
+Photo: https://www.pexels.com/photo/houses-with-solar-panels-on-roofs-6233727/
+File: https://images.pexels.com/photos/6233727/pexels-photo-6233727.jpeg?auto=compress&cs=tinysrgb&w=1200&fm=webp&q=80
+Residential roofs with solar panels in warm light. Used on sustainability strategy and mortgage advice. No geographic claim is made. 1200 × 800.
+
+financiele-voorbereiding.webp — Kampus Production
+Photo: https://www.pexels.com/photo/a-person-writing-on-a-notebook-6829535/
+File: https://images.pexels.com/photos/6829535/pexels-photo-6829535.jpeg?auto=compress&cs=tinysrgb&w=1200&fm=webp&q=80
+Notes, a laptop and printed financial material. Used on investing to illustrate preparation. Charts are not results, forecasts or an offer. 1200 × 801.
+
+samen-plannen.webp — Anna Tarazevich
+Photo: https://www.pexels.com/photo/close-up-of-a-person-writing-on-a-notebook-4985340/
+File: https://images.pexels.com/photos/4985340/pexels-photo-4985340.jpeg?auto=compress&cs=tinysrgb&w=1200&fm=webp&q=80
+Hands making notes during a conversation beside a laptop. Used to illustrate clear roles and agreements on Partners; no partner relationship is claimed. 1200 × 800.
