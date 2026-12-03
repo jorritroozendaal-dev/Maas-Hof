@@ -18,3 +18,7 @@ De nieuwe foto's zijn WebP-bestanden van 25–90 kB, samen circa 273 kB. Ze hebb
 De tekstinhoud en links in de betrokken blokken blijven gelijk. De homepage-intro met witruimte en fotobijschrift, de vier aangeleverde adviseursportretten en de Over ons-intro zonder portretten blijven behouden. Tarieven, formulieren, berekeningen en intranet veranderen inhoudelijk niet.
 
 De controle omvat beeldbestanden, bronnen, HTML, links, toegankelijkheidsattributen en de bestaande automatische tests. Een visuele browsercontrole is in deze omgeving niet beschikbaar; er wordt geen browser- of gebruikerstest geclaimd.
+
+## Aanvullend blogblok op de homepage
+
+Later op 3 december is op afzonderlijk verzoek een groter blogblok op de homepage toegevoegd. Dat toont drie bestaande lokale foto's bij artikelvoorproefjes. Er zijn daarvoor geen nieuwe beeldbestanden toegevoegd. Zie [opbouw en afbakening](home-blog-preview.md).
