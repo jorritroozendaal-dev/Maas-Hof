@@ -10,7 +10,7 @@ De hoofdnavigatie heeft zes ingangen: Home, Over ons, Producten & Diensten, Reke
 
 De vier persoonlijke verhalen en originele foto's staan op team.html. Oude links naar personen of de missie op over-ons.html worden doorgestuurd; er blijven ook bruikbare ankers beschikbaar zonder JavaScript. Bestaande hypotheek-, spaar- en budgettools en de intranetversleuteling blijven intact.
 
-Tarieven, fondsvergoedingen en partnernamen mogen volgens de gebruiker later worden aangeleverd. Er staan geen verzonnen bedragen, samenwerkingen of fondsdocumenten op de nieuwe pagina's. De Vergelijkingskaart-pagina legt de huidige status uit en biedt geen fictieve PDF-download.
+De gebruiker heeft op 3 december 2026 een financieel plan aangeleverd. De tariefpagina en relevante klantreizen gebruiken nu de voorgenomen bedragen voor 2027: hypotheekadvies € 3.000 per dossier, financiële planning € 450 per opdracht, een afzonderlijke jaarlijkse evaluatie € 350 per opdracht en beleggingsadvies 1,0% per jaar over het belegde vermogen. Btw en definitieve opdrachtvoorwaarden blijven open. Het percentage is een adviesfee, geen huisfonds- of beheertarief. Partnernamen, productkosten en fondsdocumenten zijn nog niet bevestigd. De Vergelijkingskaart-pagina legt de huidige status uit en biedt geen fictieve PDF-download. Zie [bron en afbakening](revenue-model.md).
 
 Bewerk src/pages en templates; `node scripts/build.mjs` genereert de 24 pagina's en de sitemap met 23 openbare pagina's. Een deterministische hash van bronpagina's, templates en runtimebestanden ververst lokale navigatie en CSS/JS samen via een versieparameter. Canonical-URL's en sitemap behouden hun vaste adressen.
 

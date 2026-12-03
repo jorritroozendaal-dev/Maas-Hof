@@ -11,7 +11,7 @@ De homepage volgt deze volgorde:
 
 De tekst over standaardadvies gaat over mogelijke herkenning bij de bezoeker. Er wordt niet beweerd dat alle klanten slecht zijn geholpen, dat andere adviseurs tekortschieten of dat daar onderzoek naar is gedaan.
 
-De onderneming, het privéleven en het vermogen worden in samenhang beschreven. Financiële verantwoordelijkheid, buffer, kosten en risico's blijven onderdeel van de uitleg. De conceptstatus, nog niet vastgestelde tarieven en het niet beschikbare huisfonds blijven duidelijk.
+De onderneming, het privéleven en het vermogen worden in samenhang beschreven. Financiële verantwoordelijkheid, buffer, kosten en risico's blijven onderdeel van de uitleg. De conceptstatus en het niet beschikbare huisfonds blijven duidelijk. De gebruiker heeft een financieel plan aangeleverd met voorgenomen tarieven voor 2027: € 3.000 per hypotheekdossier, € 450 per losse financiële planning, € 350 per afzonderlijke jaarlijkse evaluatie en 1,0% per jaar voor beleggingsadvies. Presenteer die als uitgangspunten uit het plan; btw-behandeling, precieze opdrachtvoorwaarden en afzonderlijke productkosten zijn nog niet vastgesteld. Zie [de bronverwerking](revenue-model.md).
 
 ## Inhoudelijke verdieping
 

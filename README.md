@@ -82,7 +82,7 @@ Bewerk pagina-inhoud in `src/pages/`. De gedeelde navigatie en footer staan in `
 
 Nieuwe dienstenpagina’s: `hypotheekadvies.html` en `beleggen.html`. Privacy is rechtstreeks beschikbaar op `privacy.html`. De ongebruikte service-, contact- en privacydialogs zijn verwijderd; contact verloopt alleen op de contactpagina, via een mailconcept of het kopiëren van het bericht. Er is geen formulierbackend toegevoegd.
 
-Zie [verwerking van de analyse](docs/analysis-implementation.md), [gebruikersonderzoek dat nog uitgevoerd moet worden](docs/usability-testplan.md) en [normbeheer](docs/norm-maintenance.md). Tarieven en onbevestigde bedrijfsgegevens zijn bewust niet verzonnen.
+Zie [verwerking van de analyse](docs/analysis-implementation.md), [gebruikersonderzoek dat nog uitgevoerd moet worden](docs/usability-testplan.md) en [normbeheer](docs/norm-maintenance.md). De voorgenomen tarieven zijn op 3 december 2026 ingevuld uit het door de gebruiker aangeleverde financiële plan voor 2027: hypotheekadvies € 3.000 per dossier, financiële planning € 450, een afzonderlijke jaarlijkse evaluatie € 350 en beleggingsadvies 1,0% per jaar over het belegde vermogen. Btw-behandeling en definitieve opdrachtvoorwaarden blijven open; de adviesfee is geen all-in fondsvergoeding. Zie [de bronverwerking en afbakening](docs/revenue-model.md). Onbevestigde bedrijfsgegevens en partnernamen zijn niet ingevuld.
 
 De build genereert sitemap.xml en robots.txt. Op een GitHub Pages-projectsite staat dat robots-bestand onder het projectpad; de hostbrede robots-URL op `/robots.txt` valt buiten deze repository. De sitemap gebruikt de canonical-URL’s van dit project. Lighthouse en echte gebruikers-/schermlezertests zijn nog niet uitgevoerd.
 
