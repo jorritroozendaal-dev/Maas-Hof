@@ -10,6 +10,7 @@ on:
       - "mortgage-*.mjs"
       - "budget-*.mjs"
       - "intranet*.mjs"
+      - "site-interactions.mjs"
       - "intranet-payload.json"
       - "tests/**"
       - "src/**"

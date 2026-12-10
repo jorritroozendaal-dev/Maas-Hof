@@ -32,3 +32,7 @@ Bekeken op 30 november 2026:
 - https://www.fisherinvestments.com/nl-nl
 - https://www.fisherinvestments.com/nl-NL/persoonlijk-vermogensbeheer/hoe-wij-u-helpen
 - https://www.fisherinvestments.com/nl-NL/persoonlijk-vermogensbeheer/financiele-doelstellingen
+
+## Interactie — 10 december 2026
+
+De homepage heeft na het openingsblok een keuzehulp die bezoekers naar bestaande informatie leidt. Houd de uitkomst bij een route op de website en voorbereidingsvragen; maak er geen persoonlijke financiële beoordeling van. De blogpagina laat bezoekers op onderwerp filteren. De slogan, koppen en bestaande inhoud blijven het vertrekpunt. Zie [interacties en controle](interactions.md).
