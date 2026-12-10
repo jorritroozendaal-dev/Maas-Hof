@@ -22,3 +22,7 @@ De controle omvat beeldbestanden, bronnen, HTML, links, toegankelijkheidsattribu
 ## Aanvullend blogblok op de homepage
 
 Later op 3 december is op afzonderlijk verzoek een groter blogblok op de homepage toegevoegd. Dat toont drie bestaande lokale foto's bij artikelvoorproefjes. Er zijn daarvoor geen nieuwe beeldbestanden toegevoegd. Zie [opbouw en afbakening](home-blog-preview.md).
+
+## Groepsfoto — 10 december 2026
+
+De aangeleverde groepsfoto staat naast het groene introductieblok op Over ons. De foto blijft volledig zichtbaar zonder uitsnede. De eerste introductiealinea’s en de bestaande links blijven in het groene vlak; de twee verdiepende alinea’s staan daaronder over de beschikbare breedte. Alle oorspronkelijke tekst is behouden. Onder 1000px schermbreedte staat de foto onder het groene vlak. De originele PNG uit het zipbestand is zonder bewerking overgenomen. De foto is ook het deelvoorbeeld van deze pagina.

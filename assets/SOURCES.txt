@@ -71,3 +71,7 @@ File: https://images.pexels.com/photos/7654428/pexels-photo-7654428.jpeg?auto=co
 
 Original inline line illustrations — added 10 December 2026
 The connected-life figure on the homepage and the three journey icons on Customer journey are original SVG/CSS illustrations created for this website. They show relationships and navigation, not measured data, financial returns or forecasts. No artwork from MH Capital or Fisher Investments is reused.
+
+Group portrait — added 10 December 2026
+team-maas-hof-groepsfoto.png
+User-supplied group portrait from Professioneel teamportret in kantoor.zip, entry Professioneel teamportret in kantoor.png. 1448 × 1086; 2,385,537 bytes. Copied byte-for-byte without alteration. Used beside the green introduction on Over ons, with the whole image visible and a link to the team profiles. The same image is used for the About page social preview.

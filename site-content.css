@@ -71,6 +71,20 @@ main p a:not(.button):hover,main li a:hover,.brand-promise a:hover{color:#426e55
 .page-over-ons .page-intro{grid-template-columns:minmax(0,1fr)}
 .page-over-ons .page-intro-copy>p:not(.eyebrow){max-width:900px}
 
+/* A whole team photograph beside the green introduction, without cropping people. */
+.page-over-ons .page-intro.about-intro-with-photo{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:center;gap:30px 32px;background:transparent;border:0;border-radius:0;overflow:visible}
+.about-intro-with-photo .page-intro-copy{align-self:stretch;padding:clamp(28px,3vw,40px);background:var(--leaf-panel,#e1ecda);border:1px solid #b9cdae;border-top:4px solid var(--forest-edge,#607f54);border-radius:10px}
+.about-intro-with-photo .page-intro-copy h1{font-size:clamp(36px,3.5vw,47px);line-height:1.16}
+.about-intro-with-photo .page-intro-copy>p:not(.eyebrow){font-size:16px;line-height:1.8;margin-top:22px}
+.about-team-photo{min-width:0;margin:0;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:var(--cream)}
+.about-team-photo>img{display:block;width:100%;height:auto;object-fit:contain}
+.about-team-photo>figcaption{padding:15px 20px;font-size:14px;line-height:1.6}
+.about-team-photo a{display:flex;align-items:center;justify-content:space-between;gap:18px;color:var(--green);text-decoration:underline;text-underline-offset:4px;min-height:32px}
+.about-intro-details{grid-column:1/-1;max-width:1000px}
+.about-intro-details>p{font-size:16px;line-height:1.85;color:var(--muted);margin:0}
+.about-intro-details>p+p{margin-top:20px}
+@media(max-width:1000px){.page-over-ons .page-intro.about-intro-with-photo{grid-template-columns:minmax(0,1fr);gap:24px}.about-intro-with-photo .page-intro-copy h1{font-size:clamp(36px,5vw,47px)}.about-team-photo{width:100%;max-width:760px;justify-self:center}.about-intro-details{margin-top:2px}}
+
 /* One supporting photo beside an existing story, without adding extra panels. */
 .service-entry-grid .service-visual-card>img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;margin-bottom:24px}
 .visual-story{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(28px,5vw,68px);align-items:center}
