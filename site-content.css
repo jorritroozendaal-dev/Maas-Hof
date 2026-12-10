@@ -78,8 +78,12 @@ main p a:not(.button):hover,main li a:hover,.brand-promise a:hover{color:#426e55
 .about-intro-with-photo .page-intro-copy>p:not(.eyebrow){font-size:16px;line-height:1.8;margin-top:22px}
 .about-team-photo{min-width:0;margin:0;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:var(--cream)}
 .about-team-photo>img{display:block;width:100%;height:auto;object-fit:contain}
-.about-team-photo>figcaption{padding:15px 20px;font-size:14px;line-height:1.6}
-.about-team-photo a{display:flex;align-items:center;justify-content:space-between;gap:18px;color:var(--green);text-decoration:underline;text-underline-offset:4px;min-height:32px}
+.about-team-photo>figcaption{padding:20px;font-size:14px;line-height:1.6}
+.about-team-photo .about-team-cta{display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%;min-height:64px;padding:14px 20px;background:#16463b;color:#fff;border:1px solid #16463b;border-radius:12px;font-size:16px;font-weight:600;line-height:1.5;text-decoration:none;box-shadow:0 3px 10px #16463b1a;transition:background .18s,box-shadow .18s,transform .18s}
+.about-team-cta .about-team-cta-arrow{display:grid;place-items:center;flex-shrink:0;width:34px;height:34px;border:1px solid #ffffff66;border-radius:50%;background:#ffffff14;font-size:20px;font-weight:400;line-height:1}
+.about-team-photo .about-team-cta:hover{background:#0f362d;border-color:#0f362d;color:#fff;box-shadow:0 7px 18px #16463b30;transform:translateY(-2px)}
+.about-team-photo .about-team-cta:focus-visible{outline:3px solid #9b731c;outline-offset:4px}
+.about-team-photo .about-team-cta:active{transform:translateY(0);box-shadow:0 2px 6px #16463b26}
 .about-intro-details{grid-column:1/-1;max-width:1000px}
 .about-intro-details>p{font-size:16px;line-height:1.85;color:var(--muted);margin:0}
 .about-intro-details>p+p{margin-top:20px}
