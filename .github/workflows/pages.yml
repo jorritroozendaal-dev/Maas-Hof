@@ -11,6 +11,7 @@ on:
       - "budget-*.mjs"
       - "intranet*.mjs"
       - "site-interactions.mjs"
+      - "chat-assistant.mjs"
       - "intranet-payload.json"
       - "tests/**"
       - "src/**"

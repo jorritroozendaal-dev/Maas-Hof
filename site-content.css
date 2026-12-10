@@ -72,6 +72,7 @@ main p a:not(.button):hover,main li a:hover,.brand-promise a:hover{color:#426e55
 .page-over-ons .page-intro-copy>p:not(.eyebrow){max-width:900px}
 
 /* One supporting photo beside an existing story, without adding extra panels. */
+.service-entry-grid .service-visual-card>img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;margin-bottom:24px}
 .visual-story{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(28px,5vw,68px);align-items:center}
 .visual-story-copy{min-width:0}
 .visual-story-copy h2{font-size:clamp(30px,3.2vw,42px);line-height:1.2;margin-bottom:22px}
