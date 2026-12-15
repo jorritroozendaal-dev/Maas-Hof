@@ -4,7 +4,7 @@
 /* Colour is carried by surfaces; the page structure and photographs stay intact. */
 .hero{background:linear-gradient(120deg,#e1ecda 0%,#edf4e7 65%,#f6f9f0 100%);border:1px solid #c6d6bb;border-radius:12px}
 .hero-copy{padding-inline:30px}
-.trust-bar,.concept-notice{background:#dfead5;border-color:#c0d2b4}
+.trust-bar,.service-notice{background:#dfead5;border-color:#c0d2b4}
 .page-intro,.article-intro{background:var(--leaf-panel);border-color:#b9cdae;border-top:4px solid var(--forest-edge)}
 .site-header{border-bottom:2px solid #b7cbae}
 .desktop-nav>a[aria-current=page],.desktop-nav>.nav-dropdown:has([aria-current])>summary{background:#e6efdf;border-radius:4px;box-shadow:0 0 0 6px #e6efdf}

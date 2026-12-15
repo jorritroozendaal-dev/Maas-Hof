@@ -33,20 +33,3 @@ test('shared script initializes every page without removed dialogs or absent con
     if(page==='rekentools.html')assert.match(app.elements['#monthly-amount'].textContent,/417/);
   }
 });
-test('mail opens an encoded draft, never claims a delivered request',async()=>{
-  const app=load('contact.html');await app.form.fire('submit');
-  const url=new URL(app.clicked());
-  assert.equal(url.protocol,'mailto:');assert.equal(url.pathname,'Contact@maasenhof.nl');
-  assert.match(url.searchParams.get('body'),/Zoë & Sam/);
-  assert.match(url.searchParams.get('body'),/€ 300.000/);
-  assert.match(app.elements['#form-status'].textContent,/nog niet verzonden/);
-});
-test('copy alternative preserves message and has a usable fallback when clipboard access fails',async()=>{
-  const app=load('contact.html');await app.elements['#copy-message'].fire('click');
-  assert.match(app.clipboard(),/Zoë & Sam/);assert.equal(app.clicked(),undefined);
-  assert.match(app.elements['#form-status'].textContent,/nog niet verzonden/);
-  const fallback=load('contact.html',true);await fallback.elements['#copy-message'].fire('click');
-  assert.equal(fallback.elements['#copy-fallback-field'].hidden,false);
-  assert.match(fallback.elements['#copy-fallback'].value,/€ 300.000/);
-  assert.equal(fallback.elements['#copy-fallback'].selected,true);
-});

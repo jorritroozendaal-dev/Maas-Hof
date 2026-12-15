@@ -1,3 +1,7 @@
+## Actuele kantoorstatus en dienstverlening
+
+Maas & Hof is volgens de laatste gebruikersinstructie een echt financieel advieskantoor. Beschrijf de dienstverlening en tarieven als actueel. De vroegere concept- en 2027-teksten zijn vervallen. Financiële planning is geen afzonderlijke aangeboden dienst. De actuele tarieven en afbakening staan in [het verdienmodel](revenue-model.md). Verzin geen registratie- of vergunningnummers, partnernamen of btw-behandeling.
+
 # Tekststijl — 3 december 2026
 
 De teksten spreken jonge ondernemers van 25 tot 40 jaar direct aan met je/jij. Ook starters, doorstromers en andere werkenden kunnen zich in de beschreven situaties herkennen. Gebruik korte zinnen, concrete woorden en één hoofdgedachte per alinea. Koppen noemen een herkenbare vraag of ambitie; knoppen benoemen de volgende stap.
@@ -11,7 +15,7 @@ De homepage volgt deze volgorde:
 
 De tekst over standaardadvies gaat over mogelijke herkenning bij de bezoeker. Er wordt niet beweerd dat alle klanten slecht zijn geholpen, dat andere adviseurs tekortschieten of dat daar onderzoek naar is gedaan.
 
-De onderneming, het privéleven en het vermogen worden in samenhang beschreven. Financiële verantwoordelijkheid, buffer, kosten en risico's blijven onderdeel van de uitleg. De conceptstatus en het niet beschikbare huisfonds blijven duidelijk. De gebruiker heeft een financieel plan aangeleverd met voorgenomen tarieven voor 2027: € 3.000 per hypotheekdossier, € 450 per losse financiële planning, € 350 per afzonderlijke jaarlijkse evaluatie en 1,0% per jaar voor beleggingsadvies. Presenteer die als uitgangspunten uit het plan; btw-behandeling, precieze opdrachtvoorwaarden en afzonderlijke productkosten zijn nog niet vastgesteld. Zie [de bronverwerking](revenue-model.md).
+De onderneming, het privéleven en het vermogen worden in samenhang beschreven. Financiële verantwoordelijkheid, buffer, kosten en risico’s blijven onderdeel van de uitleg. Gebruik de actuele tarieven: € 3.000 per hypotheekdossier, € 350 voor een afzonderlijke jaarlijkse evaluatie en 1,0% per jaar over het belegde vermogen voor beleggingsadvies. Zie [het actuele verdienmodel](revenue-model.md).
 
 ## Inhoudelijke verdieping
 

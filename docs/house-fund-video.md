@@ -1,6 +1,6 @@
 # Toelichting op het Groen & Roozendaal fonds
 
-De gebruiker leverde https://youtu.be/2hp6CY_dW5c aan om de video onder het huisfonds op Beleggen te plaatsen. De video wordt ongewijzigd ingesloten; er zijn geen inhoudelijke uitspraken over rendement, kosten, vergunningen of beschikbaarheid uit de video afgeleid. De bestaande fondsstatus blijft behouden.
+De gebruiker leverde https://youtu.be/2hp6CY_dW5c aan om de video onder het huisfonds op Beleggen te plaatsen. De video wordt ongewijzigd ingesloten; er zijn geen inhoudelijke uitspraken over rendement, kosten, vergunningen of beschikbaarheid uit de video afgeleid. De kantoor- en fondsteksten volgen de actuele gebruikersinstructie: Maas & Hof is een echt advieskantoor. Er worden geen productvoorwaarden, vergunningen of rendementen verzonnen.
 
 De sectie `#huisfonds-toelichting` volgt direct op `#huisfonds`. De titel en introductie identificeren de video als toelichting op het Groen & Roozendaal fonds, het huisfonds van Maas & Hof. De voorbeeldweergave is een lokale vormgeving in de huisstijl, geen nagemaakte videoframe of grafiek met prestaties.
 

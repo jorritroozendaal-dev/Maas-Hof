@@ -1,114 +1,401 @@
 // Local, curated website answers. No remote model, storage or message delivery.
 const answers = {
-  welcome: {
-    text: ['Hoi! Ik ben de automatische websitehulp van Maas & Hof. Ik help je informatie te vinden over ondernemen, hypotheken, beleggen en kosten. Kies een onderwerp of stel een algemene vraag.'],
-    links: [],
+  "welcome": {
+    "text": [
+      "Hoi! Ik ben de automatische websitehulp van Maas & Hof. Ik help je bij vragen over onze diensten, tarieven, het huisfonds, de rekentools en het aanvragen van een kennismaking."
+    ],
+    "links": []
   },
-  contact: {
-    text: ['Een eerste kennismaking is gratis en vrijblijvend. Vertel welke keuze je wilt bespreken. Op de contactpagina kun je zelf een e-mail opstellen of de contactgegevens bekijken. De website verstuurt geen bericht voor je.', 'Telefonisch contact: 06 4913 4208. Vermelde contacturen: maandag tot en met vrijdag, 09.00–17.30 uur.'],
-    links: [['contact.html#contactformulier', 'Naar kennismaken en contact']],
+  "contact": {
+    "text": [
+      "Je kunt ons bereiken via 06 4913 4208 of Contact@maasenhof.nl. Onze contacturen zijn maandag tot en met vrijdag van 09.00 tot 17.30 uur.",
+      "Een eerste kennismaking is gratis en vrijblijvend. Via de contactpagina kun je een vraag stellen of een kennismaking met voorkeursdatum en -tijd aanvragen."
+    ],
+    "links": [
+      [
+        "contact.html#contactformulier",
+        "Naar contact en kennismaken"
+      ]
+    ]
   },
-  costs: {
-    text: ['Een eerste kennismaking is gratis en vrijblijvend. Het financieel plan voor de start in 2027 noemt € 3.000 per hypotheekdossier, € 450 voor een losse financiële planning en € 350 voor een afzonderlijke jaarlijkse evaluatie.', 'Voor doorlopend beleggingsadvies is het uitgangspunt 1,0% per jaar over het belegde vermogen, geen percentage van de winst. Btw, de precieze opdrachtvoorwaarden en afzonderlijke productkosten moeten nog worden vastgesteld. Dit zijn voorgenomen tarieven, geen actuele offerte.'],
-    links: [['tarieven.html#verdienmodel', 'Bekijk tarieven en verdienmodel'], ['contact.html', 'Bespreek je vraag over kosten']],
+  "booking": {
+    "text": [
+      "Vraag een gratis kennismaking aan op de contactpagina. Kies je voorkeursdatum en -tijd en vertel kort waarover je wilt spreken. Het gekozen moment is een aanvraag: wij nemen contact op om de afspraak te bevestigen. Wil je iets wijzigen of afzeggen, neem dan contact met ons op."
+    ],
+    "links": [
+      [
+        "contact.html#contactformulier",
+        "Kies een voorkeursmoment"
+      ],
+      [
+        "contact.html",
+        "Bekijk onze contactgegevens"
+      ]
+    ]
   },
-  mortgage: {
-    text: ['Als ondernemer kan je inkomen wisselen. Een losse jaaromzet is daarom geen bedrag dat je zomaar als persoonlijk toetsinkomen kunt gebruiken. Bij een hypotheek moeten onder meer je inkomenshistorie, verplichtingen, eigen geld en de voorwaarden van de geldverstrekker worden beoordeeld.', 'Begin met een indicatie en je maandbudget. Wat je maximaal kunt lenen, is niet automatisch wat prettig of verantwoord is om te besteden.'],
-    links: [['hypotheekadvies.html', 'Bekijk onze hypotheekaanpak'], ['rekentools.html#hypotheek-berekenen', 'Bereken een eerste indicatie']],
+  "services": {
+    "text": [
+      "Maas & Hof helpt je met hypotheekadvies, doorlopend beleggingsadvies en een afzonderlijke jaarlijkse financiële evaluatie. We verbinden je onderneming, privéleven, woning en vermogen. We richten ons in het bijzonder op jonge ondernemers van 25 tot 40 jaar. Een eerste kennismaking is gratis."
+    ],
+    "links": [
+      [
+        "diensten.html",
+        "Bekijk onze dienstverlening"
+      ],
+      [
+        "tarieven.html",
+        "Bekijk onze tarieven"
+      ]
+    ]
   },
-  entrepreneur: {
-    text: ['We richten ons in het bijzonder op jonge ondernemers van 25 tot 40 jaar. Je onderneming, privéleven en vermogen beïnvloeden elkaar. We willen je inkomen, vaste lasten, buffer en plannen in samenhang bekijken, zodat keuzes bij je leven passen en financieel verantwoord blijven.', 'Maas & Hof is een adviesconcept in ontwikkeling. Lees hoe we de begeleiding willen opbouwen.'],
-    links: [['voor-wie.html', 'Herken jouw situatie'], ['werkwijze.html', 'Bekijk onze beoogde aanpak']],
+  "costs": {
+    "text": [
+      "Kennismaken is gratis. Hypotheekadvies kost € 3.000 per dossier. Een afzonderlijke jaarlijkse financiële evaluatie kost € 350 per opdracht.",
+      "Doorlopend beleggingsadvies kost 1,0% per jaar over het belegde vermogen, geen percentage van je winst. We maken vooraf afspraken over de werkzaamheden, de totaalprijs, eventuele btw en afzonderlijke productkosten."
+    ],
+    "links": [
+      [
+        "tarieven.html#tarieven",
+        "Bekijk onze tarieven"
+      ],
+      [
+        "tarieven.html#verdienmodel",
+        "Zo verdienen wij aan ons advies"
+      ]
+    ]
   },
-  whole: {
-    text: ['Een investering in je bedrijf, een huis kopen en geld voor later opbouwen horen bij hetzelfde financiële overzicht. Geld dat je in je onderneming nodig hebt, wil je niet onbedoeld vastleggen in een woning of beleggingen. Begin daarom bij je doelen, verplichtingen en de buffer die beschikbaar moet blijven.'],
-    links: [['diensten.html', 'Bekijk wonen en vermogen'], ['werkwijze.html', 'Zo willen we meedenken']],
+  "evaluation": {
+    "text": [
+      "Een afzonderlijke jaarlijkse financiële evaluatie kost € 350 per opdracht. We bekijken veranderingen in je inkomen, uitgaven, gezin en vermogen en bespreken of je keuzes nog passen. Periodieke evaluaties binnen doorlopend beleggingsadvies vallen onder de jaarlijkse adviesfee. Hetzelfde werk rekenen we niet dubbel."
+    ],
+    "links": [
+      [
+        "tarieven.html#jaarlijkse-evaluatie",
+        "Lees over de jaarlijkse evaluatie"
+      ],
+      [
+        "contact.html#contactformulier",
+        "Vraag een gesprek aan"
+      ]
+    ]
   },
-  investment: {
-    text: ['Begin bij je doel, wanneer je het geld nodig hebt en welk verlies je kunt dragen. Beleggen brengt risico’s mee: je kunt een deel van je inleg verliezen. Geld voor je buffer of uitgaven op korte termijn vraagt om een andere afweging.', 'Ons beoogde model is beleggingsadvies. Je neemt en voert de beslissingen zelf uit; Maas & Hof beheert je portefeuille niet zelfstandig.'],
-    links: [['beleggen.html#vermogen-aanpak', 'Lees over beleggen en vermogen'], ['blog-sparen-of-beleggen.html', 'Sparen of beleggen: de afweging']],
+  "mortgage": {
+    "text": [
+      "Als ondernemer kan je inkomen wisselen. Jaaromzet is daarom niet hetzelfde als persoonlijk toetsinkomen. Voor een hypotheek worden onder meer je inkomenshistorie, verplichtingen, eigen geld en de voorwaarden van de geldverstrekker beoordeeld.",
+      "Begin met een indicatie en je maandbudget. Wat je maximaal kunt lenen, is niet automatisch wat prettig of verantwoord is om te besteden."
+    ],
+    "links": [
+      [
+        "hypotheekadvies.html",
+        "Bekijk ons hypotheekadvies"
+      ],
+      [
+        "rekentools.html#hypotheek-berekenen",
+        "Bereken een eerste indicatie"
+      ]
+    ]
   },
-  fund: {
-    text: ['Het Groen & Roozendaal fonds is het huisfonds van Maas & Hof en is in ontwikkeling. Er is nog geen fondsaanbod waarop je via deze website kunt inschrijven. Productvoorwaarden, fondsdocumentatie en afzonderlijke productkosten zijn niet vastgesteld. De voorgenomen adviesfee is geen all-in fondstarief.'],
-    links: [['beleggen.html#huisfonds', 'Bekijk het Groen & Roozendaal fonds'], ['tarieven.html', 'Lees over het verdienmodel']],
+  "entrepreneur": {
+    "text": [
+      "We hebben bijzondere aandacht voor jonge ondernemers van 25 tot 40 jaar. Je onderneming, privéleven en vermogen beïnvloeden elkaar. We brengen je inkomen, vaste lasten, buffer en plannen in samenhang in beeld, zodat keuzes passen bij je leven en financieel verantwoord blijven."
+    ],
+    "links": [
+      [
+        "voor-wie.html",
+        "Herken jouw situatie"
+      ],
+      [
+        "werkwijze.html",
+        "Bekijk onze aanpak"
+      ]
+    ]
   },
-  tools: {
-    text: ['Je kunt een hypotheekindicatie en bruto maandlasten bekijken, werken aan een spaardoel of je eigen maandbudget invullen. De tools rekenen lokaal in je browser. Ze geven inzicht en indicaties, geen persoonlijk advies of toezegging van een geldverstrekker.'],
-    links: [['rekentools.html', 'Bekijk de rekentools'], ['budgetplanner.html#budgetplanner', 'Vul je maandbudget in']],
+  "whole": {
+    "text": [
+      "Een investering in je bedrijf, een huis kopen en geld voor later opbouwen horen bij hetzelfde financiële overzicht. Geld dat je in je onderneming nodig hebt, wil je niet onbedoeld vastleggen in een woning of beleggingen. Begin daarom bij je doelen, verplichtingen en de buffer die beschikbaar moet blijven."
+    ],
+    "links": [
+      [
+        "diensten.html",
+        "Bekijk wonen en vermogen"
+      ],
+      [
+        "werkwijze.html",
+        "Zo denken we mee"
+      ]
+    ]
   },
-  budget: {
-    text: ['In de budgetplanner vul je netto inkomsten en uitgaven in, zoals wonen, gas, water, licht, boodschappen en vervoer. Neem ook reserveringen voor onderhoud en onregelmatige uitgaven mee. Zo zie je welke ruimte overblijft. De invoer blijft in je browser en wordt niet naar ons verstuurd.'],
-    links: [['budgetplanner.html#budgetplanner', 'Open de budgetplanner'], ['hypotheekadvies.html', 'Bekijk de samenhang met wonen']],
+  "investment": {
+    "text": [
+      "Begin bij je doel, wanneer je het geld nodig hebt en welk verlies je kunt dragen. Beleggen brengt risico’s mee: je kunt een deel van je inleg verliezen. Geld voor je buffer of uitgaven op korte termijn vraagt om een andere afweging.",
+      "Bij ons beleggingsadvies neem en voer je de beslissingen zelf uit. Wij beslissen niet zelfstandig over aan- en verkopen in jouw portefeuille."
+    ],
+    "links": [
+      [
+        "beleggen.html#vermogen-aanpak",
+        "Lees over beleggen en vermogen"
+      ],
+      [
+        "blog-sparen-of-beleggen.html",
+        "Sparen of beleggen: de afweging"
+      ]
+    ]
   },
-  calculation: {
-    text: ['Ik reken hier niet met persoonlijke bedragen en kan niet beoordelen hoeveel jij verantwoord kunt lenen of beleggen. Gebruik voor een eerste berekening de rekentools. Een adviseur moet de uitkomst daarna beoordelen in de context van je volledige situatie. Deel hier geen inkomensgegevens, rekeningnummers of documenten.'],
-    links: [['rekentools.html#hypotheek-berekenen', 'Naar de hypotheekindicatie'], ['contact.html', 'Bespreek je persoonlijke vraag']],
+  "fund": {
+    "text": [
+      "Het Groen & Roozendaal fonds is het huisfonds van Maas & Hof. Op de beleggingspagina vind je informatie en een toelichtingsvideo. Bespreek het beleggingsbeleid, de kosten, risico’s en uitstapvoorwaarden in een persoonlijk gesprek. Je sluit via deze website geen belegging af. De adviesfee van 1,0% is geen all-in fonds- of beheertarief."
+    ],
+    "links": [
+      [
+        "beleggen.html#huisfonds",
+        "Lees over het Groen & Roozendaal fonds"
+      ],
+      [
+        "beleggen.html#huisfonds-toelichting",
+        "Bekijk de toelichtingsvideo"
+      ]
+    ]
   },
-  rates: {
-    text: ['Ik geef geen actuele rentetarieven of hypotheekoffertes. De hypotheektool gebruikt vaste rekenuitgangspunten die bij de uitkomst onder “Op basis van” staan. Je werkelijke rente en leenruimte hangen onder meer af van je situatie, de woning en de geldverstrekker.'],
-    links: [['rekentools.html#hypotheek-berekenen', 'Bekijk de tool en uitgangspunten'], ['contact.html', 'Stel je vraag over een hypotheek']],
+  "preparation": {
+    "text": [
+      "Een eerste gesprek begint bij je vraag, wensen en toekomstplannen. Noteer globaal je inkomsten, vaste lasten en gewenste buffer. Onderneem je, benoem dan ook hoe je bedrijf en privésituatie samenhangen. Een compleet dossier is nog niet nodig. Verstuur geen identiteitsbewijzen, rekeningnummers of financiële documenten via het openbare formulier of deze chat."
+    ],
+    "links": [
+      [
+        "werkwijze.html#samen-vooruit",
+        "Bereid je kennismaking voor"
+      ],
+      [
+        "contact.html#contactformulier",
+        "Vraag een kennismaking aan"
+      ]
+    ]
   },
-  sustainability: {
-    text: ['Bij wonen willen we kijken naar energiezuinigheid, kosten en betaalbaarheid. Bij beleggen gaat het om je duurzame voorkeuren én om risico, spreiding en kosten. Een duurzaam label is geen garantie op rendement of een passend product.'],
-    links: [['duurzaamheidsstrategie.html', 'Lees onze duurzaamheidsstrategie']],
+  "partners": {
+    "text": [
+      "Bij een woning of belegging kunnen ook andere partijen betrokken zijn, zoals een geldverstrekker, taxateur, notaris of bewaarpartij. We bespreken wie wat doet en welke kosten apart gelden. Een verwijzing vervangt geen duidelijke opdracht- en prijsafspraken."
+    ],
+    "links": [
+      [
+        "partners.html",
+        "Lees over rollen en samenwerking"
+      ],
+      [
+        "tarieven.html#aanvullende-kosten",
+        "Bekijk aanvullende kosten"
+      ]
+    ]
   },
-  team: {
-    text: ['Jorrit Roozendaal, Megan Breumelhof, Lars Groen en Wessel Stolk vormen het team achter Maas & Hof. Op de teampagina lees je ieders persoonlijke verhaal en kijk op financieel advies.'],
-    links: [['team.html#ons-team', 'Maak kennis met het team']],
+  "tools": {
+    "text": [
+      "Je kunt een hypotheekindicatie en bruto maandlasten bekijken, werken aan een spaardoel of je eigen maandbudget invullen. De tools rekenen lokaal in je browser. Ze geven inzicht en indicaties, geen persoonlijk advies of toezegging van een geldverstrekker."
+    ],
+    "links": [
+      [
+        "rekentools.html",
+        "Bekijk de rekentools"
+      ],
+      [
+        "budgetplanner.html#budgetplanner",
+        "Vul je maandbudget in"
+      ]
+    ]
   },
-  mission: {
-    text: ['Voor jou. Met jou. Voor later. We willen je helpen vandaag financiële keuzes te maken die bijdragen aan de vrijheid en toekomst die jij morgen wilt. Jouw leven, financiële ruimte en ambities geven richting; we willen kosten, risico’s en mogelijkheden begrijpelijk maken.'],
-    links: [['missie-visie-strategie.html#onze-overtuiging', 'Lees onze missie en visie']],
+  "budget": {
+    "text": [
+      "In de budgetplanner vul je netto inkomsten en uitgaven in, zoals wonen, gas, water, licht, boodschappen en vervoer. Neem ook reserveringen voor onderhoud en onregelmatige uitgaven mee. Zo zie je welke ruimte overblijft. De invoer blijft in je browser en wordt niet naar ons verstuurd."
+    ],
+    "links": [
+      [
+        "budgetplanner.html#budgetplanner",
+        "Open de budgetplanner"
+      ],
+      [
+        "hypotheekadvies.html",
+        "Bekijk de samenhang met wonen"
+      ]
+    ]
   },
-  journey: {
-    text: ['Begin met oriënteren en een gratis kennismaking. Voor een eventuele betaalde vervolgstap moeten de opdracht, werkzaamheden en kosten duidelijk zijn. De customer journey laat per fase zien wat jij kunt voorbereiden, welke hulp beoogd is en welke afspraken nodig zijn. Betaalde dienstverlening is nog in ontwikkeling.'],
-    links: [['werkwijze.html', 'Bekijk de customer journey']],
+  "calculation": {
+    "text": [
+      "Ik reken hier niet met persoonlijke bedragen en kan niet beoordelen hoeveel jij verantwoord kunt lenen of beleggen. Gebruik voor een eerste berekening de rekentools. Een adviseur beoordeelt de uitkomst in de context van je volledige situatie. Deel hier geen inkomensgegevens, rekeningnummers of documenten."
+    ],
+    "links": [
+      [
+        "rekentools.html#hypotheek-berekenen",
+        "Naar de hypotheekindicatie"
+      ],
+      [
+        "contact.html#contactformulier",
+        "Bespreek je persoonlijke vraag"
+      ]
+    ]
   },
-  status: {
-    text: ['Maas & Hof is een financieel adviesconcept in ontwikkeling. Deze website bevestigt geen operationeel gereguleerd adviesbedrijf. Bedrijfsregistraties en een eventuele vergunning of aansluiting zijn niet als aanwezig bevestigd. Ook de eigen Vergelijkingskaart is nog niet beschikbaar.'],
-    links: [['over-ons.html#bedrijfsinformatie', 'Bekijk de status en bedrijfsinformatie'], ['vergelijkingskaart.html', 'Lees over de Vergelijkingskaart']],
+  "rates": {
+    "text": [
+      "Ik geef geen actuele rentetarieven of hypotheekoffertes. De hypotheektool gebruikt vaste rekenuitgangspunten die bij de uitkomst onder “Op basis van” staan. Je werkelijke rente en leenruimte hangen onder meer af van je situatie, de woning en de geldverstrekker."
+    ],
+    "links": [
+      [
+        "rekentools.html#hypotheek-berekenen",
+        "Bekijk de tool en uitgangspunten"
+      ],
+      [
+        "contact.html",
+        "Stel je vraag over een hypotheek"
+      ]
+    ]
   },
-  privacy: {
-    text: ['Deze chat zoekt in vooraf geschreven websiteantwoorden. Je tekst blijft tijdelijk op deze pagina: er is geen verzending, opslag of koppeling met een externe AI-dienst. “Wis gesprek” of de pagina verlaten maakt de chat leeg. Deel geen wachtwoorden, BSN, rekeningnummers of financiële documenten. Voor het intranet kan ik geen toegang geven.'],
-    links: [['privacy.html#privacy-chat', 'Lees hoe de chat met gegevens omgaat'], ['contact.html', 'Naar contact']],
+  "sustainability": {
+    "text": [
+      "Bij wonen kijken we naar energiezuinigheid, kosten en betaalbaarheid. Bij beleggen gaat het om je duurzame voorkeuren én om risico, spreiding en kosten. Een duurzaam label is geen garantie op rendement of een passend product."
+    ],
+    "links": [
+      [
+        "duurzaamheidsstrategie.html",
+        "Lees onze duurzaamheidsstrategie"
+      ]
+    ]
   },
-  advice: {
-    text: ['Ik kan geen persoonlijk beleggings-, hypotheek- of belastingadvies geven en geen rendement garanderen. Wat past, hangt af van je volledige situatie, doelen, buffer en risico’s. Bespreek een persoonlijke keuze met een bevoegde adviseur. Deze website biedt algemene informatie.'],
-    links: [['contact.html', 'Bespreek welke hulp je zoekt'], ['beleggen.html#vermogen-aanpak', 'Lees eerst over doelen en risico']],
+  "team": {
+    "text": [
+      "Jorrit Roozendaal, Megan Breumelhof, Lars Groen en Wessel Stolk vormen het team achter Maas & Hof. Op de teampagina lees je ieders persoonlijke verhaal en kijk op financieel advies."
+    ],
+    "links": [
+      [
+        "team.html#ons-team",
+        "Maak kennis met het team"
+      ]
+    ]
   },
-  blog: {
-    text: ['Onze blogs geven algemene uitleg over je eerste huis, samen kopen, sparen of beleggen en duurzaam wonen. Je kunt op de blogpagina op onderwerp filteren. De artikelen helpen je vragen te formuleren; ze vervangen geen persoonlijk advies.'],
-    links: [['blog.html', 'Ontdek de blogs']],
+  "mission": {
+    "text": [
+      "Voor jou. Met jou. Voor later. We helpen je vandaag financiële keuzes te maken die bijdragen aan de vrijheid en toekomst die jij morgen wilt. Jouw leven, financiële ruimte en ambities geven richting; we maken kosten, risico’s en mogelijkheden begrijpelijk."
+    ],
+    "links": [
+      [
+        "missie-visie-strategie.html#onze-overtuiging",
+        "Lees onze missie en visie"
+      ]
+    ]
   },
-  fallback: {
-    text: ['Daar heb ik geen betrouwbaar websiteantwoord op. Ik kan helpen met hypotheken, ondernemen, beleggen, kosten, rekentools en kennismaken. Kies een onderwerp hieronder of stel je vraag via de contactpagina.'],
-    links: [['veelgestelde-vragen.html', 'Bekijk veelgestelde vragen'], ['contact.html', 'Naar persoonlijk contact']],
+  "journey": {
+    "text": [
+      "Begin met oriënteren en een gratis kennismaking. Voor een betaalde vervolgstap leggen we de opdracht, werkzaamheden en kosten duidelijk vast. De customer journey laat per fase zien wat jij kunt voorbereiden, welke begeleiding je krijgt en welke afspraken nodig zijn."
+    ],
+    "links": [
+      [
+        "werkwijze.html",
+        "Bekijk onze aanpak"
+      ]
+    ]
   },
+  "status": {
+    "text": [
+      "Maas & Hof is een financieel advieskantoor voor hypotheek- en beleggingsadvies. Je vindt onze dienstverlening, tarieven en contactgegevens op deze website. Vragen over bedrijfsgegevens, registraties of de informatie bij jouw adviestraject? Neem contact met ons op; ik geef geen niet-gepubliceerde registratienummers."
+    ],
+    "links": [
+      [
+        "over-ons.html#bedrijfsinformatie",
+        "Bekijk onze bedrijfsinformatie"
+      ],
+      [
+        "vergelijkingskaart.html",
+        "Lees over de Vergelijkingskaart"
+      ]
+    ]
+  },
+  "privacy": {
+    "text": [
+      "Deze chat gebruikt vooraf geschreven websiteantwoorden. Je tekst blijft tijdelijk op deze pagina: er is geen verzending, opslag of koppeling met een externe AI-dienst. “Wis gesprek” of de pagina verlaten maakt de chat leeg. Deel geen wachtwoorden, BSN, rekeningnummers of financiële documenten. Voor het intranet kan ik geen toegang geven."
+    ],
+    "links": [
+      [
+        "privacy.html#privacy-chat",
+        "Lees over privacy in de chat"
+      ],
+      [
+        "contact.html",
+        "Naar contact"
+      ]
+    ]
+  },
+  "advice": {
+    "text": [
+      "Ik kan geen persoonlijk beleggings-, hypotheek- of belastingadvies geven en geen rendement garanderen. Wat past, hangt af van je volledige situatie, doelen, buffer en risico’s. Bespreek een persoonlijke keuze met een adviseur. Deze websitehulp geeft algemene informatie."
+    ],
+    "links": [
+      [
+        "contact.html#contactformulier",
+        "Bespreek welke hulp je zoekt"
+      ],
+      [
+        "beleggen.html#vermogen-aanpak",
+        "Lees over doelen en risico"
+      ]
+    ]
+  },
+  "blog": {
+    "text": [
+      "Onze blogs geven algemene uitleg over je eerste huis, samen kopen, sparen of beleggen en duurzaam wonen. Je kunt op de blogpagina op onderwerp filteren. De artikelen helpen je vragen te formuleren; ze vervangen geen persoonlijk advies."
+    ],
+    "links": [
+      [
+        "blog.html",
+        "Ontdek de blogs"
+      ]
+    ]
+  },
+  "fallback": {
+    "text": [
+      "Daar heb ik geen betrouwbaar websiteantwoord op. Ik kan helpen met onze diensten, tarieven, het huisfonds, de jaarlijkse evaluatie, rekentools en het aanvragen van een kennismaking. Kies een onderwerp hieronder of stel je vraag via de contactpagina."
+    ],
+    "links": [
+      [
+        "veelgestelde-vragen.html",
+        "Bekijk veelgestelde vragen"
+      ],
+      [
+        "contact.html#contactformulier",
+        "Naar persoonlijk contact"
+      ]
+    ]
+  }
 };
 
 export function getChatAnswer(question) {
   if (typeof question !== 'string' || question.length > 250) return answers.fallback;
   const q = question.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
   if (!q) return answers.welcome;
-  if (/\b(bsn|iban|paspoort|wachtwoord|intranet|privacy|persoonsgegevens|gegevens|opslaan|opgeslagen|bewaren|bewaard)\b|@/.test(q)) return answers.privacy;
+  if (/\b(bsn|iban|paspoort|wachtwoord|intranet|privacy|persoonsgegevens|opslaan|opgeslagen|bewaren|bewaard)\b|@/.test(q)) return answers.privacy;
   if (/welk(e)? (aandelen?|fonds|etf|belegging)|moet ik .*(kopen|beleggen)|gegarandeerd|garandeer|zeker rendement|belastingadvies|fiscaal advies/.test(q)) return answers.advice;
-  if (/\d|hoeveel (kan|kunnen|mag|mogen) (ik|we|wij)|wat kan ik lenen/.test(q)) return answers.calculation;
+  const fees = /kosten|kost |tarie|verdienmodel|vergoeding|provisie|btw|adviesfee|betaal|prijs|prijzen/;
+  if (/hoeveel (kan|kunnen|mag|mogen) (ik|we|wij)|wat kan ik lenen/.test(q)) return answers.calculation;
+  if (/\d/.test(q)) {
+    if (fees.test(q) && !/\b(ik|mijn|wij|we|ons|onze|partner)\b/.test(q)) return answers.costs;
+    return answers.calculation;
+  }
+  if (/afspraak|voorkeurs|datum|tijdstip|tijd kiezen|verzetten|annuleren|kennismak/.test(q)) return answers.booking;
+  if (/huisfonds|fondsaanbod|inschrijven|instappen|deelnemen|groen\s*(?:&|en)?\s*roozendaal/.test(q)) return answers.fund;
+  if (/evaluat|jaarlijkse check|nazorg|jaargesprek/.test(q)) return answers.evaluation;
+  if (/meenemen|voorbereid|welke documenten|welke gegevens|jaarstukken|jaarcijfers/.test(q)) return answers.preparation;
+  if (/financiele planning|diensten|producten|wat doen jullie|waarmee helpen|dienstverlening/.test(q)) return answers.services;
+  if (/vergunning|afm|kifid|registr|vergelijkingskaart|status/.test(q)) return answers.status;
+  if (/partner|notaris|taxateur|samenwerking/.test(q)) return answers.partners;
   if (/rente|rentepercentage/.test(q)) return answers.rates;
   if (/hypothe|woning|huis kopen/.test(q) && /beleg|vermogen/.test(q)) return answers.whole;
-  if (/huisfonds|fondsaanbod|inschrijven|instappen|groen\s*(?:&|en)?\s*roozendaal/.test(q)) return answers.fund;
   if (/budget|boodschappen|gas.water|netto|uitgaven|maandbudget/.test(q)) return answers.budget;
-  if (/kosten|kost |tarie|verdien|vergoeding|provisie|btw|adviesfee|betaal|prijs|prijzen/.test(q)) return answers.costs;
+  if (fees.test(q)) return answers.costs;
   if (/reken|tool|calculator|spaardoel/.test(q)) return answers.tools;
   if (/hypothe|woning|huis kopen|maandlast|lenen/.test(q)) return answers.mortgage;
+  if (/team|jorrit|megan|lars|wessel|wie zijn/.test(q)) return answers.team;
   if (/duurza|energ|groen/.test(q)) return answers.sustainability;
   if (/beleg|vermogen|sparen|rendement|risico/.test(q)) return answers.investment;
   if (/ondernem|zzp|zakelijk|doelgroep/.test(q)) return answers.entrepreneur;
-  if (/team|jorrit|megan|lars|wessel|wie zijn/.test(q)) return answers.team;
   if (/missie|visie|slogan|strategie|voor later/.test(q)) return answers.mission;
   if (/journey|werkwijze|aanpak|stappen|traject/.test(q)) return answers.journey;
-  if (/vergunning|afm|kifid|registr|vergelijkingskaart|status/.test(q)) return answers.status;
   if (/blog|artikel/.test(q)) return answers.blog;
-  if (/contact|kennismak|afspraak|telefoon|bellen|bereikbaar|openingstijd|mail|gratis|vrijblijvend|medewerker|adviseur spreken/.test(q)) return answers.contact;
+  if (/contact|telefoon|bellen|bereikbaar|openingstijd|mail|gratis|vrijblijvend|medewerker|adviseur spreken/.test(q)) return answers.contact;
   if (/^(hoi|hallo|hey|goedemorgen|goedemiddag|goedenavond|bedankt|dank je)[!.\s]*$/.test(q)) return answers.welcome;
   return answers.fallback;
 }

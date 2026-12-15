@@ -11,7 +11,7 @@ const TOPICS = {
       title: 'Bereid je hypotheekgesprek voor.',
       description: 'Bekijk welke stappen bij een hypotheekvraag horen en welke afspraken je vooraf wilt maken over begeleiding en kosten.',
       primary: ['werkwijze.html#hypotheektraject', 'Bekijk het hypotheektraject'],
-      secondary: ['tarieven.html#tarieven', 'Bekijk de voorgenomen tarieven'],
+      secondary: ['tarieven.html#tarieven', 'Bekijk onze tarieven'],
     },
   },
   ondernemen: {
@@ -26,7 +26,7 @@ const TOPICS = {
       title: 'Maak je ondernemersvraag concreet.',
       description: 'Gaat je vraag over wonen, je privébudget of geld voor later? Schrijf op wat je wilt begrijpen en bespreek welke begeleiding daarbij mogelijk is.',
       primary: ['contact.html#contactformulier', 'Bespreek je vraag'],
-      secondary: ['werkwijze.html', 'Bekijk onze beoogde aanpak'],
+      secondary: ['werkwijze.html', 'Bekijk onze aanpak'],
     },
   },
   vermogen: {
@@ -39,7 +39,7 @@ const TOPICS = {
     },
     concreet: {
       title: 'Bereid je vermogensvraag voor.',
-      description: 'Bekijk onze beoogde aanpak voor doelen, risico en kosten. Noteer wat je wilt laten uitzoeken voordat je een vervolgstap kiest.',
+      description: 'Bekijk onze aanpak voor doelen, risico en kosten. Noteer wat je wilt laten uitzoeken voordat je een vervolgstap kiest.',
       primary: ['beleggen.html#vermogen-aanpak', 'Bekijk onze vermogensaanpak'],
       secondary: ['tarieven.html#beleggingsadviesfee', 'Lees over de adviesvergoeding'],
     },

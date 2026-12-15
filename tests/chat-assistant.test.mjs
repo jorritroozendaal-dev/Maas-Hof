@@ -77,18 +77,21 @@ test('curated questions cover the main website subjects and all links exist', ()
   }
 });
 
-test('fees, fund status and contact delivery remain consistent with the website', () => {
+test('current services, fees and appointment requests match the website', () => {
   const fees = getChatAnswer('Wat kost hypotheekadvies?').text.join(' ');
-  assert.match(fees, /2027/); assert.match(fees, /3\.000/); assert.match(fees, /450/); assert.match(fees, /350/);
-  assert.match(fees, /1,0% per jaar over het belegde vermogen, geen percentage van de winst/);
-  assert.match(fees, /Btw.*moeten nog worden vastgesteld/);
-  assert.match(getChatAnswer('Kan ik inschrijven op het huisfonds?').text.join(' '), /nog geen fondsaanbod/);
+  assert.match(fees, /3\.000/); assert.match(fees, /350/);
+  assert.match(fees, /1,0% per jaar over het belegde vermogen, geen percentage van je winst/);
+  assert.match(fees, /vooraf afspraken/);
+  assert.doesNotMatch(fees, /2027|450|voorgenomen|financiële planning/);
   for (const name of ['Groen & Roozendaal fonds', 'Groen en Roozendaal fonds']) {
     const answer = getChatAnswer(`Wat is het ${name}?`);
     assert.match(answer.text.join(' '), /Groen & Roozendaal fonds/);
     assert.equal(answer.links[0][0], 'beleggen.html#huisfonds');
   }
-  assert.match(getChatAnswer('Hoe maak ik een afspraak?').text.join(' '), /website verstuurt geen bericht/);
+  assert.match(getChatAnswer('Hoe maak ik een afspraak?').text.join(' '), /voorkeursdatum en -tijd/);
+  assert.match(getChatAnswer('Hoe maak ik een afspraak?').text.join(' '), /afspraak te bevestigen/);
+  assert.match(getChatAnswer('Jaarlijkse evaluatie').text.join(' '), /350/);
+  assert.equal(getChatAnswer('Welke diensten bieden jullie aan?').links[0][0], 'diensten.html');
   assert.match(getChatAnswer('Beleggen').text.join(' '), /een deel van je inleg verliezen/);
 });
 
@@ -140,7 +143,7 @@ test('text questions and quick topics add genuine answers, preserve versioned li
   }
   p.input.value = 'Wat kost advies?';
   assert.equal(p.nodes.get('chat-form').fire('submit').defaultPrevented, true);
-  assert.match(p.history.children.at(-1).textContent, /voorgenomen tarieven/);
+  assert.match(p.history.children.at(-1).textContent, /€ 3\.000/);
   assert.equal(p.input.value, '');
   assert.equal(p.history.scrollTop, p.history.scrollHeight);
 });

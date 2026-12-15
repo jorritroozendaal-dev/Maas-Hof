@@ -1,0 +1,20 @@
+.contact-page-form h3{font-family:var(--serif);font-size:clamp(28px,3vw,35px);font-weight:400;line-height:1.25;color:var(--green)}
+#contact-form fieldset{min-width:0;margin:0;padding:0;border:0}
+#contact-form legend{font-size:16px;font-weight:600;line-height:1.6;margin-bottom:12px;padding:0}
+.contact-kind-options{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-page-form .contact-kind-options label{position:relative;display:block;margin:0;font-size:14px;cursor:pointer}
+.contact-kind-options input{position:absolute;opacity:0;width:1px!important;height:1px!important;padding:0!important;margin:0;border:0!important}
+.contact-kind-options span{display:flex;align-items:center;justify-content:center;height:100%;min-height:54px;padding:12px;border:1px solid #9eb38f;border-radius:10px;background:#fff;color:var(--green);font-weight:600;text-align:center;line-height:1.5}
+.contact-kind-options input:checked+span{background:var(--green);border-color:var(--green);color:#fff}
+.contact-kind-options input:focus-visible+span{outline:3px solid #a47720;outline-offset:4px}
+.contact-kind-options input:disabled+span{opacity:.65;cursor:wait}
+#contact-form .appointment-fields{padding:20px;border:1px solid #b6cba7;border-radius:12px;background:#f5f8ee}
+.appointment-fields legend{float:left;width:100%;margin-bottom:8px!important}
+.appointment-fields>p{clear:both;font-size:14px;line-height:1.8;color:var(--muted);margin:0 0 18px}
+.appointment-inputs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact-page-form .appointment-inputs label{min-width:0;font-size:14px;font-weight:600;line-height:1.6}
+.contact-page-form .appointment-inputs input,.contact-page-form .appointment-inputs select{min-width:0;width:100%;min-height:50px;margin-top:8px;padding:11px 12px;border:1px solid #94aa84;border-radius:8px;background:#fff;color:var(--ink);font-size:16px}
+.contact-page-form .contact-submit-label{font-size:16px;font-weight:600}
+.contact-page-form .button[disabled]{opacity:.65;cursor:wait}
+.contact-honeypot{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap;pointer-events:none}
+@media(max-width:500px){.contact-kind-options,.appointment-inputs{grid-template-columns:1fr}.contact-kind-options{gap:10px}#contact-form .appointment-fields{padding:18px 15px}}

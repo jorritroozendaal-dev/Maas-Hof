@@ -1,3 +1,5 @@
+> Actuele dienstverlening: Maas & Hof is een financieel advieskantoor. De tarieven zijn € 3.000 per hypotheekdossier, 1,0% per jaar voor doorlopend beleggingsadvies en € 350 voor een afzonderlijke jaarlijkse financiële evaluatie. Financiële planning is uit het aanbod verwijderd. De afspraakaanvraag ondersteunt een voorkeursdatum en -tijd; rechtstreekse formulierverzending wacht nog op een geactiveerde formulierkoppeling. Zie [contact en SEO](docs/contact-and-seo.md) en [actuele tarieven](docs/revenue-model.md).
+
 # Maas & Hof
 
 Website voor Maas & Hof, gericht op jonge professionals en ondernemers van 25 tot 40 jaar. De missie, visie en slogan **Voor jou. Met jou. Voor later.** zijn verwerkt in de teksten en opbouw.
