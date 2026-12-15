@@ -29,8 +29,8 @@ const answers = {
     links: [['beleggen.html#vermogen-aanpak', 'Lees over beleggen en vermogen'], ['blog-sparen-of-beleggen.html', 'Sparen of beleggen: de afweging']],
   },
   fund: {
-    text: ['Het huisfonds is in ontwikkeling. Er is nog geen fondsaanbod waarop je via deze website kunt inschrijven. Productvoorwaarden, fondsdocumentatie en afzonderlijke productkosten zijn niet vastgesteld. De voorgenomen adviesfee is geen all-in fondstarief.'],
-    links: [['beleggen.html', 'Bekijk de informatie over het huisfonds'], ['tarieven.html', 'Lees over het verdienmodel']],
+    text: ['Het Groen & Roozendaal fonds is het huisfonds van Maas & Hof en is in ontwikkeling. Er is nog geen fondsaanbod waarop je via deze website kunt inschrijven. Productvoorwaarden, fondsdocumentatie en afzonderlijke productkosten zijn niet vastgesteld. De voorgenomen adviesfee is geen all-in fondstarief.'],
+    links: [['beleggen.html#huisfonds', 'Bekijk het Groen & Roozendaal fonds'], ['tarieven.html', 'Lees over het verdienmodel']],
   },
   tools: {
     text: ['Je kunt een hypotheekindicatie en bruto maandlasten bekijken, werken aan een spaardoel of je eigen maandbudget invullen. De tools rekenen lokaal in je browser. Ze geven inzicht en indicaties, geen persoonlijk advies of toezegging van een geldverstrekker.'],
@@ -95,7 +95,7 @@ export function getChatAnswer(question) {
   if (/\d|hoeveel (kan|kunnen|mag|mogen) (ik|we|wij)|wat kan ik lenen/.test(q)) return answers.calculation;
   if (/rente|rentepercentage/.test(q)) return answers.rates;
   if (/hypothe|woning|huis kopen/.test(q) && /beleg|vermogen/.test(q)) return answers.whole;
-  if (/huisfonds|fondsaanbod|inschrijven|instappen/.test(q)) return answers.fund;
+  if (/huisfonds|fondsaanbod|inschrijven|instappen|groen\s*(?:&|en)?\s*roozendaal/.test(q)) return answers.fund;
   if (/budget|boodschappen|gas.water|netto|uitgaven|maandbudget/.test(q)) return answers.budget;
   if (/kosten|kost |tarie|verdien|vergoeding|provisie|btw|adviesfee|betaal|prijs|prijzen/.test(q)) return answers.costs;
   if (/reken|tool|calculator|spaardoel/.test(q)) return answers.tools;

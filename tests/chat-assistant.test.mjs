@@ -83,6 +83,11 @@ test('fees, fund status and contact delivery remain consistent with the website'
   assert.match(fees, /1,0% per jaar over het belegde vermogen, geen percentage van de winst/);
   assert.match(fees, /Btw.*moeten nog worden vastgesteld/);
   assert.match(getChatAnswer('Kan ik inschrijven op het huisfonds?').text.join(' '), /nog geen fondsaanbod/);
+  for (const name of ['Groen & Roozendaal fonds', 'Groen en Roozendaal fonds']) {
+    const answer = getChatAnswer(`Wat is het ${name}?`);
+    assert.match(answer.text.join(' '), /Groen & Roozendaal fonds/);
+    assert.equal(answer.links[0][0], 'beleggen.html#huisfonds');
+  }
   assert.match(getChatAnswer('Hoe maak ik een afspraak?').text.join(' '), /website verstuurt geen bericht/);
   assert.match(getChatAnswer('Beleggen').text.join(' '), /een deel van je inleg verliezen/);
 });
