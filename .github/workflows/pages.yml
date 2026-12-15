@@ -12,6 +12,7 @@ on:
       - "intranet*.mjs"
       - "site-interactions.mjs"
       - "chat-assistant.mjs"
+      - "fund-video.mjs"
       - "intranet-payload.json"
       - "tests/**"
       - "src/**"
