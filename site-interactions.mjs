@@ -93,7 +93,7 @@ export function initializeStartRoute(doc = document) {
     stageField.disabled = !hasTopic;
     reset.hidden = !hasTopic;
     result.hidden = !route;
-    find('#route-progress').textContent = route ? 'Je route staat klaar' : hasTopic ? 'Nog één keuze' : 'Twee korte keuzes';
+    find('#route-progress').textContent = route ? 'Je route staat klaar' : hasTopic ? 'Nog een keuze' : 'Twee korte keuzes';
     announcement.textContent = '';
     if (!route) return;
 

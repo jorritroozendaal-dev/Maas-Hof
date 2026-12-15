@@ -248,7 +248,7 @@ const answers = {
   },
   "sustainability": {
     "text": [
-      "Bij wonen kijken we naar energiezuinigheid, kosten en betaalbaarheid. Bij beleggen gaat het om je duurzame voorkeuren én om risico, spreiding en kosten. Een duurzaam label is geen garantie op rendement of een passend product."
+      "Bij wonen kijken we naar energiezuinigheid, kosten en betaalbaarheid. Bij beleggen gaat het om je duurzame voorkeuren en om risico, spreiding en kosten. Een duurzaam label is geen garantie op rendement of een passend product."
     ],
     "links": [
       [

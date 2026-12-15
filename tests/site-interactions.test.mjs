@@ -98,7 +98,7 @@ test('route helper starts without an assumed answer and only enables the second 
   assert.equal(p.nodes.get('route-stage').hidden, false);
   assert.equal(p.nodes.get('route-stage').disabled, false);
   assert.equal(p.nodes.get('route-result').hidden, true);
-  assert.equal(p.text('route-progress'), 'Nog één keuze');
+  assert.equal(p.text('route-progress'), 'Nog een keuze');
 });
 
 test('two choices reveal actual resource links, preserve the publication version and can be changed', () => {

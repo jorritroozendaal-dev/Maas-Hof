@@ -1,3 +1,7 @@
+## Accenten en nadruk
+
+Gebruik geen onnodige nadrukaccenten. Schrijf voor, en, een en echt zonder extra accenten als de betekenis duidelijk is. Behoud accenten en trema’s die bij de spelling horen, zoals in privé en financiële, en wijzig de spelling van persoonsnamen niet.
+
 ## Actuele kantoorstatus en dienstverlening
 
 Maas & Hof is volgens de laatste gebruikersinstructie een echt financieel advieskantoor. Beschrijf de dienstverlening en tarieven als actueel. De vroegere concept- en 2027-teksten zijn vervallen. Financiële planning is geen afzonderlijke aangeboden dienst. De actuele tarieven en afbakening staan in [het verdienmodel](revenue-model.md). Verzin geen registratie- of vergunningnummers, partnernamen of btw-behandeling.

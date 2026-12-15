@@ -58,7 +58,7 @@ test('budget opens hidden optional expenses to reveal invalid input and removes 
 });
 test('budget distinguishes a monthly shortfall from savings that do not fit',()=>{
   const a=app();a.set('budget-income','3000');a.set('budget-housing','3500');a.form.fire('submit');
-  assert.equal(a.nodes.get('budget-results').attrs['data-state'],'deficit');assert.equal(a.text('budget-balance-label'),'Tekort na sparen');assert.match(a.text('budget-result-message'),/nog vóór sparen/);
+  assert.equal(a.nodes.get('budget-results').attrs['data-state'],'deficit');assert.equal(a.text('budget-balance-label'),'Tekort na sparen');assert.match(a.text('budget-result-message'),/nog voor sparen/);
   a.set('budget-housing','2500');a.set('budget-savings','600');a.form.fire('submit');assert.match(a.text('budget-result-message'),/spaardoel past nog niet/);
   a.set('budget-savings','500');a.form.fire('submit');assert.equal(a.nodes.get('budget-results').attrs['data-state'],'balanced');assert.equal(a.text('budget-remaining'),'€ 0,00');
 });

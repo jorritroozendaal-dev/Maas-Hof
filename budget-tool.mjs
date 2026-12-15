@@ -80,7 +80,7 @@ export function initializeBudgetTool(doc = document) {
     for (const [id, amount] of Object.entries(outputs)) find(id).textContent = money.format(amount / 100);
     let message;
     if (result.beforeSavings < 0) {
-      message = `Je geplande uitgaven en reserveringen zijn ${money.format(-result.beforeSavings / 100)} hoger dan je inkomsten, nog vóór sparen. Bekijk welke posten je kunt aanpassen.`;
+      message = `Je geplande uitgaven en reserveringen zijn ${money.format(-result.beforeSavings / 100)} hoger dan je inkomsten, nog voor sparen. Bekijk welke posten je kunt aanpassen.`;
     } else if (result.remaining < 0) {
       message = `Je spaardoel past nog niet in dit budget. Na sparen kom je ${money.format(-result.remaining / 100)} per maand tekort. Bekijk je spaardoel en uitgaven opnieuw.`;
     } else if (result.remaining === 0) {
