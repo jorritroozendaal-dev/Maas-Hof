@@ -8,7 +8,7 @@ Maas & Hof is volgens de laatste gebruikersinstructie een echt financieel advies
 
 # Tekststijl — 3 december 2026
 
-De teksten spreken jonge ondernemers van 25 tot 40 jaar direct aan met je/jij. Ook starters, doorstromers en andere werkenden kunnen zich in de beschreven situaties herkennen. Gebruik korte zinnen, concrete woorden en één hoofdgedachte per alinea. Koppen noemen een herkenbare vraag of ambitie; knoppen benoemen de volgende stap.
+De teksten spreken jonge ondernemers van 25 tot 40 jaar direct aan met je/jij. Dit geldt ook voor alle persoonlijke teamteksten: gebruik je, jij en jouw in plaats van u en uw. Ook starters, doorstromers en andere werkenden kunnen zich in de beschreven situaties herkennen. Gebruik korte zinnen, concrete woorden en één hoofdgedachte per alinea. Koppen noemen een herkenbare vraag of ambitie; knoppen benoemen de volgende stap.
 
 De homepage volgt deze volgorde:
 

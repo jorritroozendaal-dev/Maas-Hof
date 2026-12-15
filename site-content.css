@@ -127,3 +127,10 @@ main p a:not(.button):hover,main li a:hover,.brand-promise a:hover{color:#426e55
 @media(max-width:1000px){.home-blog-heading{align-items:flex-start;flex-direction:column;gap:20px}.home-blog-grid{gap:20px}.home-blog-card-copy{padding:23px}}
 @media(max-width:800px){.home-blog{padding-block:40px 48px}.home-blog-grid{grid-template-columns:minmax(0,1fr);gap:24px}.home-blog-card{max-width:680px;width:100%;justify-self:center}.home-blog-card h3{font-size:28px}.home-blog-heading{margin-bottom:26px}}
 @media(prefers-reduced-motion:reduce){.home-blog-card{transition:none}}
+
+/* Three services share a row, with readable cards on smaller screens. */
+.service-entry-grid.service-overview-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.service-entry-grid.service-overview-grid>a{display:flex;flex-direction:column;min-width:0}
+.service-overview-grid>a>span:last-child{margin-top:auto}
+.service-overview-grid>a:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+@media(max-width:1000px){.service-entry-grid.service-overview-grid{grid-template-columns:minmax(0,1fr)}}
