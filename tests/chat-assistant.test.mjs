@@ -65,6 +65,7 @@ test('curated questions cover the main website subjects and all links exist', ()
     'Hoe werkt de customer journey?', 'Hebben jullie een AFM vergunning?', 'Welke blogs zijn er?',
     'Hoe werkt box 3?', 'Wat is vermogensbelasting?', 'Hoe gaan jullie om met privacy?', 'Wat is de samenhang tussen hypotheek en vermogen?',
     'Waarom werken jullie met a.s.r.?', 'Waarom werken jullie met ASN Bank?',
+    'Welke fondsen bieden jullie aan?', 'Wat is ASN Duurzaam Aandelenfonds?', 'Wat is Robeco Smart Energy?',
   ]) {
     const answer = getChatAnswer(question);
     assert.ok(answer.text.length && answer.links.length, question);
@@ -112,6 +113,15 @@ test('unknown, oversized and personal questions do not invent answers or calcula
   }
   assert.match(getChatAnswer('Mijn BSN is 123456789').text.join(' '), /Deel geen/);
   assert.match(getChatAnswer('Wat is het intranet wachtwoord?').text.join(' '), /geen toegang/);
+});
+
+test('selected fund information is separate from the house fund, mortgage partners and personal recommendations',()=>{
+  for(const q of ['Welke beleggingsfondsen hebben jullie geselecteerd?','ASN Impact Investors','BNP Global Bond Opportunities','Robeco Smart Energy','Amundi CPR Climate Action']) {
+    assert.equal(getChatAnswer(q).links[0][0],'beleggen.html#beleggingsfondsen');
+  }
+  assert.equal(getChatAnswer('Wat is het Groen en Roozendaal fonds?').links[0][0],'beleggen.html#huisfonds');
+  assert.equal(getChatAnswer('Waarom werken jullie met ASN Bank?').links[0][0],'partners.html#hypotheekaanbieders');
+  for(const q of ['Welke fondsen raden jullie mij aan?','Moet ik Robeco Smart Energy kopen?']) assert.match(getChatAnswer(q).text.join(' '),/geen persoonlijk/);
 });
 
 test('launcher remains a contact link before enhancement, opens via keyboard and restores focus on Escape', () => {

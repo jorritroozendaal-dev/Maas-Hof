@@ -360,6 +360,21 @@ const answers = {
         "Lees over beleggen en vermogen"
       ]
     ]
+  },
+  "selectedFunds": {
+    "text": [
+      "Op onze beleggingspagina lees je over vier geselecteerde fondsen: duurzame aandelen, wereldwijde obligaties, de energietransitie en klimaat. We leggen uit waarom ze bij onze aanpak passen. Welke keuze voor jou geschikt is, hangt af van je persoonlijke situatie."
+    ],
+    "links": [
+      [
+        "beleggen.html#beleggingsfondsen",
+        "Bekijk onze beleggingsfondsen"
+      ],
+      [
+        "beleggen.html#beleggingsaanpak",
+        "Zo werkt ons beleggingsadvies"
+      ]
+    ]
   }
 };
 
@@ -368,6 +383,8 @@ export function getChatAnswer(question) {
   const q = question.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
   if (!q) return answers.welcome;
   if (/\b(bsn|iban|paspoort|wachtwoord|intranet|privacy|persoonsgegevens|opslaan|opgeslagen|bewaren|bewaard)\b|@/.test(q)) return answers.privacy;
+  const catalogue = /\b(jullie|onze|geselecteerde|aangeboden)\b/.test(q) && /(?:beleggings)?fonds(?:en)?/.test(q);
+  if (catalogue && !/moet ik|kopen|voor mij|geschikt|past.*mij|aanrad|raad|raden|gegarand|zeker rendement/.test(q)) return answers.selectedFunds;
   if (/welk(e)? (aandelen?|fonds|etf|belegging)|moet ik .*(kopen|beleggen)|gegarandeerd|garandeer|zeker rendement|belastingadvies|fiscaal advies/.test(q)) return answers.advice;
   const fees = /kosten|kost |tarie|verdienmodel|vergoeding|provisie|btw|adviesfee|betaal|prijs|prijzen/;
   if (/hoeveel (kan|kunnen|mag|mogen) (ik|we|wij)|wat kan ik lenen/.test(q)) return answers.calculation;
@@ -382,6 +399,7 @@ export function getChatAnswer(question) {
   if (/meenemen|voorbereid|welke documenten|welke gegevens|jaarstukken|jaarcijfers/.test(q)) return answers.preparation;
   if (/financiele planning|diensten|producten|wat doen jullie|waarmee helpen|dienstverlening/.test(q)) return answers.services;
   if (/vergunning|afm|kifid|registr|vergelijkingskaart|status/.test(q)) return answers.status;
+  if (/\basn.*(?:impact|aandelenfonds)|global bond opportunities|smart energy|climate action|\b(robeco|amundi|cpram)\b/.test(q)) return answers.selectedFunds;
   if (/\ba\.?s\.?r\.?\b|\basn\b|hypotheekaanbieders?|partner|notaris|taxateur|samenwerking/.test(q)) return answers.partners;
   if (/rente|rentepercentage/.test(q)) return answers.rates;
   if (/hypothe|woning|huis kopen/.test(q) && /beleg|vermogen/.test(q)) return answers.whole;
