@@ -14,6 +14,7 @@ const assetContents = await Promise.all(assets.map(name => readFile(path.join(ro
 const revision = createHash('sha256').update(header).update(footer).update(chat);
 revision.update(await readFile(fileURLToPath(import.meta.url)));
 revision.update(await readFile(path.join(root, 'src/seo.mjs')));
+revision.update(await readFile(path.join(root, 'intranet-payload.json')));
 for (const source of sources.values()) revision.update(source);
 for (const asset of assetContents) revision.update(asset);
 const version = revision.digest('hex').slice(0, 10);
