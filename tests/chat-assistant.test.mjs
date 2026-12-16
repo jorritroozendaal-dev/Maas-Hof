@@ -40,6 +40,7 @@ function chatPage(version = 'testversion') {
       return event;
     }
     focus() { doc.activeElement = this; }
+    scrollIntoView(options) { this.scrollOptions = options; }
   }
   for (const match of html.matchAll(/<([a-z][a-z-]*)\b([^>]*)>/g)) {
     const attrs = Object.fromEntries([...match[2].matchAll(/([\w-]+)(?:="([^"]*)")?/g)].map(m => [m[1], m[2] ?? '']));
@@ -52,7 +53,7 @@ function chatPage(version = 'testversion') {
   doc.getElementById = id => nodes.get(id) ?? null;
   doc.createElement = tag => new Element(tag);
   doc.defaultView = new Element('window');
-  return { doc, nodes, quick, html, history: nodes.get('chat-history'), input: nodes.get('chat-input') };
+  return { doc, nodes, quick, html, body: nodes.get('chat-body'), history: nodes.get('chat-history'), input: nodes.get('chat-input') };
 }
 
 test('curated questions cover the main website subjects and all links exist', () => {
@@ -119,11 +120,15 @@ test('launcher remains a contact link before enhancement, opens via keyboard and
   initializeChat(p.doc);
   assert.equal(p.nodes.get('chat-panel').hidden, true);
   assert.equal(p.history.children.length, 1);
+  assert.ok(getChatAnswer('').text.join(' ').length < 50);
+  assert.equal(p.nodes.get('chat-more-topics').open, false);
+  assert.equal(p.nodes.get('chat-topics').hidden, false);
+  assert.equal(p.nodes.get('chat-reset').hidden, true);
   assert.equal(p.nodes.get('chat-launcher').getAttribute('role'), 'button');
   assert.equal(p.nodes.get('chat-launcher').fire('keydown', ' ').defaultPrevented, true);
   assert.equal(p.nodes.get('chat-panel').hidden, false);
   assert.equal(p.nodes.get('chat-launcher').getAttribute('aria-expanded'), 'true');
-  assert.equal(p.doc.activeElement, p.input);
+  assert.equal(p.doc.activeElement, p.nodes.get('chat-close'));
   assert.equal(p.nodes.get('chat-panel').fire('keydown', 'Escape').propagationStopped, true);
   assert.equal(p.nodes.get('chat-panel').hidden, true);
   assert.equal(p.doc.activeElement, p.nodes.get('chat-launcher'));
@@ -136,7 +141,11 @@ test('text questions and quick topics add genuine answers, preserve versioned li
   for (const quick of p.quick) {
     const before = p.history.children.length;
     quick.fire('click');
-    assert.equal(p.history.children.length, before + 2);
+    assert.equal(p.history.children.length, Math.min(16, before + 2));
+    assert.equal(p.nodes.get('chat-topics').hidden, true);
+    assert.equal(p.nodes.get('chat-more-topics').open, false);
+    assert.equal(p.nodes.get('chat-reset').hidden, false);
+    assert.equal(p.doc.activeElement, p.body);
     const answer = p.history.children.at(-1);
     assert.doesNotMatch(answer.textContent, /geen betrouwbaar websiteantwoord/);
     for (const link of answer.children.filter(c => c.tagName === 'a')) assert.match(link.getAttribute('href'), /\?v=testversion(?:#|$)/);
@@ -145,7 +154,7 @@ test('text questions and quick topics add genuine answers, preserve versioned li
   assert.equal(p.nodes.get('chat-form').fire('submit').defaultPrevented, true);
   assert.match(p.history.children.at(-1).textContent, /€ 3\.000/);
   assert.equal(p.input.value, '');
-  assert.equal(p.history.scrollTop, p.history.scrollHeight);
+  assert.equal(p.history.children.at(-1).scrollOptions.block, 'start');
 });
 
 test('empty submissions, injected markup and long input stay inert; history is bounded and clearable', () => {
@@ -160,7 +169,29 @@ test('empty submissions, injected markup and long input stay inert; history is b
   assert.equal(p.history.children.length, 16);
   p.nodes.get('chat-reset').fire('click');
   assert.equal(p.history.children.length, 1);
-  assert.equal(p.doc.activeElement, p.input);
+  assert.equal(p.nodes.get('chat-topics').hidden, false);
+  assert.equal(p.nodes.get('chat-more-topics').open, false);
+  assert.equal(p.nodes.get('chat-reset').hidden, true);
+  assert.equal(p.body.scrollTop, 0);
+  assert.equal(p.doc.activeElement, p.quick[0]);
+});
+
+test('a topic choice closes extra subjects, while closing and reopening preserves the conversation', () => {
+  const p = chatPage(); initializeChat(p.doc);
+  p.nodes.get('chat-launcher').fire('click');
+  p.nodes.get('chat-more-topics').open = true;
+  p.quick.find(button => /jaarlijkse/.test(button.dataset.chatQuestion)).fire('click');
+  assert.match(p.history.children.at(-1).textContent, /350/);
+  assert.equal(p.nodes.get('chat-more-topics').open, false);
+  assert.equal(p.nodes.get('chat-topics').hidden, true);
+  const conversation = p.history.textContent;
+  p.nodes.get('chat-close').fire('click');
+  assert.equal(p.nodes.get('site-chat').dataset.open, 'false');
+  p.nodes.get('chat-launcher').fire('click');
+  assert.equal(p.nodes.get('site-chat').dataset.open, 'true');
+  assert.equal(p.history.textContent, conversation);
+  assert.equal(p.nodes.get('chat-topics').hidden, true);
+  assert.equal(p.doc.activeElement, p.nodes.get('chat-close'));
 });
 
 test('leaving the page clears chat and closes it; repeat initialization is harmless', () => {

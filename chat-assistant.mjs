@@ -2,7 +2,7 @@
 const answers = {
   "welcome": {
     "text": [
-      "Hoi! Ik ben de automatische websitehulp van Maas & Hof. Ik help je bij vragen over onze diensten, tarieven, het huisfonds, de rekentools en het aanvragen van een kennismaking."
+      "Hoi! Waar wil je meer over weten?"
     ],
     "links": []
   },
@@ -307,7 +307,7 @@ const answers = {
   },
   "privacy": {
     "text": [
-      "Deze chat gebruikt vooraf geschreven websiteantwoorden. Je tekst blijft tijdelijk op deze pagina: er is geen verzending, opslag of koppeling met een externe AI-dienst. “Wis gesprek” of de pagina verlaten maakt de chat leeg. Deel geen wachtwoorden, BSN, rekeningnummers of financiële documenten. Voor het intranet kan ik geen toegang geven."
+      "Deze chat gebruikt vooraf geschreven websiteantwoorden. Je tekst blijft tijdelijk op deze pagina: er is geen verzending, opslag of koppeling met een externe AI-dienst. “Nieuw gesprek” of de pagina verlaten maakt de chat leeg. Deel geen wachtwoorden, BSN, rekeningnummers of financiële documenten. Voor het intranet kan ik geen toegang geven."
     ],
     "links": [
       [
@@ -348,7 +348,7 @@ const answers = {
   },
   "fallback": {
     "text": [
-      "Daar heb ik geen betrouwbaar websiteantwoord op. Ik kan helpen met onze diensten, tarieven, het huisfonds, de jaarlijkse evaluatie, rekentools en het aanvragen van een kennismaking. Kies een onderwerp hieronder of stel je vraag via de contactpagina."
+      "Daar heb ik geen betrouwbaar websiteantwoord op. Bekijk onze veelgestelde vragen of stel je vraag aan ons team."
     ],
     "links": [
       [
@@ -409,6 +409,11 @@ export function initializeChat(doc = document) {
   const input = find('chat-input');
   const form = find('chat-form');
   const history = find('chat-history');
+  const body = find('chat-body');
+  const topics = find('chat-topics');
+  const moreTopics = find('chat-more-topics');
+  const resetButton = find('chat-reset');
+  const topicButtons = root.querySelectorAll('[data-chat-question]');
   const version = new URL(find('chat-contact').getAttribute('href'), 'https://local.invalid/').searchParams.get('v');
 
   function localLink(href) {
@@ -437,29 +442,39 @@ export function initializeChat(doc = document) {
     history.append(message);
     // Keep at most eight exchanges in the current page's DOM.
     while (history.children.length > 16) history.firstElementChild.remove();
-    history.scrollTop = history.scrollHeight;
+    body.scrollTop = body.scrollHeight;
+    return message;
   }
 
   function reset() {
     history.replaceChildren();
     input.value = '';
-    append(answers.welcome.text);
+    topics.hidden = false;
+    moreTopics.open = false;
+    resetButton.hidden = true;
+    append(answers.welcome.text).className += ' chat-message-welcome';
+    body.scrollTop = 0;
   }
 
   function setOpen(open, returnFocus = true) {
     panel.hidden = !open;
+    root.dataset.open = String(open);
     launcher.setAttribute('aria-expanded', String(open));
     launcher.setAttribute('aria-label', open ? 'Stel je vraag: sluit de websitehulp' : 'Stel je vraag: open de automatische websitehulp');
-    if (open) { input.focus(); history.scrollTop = history.scrollHeight; }
+    if (open) find('chat-close').focus();
     else if (returnFocus) launcher.focus();
   }
 
   function send(question) {
     const text = question.trim();
     if (!text || text.length > 250) return;
+    topics.hidden = true;
+    moreTopics.open = false;
+    resetButton.hidden = false;
     append([text], [], true);
     const answer = getChatAnswer(text);
-    append(answer.text, answer.links);
+    const response = append(answer.text, answer.links);
+    response.scrollIntoView({ block: 'start', behavior: 'instant' });
     input.value = '';
   }
 
@@ -475,10 +490,10 @@ export function initializeChat(doc = document) {
     event.preventDefault();
     send(input.value);
   });
-  for (const button of root.querySelectorAll('[data-chat-question]')) {
-    button.addEventListener('click', () => send(button.dataset.chatQuestion));
+  for (const button of topicButtons) {
+    button.addEventListener('click', () => { send(button.dataset.chatQuestion); body.focus({ preventScroll: true }); });
   }
-  find('chat-reset').addEventListener('click', () => { reset(); input.focus(); });
+  resetButton.addEventListener('click', () => { reset(); topicButtons[0].focus(); });
   doc.defaultView?.addEventListener('pagehide', () => { reset(); setOpen(false, false); });
   reset();
   launcher.setAttribute('role', 'button');
