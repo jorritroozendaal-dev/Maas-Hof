@@ -8,7 +8,7 @@ De hoofdnavigatie heeft zes ingangen: Home, Over ons, Producten & Diensten, Reke
 | Producten & Diensten | diensten.html (overzicht), tarieven.html, hypotheekadvies.html, beleggen.html, partners.html, werkwijze.html (Customer journey), vergelijkingskaart.html |
 | Overige hoofditems | index.html, rekentools.html, blog.html, intranet.html |
 
-De vier persoonlijke verhalen en originele foto's staan op team.html. Oude links naar personen of de missie op over-ons.html worden doorgestuurd; er blijven ook bruikbare ankers beschikbaar zonder JavaScript. Bestaande hypotheek-, spaar- en budgettools en de intranetversleuteling blijven intact.
+De vier persoonlijke verhalen en originele foto's staan op team.html. Oude links naar personen of de missie op over-ons.html worden doorgestuurd; er blijven ook bruikbare ankers beschikbaar zonder JavaScript. De actieve rekentools zijn Maximaal lenen en Box 3. Oude budget- en spaarverwijzingen sturen door naar de vernieuwde tools; de berekening voor Maximaal lenen en de intranetversleuteling zijn behouden.
 
 De gebruiker heeft op 3 december 2026 een financieel plan aangeleverd. De tariefpagina en relevante klantreizen gebruiken nu de voorgenomen bedragen voor 2027: hypotheekadvies € 3.000 per dossier, financiële planning € 450 per opdracht, een afzonderlijke jaarlijkse evaluatie € 350 per opdracht en beleggingsadvies 1,0% per jaar over het belegde vermogen. Btw en definitieve opdrachtvoorwaarden blijven open. Het percentage is een adviesfee, geen huisfonds- of beheertarief. Partnernamen, productkosten en fondsdocumenten zijn nog niet bevestigd. De Vergelijkingskaart-pagina legt de huidige status uit en biedt geen fictieve PDF-download. Zie [bron en afbakening](revenue-model.md).
 

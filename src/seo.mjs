@@ -4,7 +4,7 @@ const LABELS = {
   'duurzaamheidsstrategie.html': 'Duurzaamheidsstrategie', 'team.html': 'Het team', 'diensten.html': 'Producten & diensten',
   'tarieven.html': 'Tarieven', 'hypotheekadvies.html': 'Hypotheekadvies', 'beleggen.html': 'Beleggen en vermogen',
   'partners.html': 'Partners', 'werkwijze.html': 'Onze aanpak', 'vergelijkingskaart.html': 'Vergelijkingskaart',
-  'rekentools.html': 'Rekentools', 'budgetplanner.html': 'Budgetplanner', 'blog.html': 'Blog',
+  'rekentools.html': 'Rekentools', 'blog.html': 'Blog',
   'contact.html': 'Contact', 'privacy.html': 'Privacy', 'veelgestelde-vragen.html': 'Veelgestelde vragen',
 };
 export const canonicalFor = name => SITE_BASE + (name === 'index.html' ? '' : name);

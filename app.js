@@ -20,27 +20,3 @@ document.addEventListener('keydown', (event) => {
   }
 });
 window.matchMedia('(min-width: 1101px)').addEventListener('change', (event) => { if (event.matches) closeMenu(); });
-
-const euro = new Intl.NumberFormat('nl-NL', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
-function updateSavings() {
-  const goalInput = $('#goal');
-  const goal = goalInput.valueAsNumber;
-  const months = Number($('#months').value);
-  $('#months-label').textContent = `${months} maanden`;
-  if (!Number.isFinite(goal) || goal < 100 || goal > 1000000) {
-    $('#monthly-amount').textContent = '—';
-    goalInput.setAttribute('aria-invalid', 'true');
-    $('#goal-error').textContent = 'Vul een spaardoel in tussen € 100 en € 1.000.000.';
-    $('#goal-error').hidden = false;
-    goalInput.setCustomValidity('Vul een spaardoel in tussen € 100 en € 1.000.000.');
-    return;
-  }
-  goalInput.removeAttribute('aria-invalid');
-  $('#goal-error').textContent = '';
-  $('#goal-error').hidden = true;
-  goalInput.setCustomValidity('');
-  $('#monthly-amount').textContent = euro.format(Math.ceil(goal / months));
-}
-$('#goal')?.addEventListener('input', updateSavings);
-$('#months')?.addEventListener('input', updateSavings);
-if ($('#goal')) updateSavings();

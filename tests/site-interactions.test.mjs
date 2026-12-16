@@ -66,14 +66,14 @@ function page(name, version = 'testversion') {
 }
 
 test('all eight resource routes point to real local pages and anchors, with no numerical financial assessment', () => {
-  for (const topic of ['wonen', 'ondernemen', 'vermogen', 'budget']) {
+  for (const topic of ['wonen', 'ondernemen', 'vermogen', 'box3']) {
     for (const stage of ['verkennen', 'concreet']) {
       const route = getStartRoute(topic, stage);
       assert.equal(route.questions.length, 2);
       assert.ok(route.title && route.description);
       for (const [href, label] of [route.primary, route.secondary]) {
         assert.ok(label.length > 10);
-        assert.match(href, /^[a-z-]+\.html(?:#[a-z-]+)?$/);
+        assert.match(href, /^[a-z-]+\.html(?:#[a-z0-9-]+)?$/);
         const [file, hash] = href.split('#');
         const target = read(`src/pages/${file}`);
         if (hash) assert.ok(target.includes(`id="${hash}"`), href);
@@ -81,7 +81,7 @@ test('all eight resource routes point to real local pages and anchors, with no n
       assert.doesNotMatch(route.title + route.description, /€|\d+%/);
     }
   }
-  for (const [topic, stage] of [['__proto__', 'verkennen'], ['wonen', '__proto__'], [undefined, 'verkennen'], ['budget', undefined]]) assert.equal(getStartRoute(topic, stage), null);
+  for (const [topic, stage] of [['__proto__', 'verkennen'], ['wonen', '__proto__'], [undefined, 'verkennen'], ['box3', undefined]]) assert.equal(getStartRoute(topic, stage), null);
 });
 
 test('route helper starts without an assumed answer and only enables the second question after a topic', () => {
@@ -133,8 +133,8 @@ test('reset clears both choices, removes stale results and returns focus to the 
 
 test('unversioned source links work and an incomplete choice does not retain a visible earlier result', () => {
   const p = page('index.html', null); initializeStartRoute(p.doc);
-  p.choose('route-topic', 'budget'); p.choose('route-stage', 'verkennen');
-  assert.equal(p.nodes.get('route-primary').getAttribute('href'), 'budgetplanner.html#budgetplanner');
+  p.choose('route-topic', 'box3'); p.choose('route-stage', 'verkennen');
+  assert.equal(p.nodes.get('route-primary').getAttribute('href'), 'rekentools.html#box-3-berekenen');
   p.choose('route-stage', 'unknown');
   assert.equal(p.nodes.get('route-result').hidden, true);
   assert.equal(p.text('route-announcement'), '');

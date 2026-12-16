@@ -30,6 +30,6 @@ test('shared script initializes every page without removed dialogs or absent con
   for(const page of fs.readdirSync(root).filter(p=>p.endsWith('.html'))){
     const app=load(page);
     assert.equal(app.clicked(),undefined,'initialization must not trigger email');
-    if(page==='rekentools.html')assert.match(app.elements['#monthly-amount'].textContent,/417/);
+    if(page==='rekentools.html')assert.equal(app.elements['#monthly-amount'],undefined);
   }
 });

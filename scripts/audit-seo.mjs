@@ -9,9 +9,10 @@ const titles = new Set(), descriptions = new Set(), publicUrls = [];
 for (const name of names) {
   const html = await readFile(path.join(root, name), 'utf8');
   assert.equal((html.match(/<h1(?:\s|>)/g) ?? []).length, 1, `${name}: exactly one main heading`);
-  if (name === 'intranet.html') {
+  if (name === 'intranet.html' || name === 'budgetplanner.html') {
     assert.match(html, /<meta name="robots" content="[^"]*noindex/);
     assert.doesNotMatch(html, /id="site-schema"/);
+    if (name === 'budgetplanner.html') assert.ok(html.includes('https://jorritroozendaal-dev.github.io/Maas-Hof/rekentools.html'));
     continue;
   }
   const title = decodeHtml(html.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? '');

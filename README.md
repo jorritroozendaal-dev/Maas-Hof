@@ -10,15 +10,16 @@ De volledige website staat in de hoofdmap van deze repository:
 
 - `index.html`: inhoud en paginaopbouw.
 - `style.css`: vormgeving en mobiele layouts.
-- `app.js`: spaarplanner, dienstenvensters, mobiel menu en kennismakingsmail.
-- `mortgage-tool.mjs` en `mortgage.css`: hypotheekrekentool en bijbehorende vormgeving.
+- `app.js`: gedeelde bediening van het mobiele menu.
+- `mortgage-tool.mjs` en `mortgage.css`: Maximaal lenen en de bijbehorende vormgeving.
+- `box3-tool.mjs`, `box3-math.mjs` en `box3.css`: box 3-berekening voor 2026, inclusief fiscale partner en optionele schulden.
 - `mortgage-math.mjs`: onafhankelijke rekenlogica voor annuïtaire en lineaire hypotheken.
 - `mortgage-income.mjs` en `mortgage-income-data.mjs`: inkomensindicatie met officiële financieringslastpercentages van 2026.
 - `mortgage-maximum.mjs`: vaste uitgangspunten voor Maximaal lenen en de aankoopruimte per energielabel voor 2026.
 - `tests/*.test.mjs`: automatische tests voor de financiële berekeningen en inkomensnormen.
 - `assets/`: lokale fotografie, lettertypen en favicon. Bronnen staan in `assets/SOURCES.txt`.
 
-Dit is een statische website zonder buildstap of externe JavaScript-afhankelijkheden. Alle assetpaden zijn relatief, zodat de website ook werkt op een GitHub Pages-projectadres met een repositorynaam in het pad.
+Dit is een statische website met een templatebuild en zonder externe JavaScript-afhankelijkheden. Alle assetpaden zijn relatief, zodat de website ook werkt op een GitHub Pages-projectadres met een repositorynaam in het pad.
 
 ## Publiceren met GitHub Pages
 
@@ -28,9 +29,9 @@ Het definitieve websiteadres verschijnt bij de geslaagde Pages-deployment en in 
 
 ## Contact en privacy
 
-Het contactformulier opent een voorbereid bericht in het e-mailprogramma van de bezoeker. Het verstuurt of bewaart geen gegevens automatisch. De spaarplanner rekent lokaal in de browser, zonder rente of rendement, en geeft geen persoonlijk financieel advies. Ook de hypotheekrekentool verwerkt en bewaart geen gegevens op een server.
+Het contactformulier opent een voorbereid bericht in het e-mailprogramma van de bezoeker. Het verstuurt of bewaart geen gegevens automatisch. Maximaal lenen en de box 3-tool rekenen lokaal in de browser. Ze versturen of bewaren geen inkomens- of vermogensgegevens op een server.
 
-De externe hypotheekberekening opent op de website van Nationale Hypotheek. Er zijn geen analysetrackers of advertentiecookies toegevoegd.
+Beide rekentools zijn onderdeel van de eigen website. Er zijn geen analysetrackers of advertentiecookies toegevoegd.
 
 ## Controle
 
@@ -42,9 +43,15 @@ node --check app.js
 
 ## Hypotheekrekentool
 
-De tool berekent een indicatie van de maximale hypotheek op bruto jaarinkomen en energielabel, bruto maandlasten bij een leningbedrag of een theoretisch leningbedrag bij een zelfgekozen bruto maandbudget. Maximaal lenen vraagt alleen eigen bruto inkomen, optioneel partnerinkomen en het energielabel. De uitkomst toont het leningbedrag, de bijbehorende bruto maandlast en de vaste uitgangspunten onder “Op basis van:”. In de twee andere standen blijven annuïtair en lineair aflossen, een instelbare rente en looptijd beschikbaar, met een uitsplitsing en jaarlijkse restschuld.
+Maximaal lenen vraagt alleen eigen bruto inkomen, optioneel partnerinkomen en het energielabel. De uitkomst toont het leningbedrag, de bijbehorende bruto maandlast en de vaste uitgangspunten onder “Op basis van:”. De rekenlogica, normen, invoerwaarden en uitgangspunten zijn ongewijzigd bij de vervanging van de andere tools.
 
-Dit is een rekenvoorbeeld met één leningdeel en een constante rekenrente voor de hele looptijd. Maximaal lenen rekent vast met 4,00%, 10 jaar rentevast en 30 jaar annuïtair aflossen, zonder overige verplichtingen. De 4,00% is een illustratie, geen actuele bankrente of aanbieding; NHG en kortingen zijn niet getoetst. De stand gebruikt de officiële financieringslastpercentages en labelruimte van 2026. Instellingen uit de andere standen beïnvloeden deze vaste berekening niet. Die andere twee standen toetsen geen leencapaciteit. Een geldverstrekker moet bestendigheid van inkomsten, persoonlijke verplichtingen, woningwaarde en acceptatievoorwaarden apart beoordelen. Bij de budgetmodus wordt voor lineair aflossen de hoogste, eerste maandlast gebruikt. Maximaal lenen rondt het totale leningbedrag naar beneden af op hele euro’s en berekent de getoonde maandlast bij precies dat bedrag. De budgetmodus rondt het leningbedrag alleen bij weergave naar beneden af.
+De berekening gebruikt 4,00% als voorbeeldrente, 10 jaar rentevast en 30 jaar annuïtair aflossen, zonder overige verplichtingen. De 4,00% is geen actuele bankrente of aanbieding; NHG en kortingen zijn niet getoetst. De officiële financieringslastpercentages en labelruimte van 2026 blijven gelden. Een geldverstrekker moet bestendigheid van inkomsten, persoonlijke verplichtingen, woningwaarde en acceptatievoorwaarden apart beoordelen. Het leningbedrag wordt naar beneden afgerond op hele euro’s; de maandlast hoort bij precies dat bedrag.
+
+## Box 3-berekening
+
+De andere rekentool schat de box 3-belasting over privévermogen op 1 januari 2026. Spaargeld, beleggingen/ander bezit, een fiscale partner en optionele box 3-schulden worden ondersteund. De percentages voor banktegoeden en schulden zijn voorlopig. Werkelijk rendement, bijzondere vrijstellingen en individuele belastingaangiften vallen buiten dit model. Zie [box 3-bronnen, formule en onderhoud](docs/box3.md).
+
+Maandlasten, maandbudget en de spaarplanner zijn uit het actieve aanbod verwijderd. De oude budgetpagina is alleen nog een noindex-doorverwijzing. Menu's, footer, keuzehulp, chatbot en artikelen verwijzen naar de twee huidige tools.
 
 De financiële tests worden ook in GitHub Actions uitgevoerd vóór publicatie:
 
@@ -72,7 +79,8 @@ Achtergrondinformatie: [AFM over betaalbaarheid](https://www.afm.nl/nl-nl/consum
 - `diensten.html`: hypotheekadvies, volgende levensfase en vermogensopbouw.
 - `werkwijze.html`: kennismaken, inzicht, advies en begeleiding.
 - `over-ons.html`: ons verhaal, missie, visie en waarden.
-- `rekentools.html`: hypotheekindicatie op inkomen, maandlasten en spaarplanner.
+- `rekentools.html`: Maximaal lenen en de box 3-berekening.
+- `budgetplanner.html`: uitsluitend een noindex-doorverwijzing voor oude links.
 - `veelgestelde-vragen.html`: antwoorden over kennismaken, kosten en advies.
 - `contact.html`: contactgegevens en het kennismakingsformulier.
 
@@ -84,7 +92,7 @@ Bewerk pagina-inhoud in `src/pages/`. De gedeelde navigatie en footer staan in `
 
 Nieuwe dienstenpagina’s: `hypotheekadvies.html` en `beleggen.html`. Privacy is rechtstreeks beschikbaar op `privacy.html`. De ongebruikte service-, contact- en privacydialogs zijn verwijderd; contact verloopt alleen op de contactpagina, via een mailconcept of het kopiëren van het bericht. Er is geen formulierbackend toegevoegd.
 
-Zie [verwerking van de analyse](docs/analysis-implementation.md), [gebruikersonderzoek dat nog uitgevoerd moet worden](docs/usability-testplan.md) en [normbeheer](docs/norm-maintenance.md). De voorgenomen tarieven zijn op 3 december 2026 ingevuld uit het door de gebruiker aangeleverde financiële plan voor 2027: hypotheekadvies € 3.000 per dossier, financiële planning € 450, een afzonderlijke jaarlijkse evaluatie € 350 en beleggingsadvies 1,0% per jaar over het belegde vermogen. Btw-behandeling en definitieve opdrachtvoorwaarden blijven open; de adviesfee is geen all-in fondsvergoeding. Zie [de bronverwerking en afbakening](docs/revenue-model.md). Onbevestigde bedrijfsgegevens en partnernamen zijn niet ingevuld.
+Zie [verwerking van de analyse](docs/analysis-implementation.md), [gebruikersonderzoek dat nog uitgevoerd moet worden](docs/usability-testplan.md) en [normbeheer](docs/norm-maintenance.md). De actuele dienstverlening en tarieven staan in [het verdienmodel](docs/revenue-model.md). Alleen door de gebruiker aangeleverde partnernamen worden vermeld.
 
 De build genereert sitemap.xml en robots.txt. Op een GitHub Pages-projectsite staat dat robots-bestand onder het projectpad; de hostbrede robots-URL op `/robots.txt` valt buiten deze repository. De sitemap gebruikt de canonical-URL’s van dit project. Lighthouse en echte gebruikers-/schermlezertests zijn nog niet uitgevoerd.
 

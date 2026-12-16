@@ -8,7 +8,7 @@ on:
       - "*.css"
       - "*.js"
       - "mortgage-*.mjs"
-      - "budget-*.mjs"
+      - "box3-*.mjs"
       - "intranet*.mjs"
       - "site-interactions.mjs"
       - "chat-assistant.mjs"

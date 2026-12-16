@@ -18,14 +18,15 @@ revision.update(await readFile(path.join(root, 'intranet-payload.json')));
 for (const source of sources.values()) revision.update(source);
 for (const asset of assetContents) revision.update(asset);
 const version = revision.digest('hex').slice(0, 10);
+const unindexedPages = new Set(['intranet.html', 'budgetplanner.html']);
 const aboutPages = new Set(['over-ons.html', 'voor-wie.html', 'missie-visie-strategie.html', 'duurzaamheidsstrategie.html', 'team.html']);
 const servicePages = new Set(['diensten.html', 'tarieven.html', 'hypotheekadvies.html', 'beleggen.html', 'partners.html', 'werkwijze.html', 'vergelijkingskaart.html']);
 for (const name of files) {
   const source = sources.get(name);
-  const parent = aboutPages.has(name) ? 'over-ons.html' : servicePages.has(name) ? 'diensten.html' : name.startsWith('blog-') ? 'blog.html' : name === 'budgetplanner.html' ? 'rekentools.html' : null;
+  const parent = aboutPages.has(name) ? 'over-ons.html' : servicePages.has(name) ? 'diensten.html' : name.startsWith('blog-') ? 'blog.html' : null;
   let active = header.replaceAll(`href="${name}"`, `href="${name}" aria-current="page"`);
   if (parent && parent !== name) active = active.replaceAll(`href="${parent}"`, `href="${parent}" aria-current="true"`);
-  const publicChat = name === 'intranet.html' ? '' : chat;
+  const publicChat = unindexedPages.has(name) ? '' : chat;
   const title = decodeHtml(source.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? '');
   const description = decodeHtml(source.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? '');
   const image = decodeHtml(source.match(/<meta property="og:image" content="([^"]*)"/)?.[1] ?? '');
@@ -40,6 +41,6 @@ for (const name of files) {
   await writeFile(path.join(root, name), page);
 }
 const base = SITE_BASE;
-await writeFile(path.join(root, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + files.filter(name => name !== 'intranet.html').map(name => `  <url><loc>${base}${name === 'index.html' ? '' : name}</loc></url>`).join('\n') + '\n</urlset>\n');
+await writeFile(path.join(root, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + files.filter(name => !unindexedPages.has(name)).map(name => `  <url><loc>${base}${name === 'index.html' ? '' : name}</loc></url>`).join('\n') + '\n</urlset>\n');
 await writeFile(path.join(root, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${base}sitemap.xml\n`);
 console.log(`Built ${files.length} pages, sitemap and robots.txt. Version ${version}.`);

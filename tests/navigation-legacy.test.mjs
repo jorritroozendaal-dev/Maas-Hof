@@ -26,3 +26,9 @@ test('old homepage links still reach calculators and the customer journey withou
   assert.equal(load('https://example.com/Maas-Hof/index.html#hypotheek-berekenen').replaced,'https://example.com/Maas-Hof/rekentools.html#hypotheek-berekenen');
   assert.equal(load('https://example.com/Maas-Hof/index.html#onze-aanpak').replaced,'https://example.com/Maas-Hof/werkwijze.html#onze-aanpak');
 });
+test('retired calculator links reach box 3 while active tool anchors never redirect to themselves',()=>{
+  for(const href of ['https://example.com/Maas-Hof/budgetplanner.html?v=current#budgetplanner','https://example.com/Maas-Hof/rekentools.html?v=current#eerste-inzicht']) {
+    assert.equal(load(href).replaced,'https://example.com/Maas-Hof/rekentools.html?v=current#box-3-berekenen');
+  }
+  for(const hash of ['#box-3-berekenen','#hypotheek-berekenen']) assert.equal(load('https://example.com/Maas-Hof/rekentools.html'+hash).replaced,undefined);
+});

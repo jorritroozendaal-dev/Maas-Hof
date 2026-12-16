@@ -1,0 +1,51 @@
+.box3-section{padding-block:52px;scroll-margin-top:120px}
+.box3-heading{max-width:880px;margin-bottom:30px}
+.box3-heading h2{font-size:clamp(32px,3.8vw,46px);line-height:1.2;margin-bottom:20px}
+.box3-heading>p:not(.eyebrow){color:var(--muted);font-size:16px;line-height:1.8;margin-top:16px}
+.box3-layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:30px;align-items:start}
+.box3-form,.box3-result-panel{padding:clamp(24px,3vw,38px);border:1px solid #bfd1b4;border-radius:12px;min-width:0}
+.box3-form{background:#f8faf5}
+.box3-result-panel{background:#e1ecda;border-top:4px solid #607f54}
+.box3-field{margin-bottom:26px}
+.box3-field label{display:block;font-size:16px;font-weight:600;line-height:1.5;margin-bottom:9px}
+.box3-input{display:flex;align-items:center;gap:12px;border:1px solid #82957c;border-radius:9px;background:#fff;padding-inline:14px}
+.box3-input span{color:var(--green)}
+.box3-input input{width:100%;min-width:0;min-height:52px;border:0;background:transparent;padding:12px 0;font:inherit;color:var(--ink)}
+.box3-input:focus-within{outline:2px solid var(--green);outline-offset:3px}
+.box3-input input:focus{outline:none}
+.box3-field small,.box3-partner-help,.box3-local{display:block;color:var(--muted);font-size:14px;line-height:1.7;margin-top:9px}
+.box3-partner{display:flex;flex-direction:row;align-items:flex-start;gap:12px;font-size:16px;line-height:1.6;min-height:44px;cursor:pointer}
+.box3-partner input{appearance:auto;flex-shrink:0;width:20px;height:20px;margin-top:3px;accent-color:var(--green)}
+.box3-partner-help{margin:0 0 12px 32px}
+.box3-partner-note{font-size:14px;line-height:1.7;color:var(--green);margin:12px 0}
+.box3-debt-details{margin-block:20px;border-block:1px solid var(--line)}
+.box3-debt-details summary{min-height:48px;padding-block:14px;font-size:15px;line-height:1.6}
+.box3-debt-details summary:after{content:'+';font-size:22px;line-height:1}
+.box3-debt-details[open] summary:after{content:'−'}
+.box3-debt-details .box3-field{margin:12px 0 22px}
+.box3-actions{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:24px}
+.box3-clear{min-height:44px;padding:8px 0;color:var(--green);font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.box3-error{color:#8b2525;font-size:15px;line-height:1.7;margin-top:16px}
+.box3-section [hidden]{display:none!important}
+.box3-result-panel h3{font-family:var(--serif);font-size:28px;line-height:1.3;margin:0 0 20px}
+.box3-result-panel p{font-size:15px;line-height:1.8;color:var(--muted)}
+.box3-tax{display:block;font-family:var(--serif);font-size:clamp(42px,4vw,60px);line-height:1.2;color:var(--green);margin-top:8px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.box3-result-period{display:block;font-size:15px;margin-bottom:18px;color:var(--green)}
+.box3-breakdown{margin-block:24px}
+.box3-breakdown>div{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding-block:12px;border-bottom:1px solid #b2c5a6;font-size:14px;line-height:1.65}
+.box3-breakdown dd{margin:0;white-space:nowrap;font-variant-numeric:tabular-nums}
+.box3-detail{border-bottom:1px solid #b2c5a6;margin-block:16px}
+.box3-detail summary{font-size:14px;padding-block:14px;min-height:44px}
+.box3-detail summary:after{content:'+';font-size:22px}
+.box3-detail[open] summary:after{content:'−'}
+.box3-basis{font-size:14px;line-height:1.8;margin-block:24px}
+.box3-basis h4{font-family:var(--sans);font-size:16px;margin-bottom:12px}
+.box3-basis ul{padding-left:20px}
+.box3-basis li+li{margin-top:8px}
+.box3-info{max-width:950px;margin-top:32px;font-size:15px;line-height:1.85;color:var(--muted)}
+.box3-info p+p{margin-top:16px}
+.box3-info a{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+#box3-results{scroll-margin-top:120px}
+#box3-results:focus{outline:2px solid var(--green);outline-offset:6px;border-radius:6px}
+@media(max-width:850px){.box3-layout{grid-template-columns:minmax(0,1fr)}.box3-section{padding-block:36px}}
+@media(max-width:450px){.box3-breakdown>div{flex-direction:column;gap:3px}.box3-form,.box3-result-panel{padding:24px 20px}}

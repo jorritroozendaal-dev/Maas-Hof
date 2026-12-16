@@ -18,8 +18,8 @@ const TOPICS = {
     questions: ['Wat heb je maandelijks voor privé nodig?', 'Welke ruimte wil je in je onderneming houden?'],
     verkennen: {
       title: 'Breng werk en privé samen.',
-      description: 'Begin bij je privé-uitgaven en het bedrag dat je daarvoor beschikbaar hebt. Bekijk daarna welke vragen je ondernemerschap en woonplannen met elkaar verbinden.',
-      primary: ['budgetplanner.html#budgetplanner', 'Breng je maandbudget in beeld'],
+      description: 'Lees hoe ondernemerschap, wisselend inkomen en woonplannen samenhangen. Breng je vragen en de benodigde gegevens voor een adviesgesprek in beeld.',
+      primary: ['hypotheekadvies.html#onze-aanpak', 'Verken je hypotheek als ondernemer'],
       secondary: ['voor-wie.html', 'Lees over ondernemen en privé'],
     },
     concreet: {
@@ -33,9 +33,9 @@ const TOPICS = {
     questions: ['Wanneer wil je bij het geld kunnen?', 'Welke buffer houd je apart?'],
     verkennen: {
       title: 'Geef je geld een bestemming.',
-      description: 'Begin bij je doel, beschikbare buffer en termijn. Lees welke afwegingen bij sparen en beleggen horen en maak een spaardoel concreet.',
+      description: 'Begin bij je doel, beschikbare buffer en termijn. Lees welke afwegingen bij sparen en beleggen horen en verken de belasting over je privévermogen.',
       primary: ['blog-sparen-of-beleggen.html', 'Verken sparen en beleggen'],
-      secondary: ['rekentools.html#eerste-inzicht', 'Maak je spaardoel concreet'],
+      secondary: ['rekentools.html#box-3-berekenen', 'Bereken je box 3-indicatie'],
     },
     concreet: {
       title: 'Bereid je vermogensvraag voor.',
@@ -44,19 +44,19 @@ const TOPICS = {
       secondary: ['tarieven.html#beleggingsadviesfee', 'Lees over de adviesvergoeding'],
     },
   },
-  budget: {
-    questions: ['Welke uitgaven komen niet iedere maand terug?', 'Hoeveel ruimte wil je voor sparen houden?'],
+  box3: {
+    questions: ['Wat waren je spaargeld en beleggingen op 1 januari?', 'Neem je een fiscale partner of schulden in box 3 mee?'],
     verkennen: {
-      title: 'Ontdek wat er maandelijks overblijft.',
-      description: 'Zet inkomsten, uitgaven en je spaardoel naast elkaar. Een eerste overzicht helpt om te zien welke kosten je nog wilt uitzoeken.',
-      primary: ['budgetplanner.html#budgetplanner', 'Open de budgetplanner'],
-      secondary: ['blog-sparen-of-beleggen.html', 'Geef je buffer een plek'],
+      title: 'Krijg inzicht in box 3.',
+      description: 'Verken de belasting over je spaargeld, beleggingen en ander privébezit. De rekentool laat zien met welke uitgangspunten wordt gerekend.',
+      primary: ['rekentools.html#box-3-berekenen', 'Bereken je box 3-indicatie'],
+      secondary: ['beleggen.html', 'Lees over beleggen en vermogen'],
     },
     concreet: {
-      title: 'Vergelijk je huidige en nieuwe situatie.',
-      description: 'Een andere woning of verandering in werk? Maak beide situaties concreet in je maandbudget en neem de verschillen mee naar een gesprek.',
-      primary: ['budgetplanner.html#budgetplanner', 'Maak je maandbudget'],
-      secondary: ['contact.html#contactformulier', 'Bespreek je volgende stap'],
+      title: 'Bereid je vermogensvraag voor.',
+      description: 'Maak een indicatie en noteer welke vragen je hebt over je vermogen. De tool vervangt geen belastingaangifte of persoonlijke beoordeling.',
+      primary: ['rekentools.html#box-3-berekenen', 'Bekijk je box 3-indicatie'],
+      secondary: ['contact.html#contactformulier', 'Bespreek je vermogensvraag'],
     },
   },
 };

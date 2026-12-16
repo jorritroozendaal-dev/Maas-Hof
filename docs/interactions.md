@@ -4,7 +4,7 @@ De gebruiker wil de website iets speelser en interactiever, met behoud van de ru
 
 ## Keuzehulp op de homepage
 
-Na het eerste homepageblok en de vertrouwensbalk staat “Waar wil jij mee aan de slag?”. De bezoeker kiest een onderwerp (wonen, ondernemen, vermogen of maandbudget) en daarna of hij zich oriënteert of een concrete vraag heeft. Acht combinaties leiden naar bestaande artikelen, tools en informatiepagina's.
+Na het eerste homepageblok en de vertrouwensbalk staat “Waar wil jij mee aan de slag?”. De bezoeker kiest een onderwerp (wonen, ondernemen, vermogen of box 3) en daarna of hij zich oriënteert of een concrete vraag heeft. Acht combinaties leiden naar bestaande artikelen, tools en informatiepagina's.
 
 De uitkomst is een route op deze website, met twee voorbereidingsvragen en twee vervolglinks. Er wordt geen persoonlijk financieel advies, risicoprofiel, score of leencapaciteit bepaald. Er worden geen bedragen of persoonsgegevens gevraagd. De keuzes bestaan alleen in de geopende pagina; er is geen opslag, tracking of netwerkverzoek vanuit deze interactie.
 

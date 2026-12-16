@@ -82,7 +82,7 @@ const answers = {
   "mortgage": {
     "text": [
       "Als ondernemer kan je inkomen wisselen. Jaaromzet is daarom niet hetzelfde als persoonlijk toetsinkomen. Voor een hypotheek worden onder meer je inkomenshistorie, verplichtingen, eigen geld en de voorwaarden van de geldverstrekker beoordeeld.",
-      "Begin met een indicatie en je maandbudget. Wat je maximaal kunt lenen, is niet automatisch wat prettig of verantwoord is om te besteden."
+      "Begin met de tool Maximaal lenen en leg de uitkomst naast je werkelijke uitgaven. Wat je maximaal kunt lenen, is niet automatisch wat prettig of verantwoord is om te besteden."
     ],
     "links": [
       [
@@ -188,46 +188,31 @@ const answers = {
   },
   "tools": {
     "text": [
-      "Je kunt een hypotheekindicatie en bruto maandlasten bekijken, werken aan een spaardoel of je eigen maandbudget invullen. De tools rekenen lokaal in je browser. Ze geven inzicht en indicaties, geen persoonlijk advies of toezegging van een geldverstrekker."
+      "Onze website heeft twee rekentools: Maximaal lenen voor een hypotheekindicatie en Box 3 berekenen voor belasting over je privévermogen. Ze rekenen lokaal in je browser. De uitkomsten zijn indicaties, geen hypotheekaanbod of persoonlijke belastingaangifte."
     ],
     "links": [
       [
-        "rekentools.html",
-        "Bekijk de rekentools"
+        "rekentools.html#hypotheek-berekenen",
+        "Bereken maximaal lenen"
       ],
       [
-        "budgetplanner.html#budgetplanner",
-        "Vul je maandbudget in"
-      ]
-    ]
-  },
-  "budget": {
-    "text": [
-      "In de budgetplanner vul je netto inkomsten en uitgaven in, zoals wonen, gas, water, licht, boodschappen en vervoer. Neem ook reserveringen voor onderhoud en onregelmatige uitgaven mee. Zo zie je welke ruimte overblijft. De invoer blijft in je browser en wordt niet naar ons verstuurd."
-    ],
-    "links": [
-      [
-        "budgetplanner.html#budgetplanner",
-        "Open de budgetplanner"
-      ],
-      [
-        "hypotheekadvies.html",
-        "Bekijk de samenhang met wonen"
+        "rekentools.html#box-3-berekenen",
+        "Bereken je box 3-indicatie"
       ]
     ]
   },
   "calculation": {
     "text": [
-      "Ik reken hier niet met persoonlijke bedragen en kan niet beoordelen hoeveel jij verantwoord kunt lenen of beleggen. Gebruik voor een eerste berekening de rekentools. Een adviseur beoordeelt de uitkomst in de context van je volledige situatie. Deel hier geen inkomensgegevens, rekeningnummers of documenten."
+      "Ik reken hier niet met persoonlijke bedragen. Gebruik Maximaal lenen voor een hypotheekindicatie of Box 3 voor een schatting van vermogensbelasting. Een adviseur beoordeelt de uitkomst in de context van je volledige situatie. Deel hier geen inkomensgegevens, rekeningnummers of documenten."
     ],
     "links": [
       [
         "rekentools.html#hypotheek-berekenen",
-        "Naar de hypotheekindicatie"
+        "Naar Maximaal lenen"
       ],
       [
-        "contact.html#contactformulier",
-        "Bespreek je persoonlijke vraag"
+        "rekentools.html#box-3-berekenen",
+        "Naar Box 3 berekenen"
       ]
     ]
   },
@@ -360,6 +345,21 @@ const answers = {
         "Naar persoonlijk contact"
       ]
     ]
+  },
+  "box3": {
+    "text": [
+      "De box 3-tool geeft een indicatie voor belastingjaar 2026 over spaargeld, beleggingen en ander privébezit op 1 januari. Een fiscale partner en eventuele schulden in box 3 kun je meenemen. De percentages voor spaargeld en schulden zijn voorlopig. De tool berekent geen werkelijk rendement of persoonlijke belastingaangifte."
+    ],
+    "links": [
+      [
+        "rekentools.html#box-3-berekenen",
+        "Open de box 3-berekening"
+      ],
+      [
+        "beleggen.html",
+        "Lees over beleggen en vermogen"
+      ]
+    ]
   }
 };
 
@@ -371,6 +371,7 @@ export function getChatAnswer(question) {
   if (/welk(e)? (aandelen?|fonds|etf|belegging)|moet ik .*(kopen|beleggen)|gegarandeerd|garandeer|zeker rendement|belastingadvies|fiscaal advies/.test(q)) return answers.advice;
   const fees = /kosten|kost |tarie|verdienmodel|vergoeding|provisie|btw|adviesfee|betaal|prijs|prijzen/;
   if (/hoeveel (kan|kunnen|mag|mogen) (ik|we|wij)|wat kan ik lenen/.test(q)) return answers.calculation;
+  if (/box\s*3|vermogensbelasting|vermogensrendementsheffing|heffingsvrij/.test(q)) return answers.box3;
   if (/\d/.test(q)) {
     if (fees.test(q) && !/\b(ik|mijn|wij|we|ons|onze|partner)\b/.test(q)) return answers.costs;
     return answers.calculation;
@@ -384,7 +385,7 @@ export function getChatAnswer(question) {
   if (/\ba\.?s\.?r\.?\b|\basn\b|hypotheekaanbieders?|partner|notaris|taxateur|samenwerking/.test(q)) return answers.partners;
   if (/rente|rentepercentage/.test(q)) return answers.rates;
   if (/hypothe|woning|huis kopen/.test(q) && /beleg|vermogen/.test(q)) return answers.whole;
-  if (/budget|boodschappen|gas.water|netto|uitgaven|maandbudget/.test(q)) return answers.budget;
+  if (/budget|boodschappen|gas.water|netto|uitgaven|maandbudget/.test(q)) return answers.tools;
   if (fees.test(q)) return answers.costs;
   if (/reken|tool|calculator|spaardoel/.test(q)) return answers.tools;
   if (/hypothe|woning|huis kopen|maandlast|lenen/.test(q)) return answers.mortgage;

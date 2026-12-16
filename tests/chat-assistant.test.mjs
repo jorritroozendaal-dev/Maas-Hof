@@ -63,14 +63,14 @@ test('curated questions cover the main website subjects and all links exist', ()
     'Hoe werkt het huisfonds?', 'Hoe vul ik mijn maandbudget in?', 'Wat is de actuele rente?',
     'Wat is de duurzaamheidsstrategie?', 'Wie zijn jullie?', 'Wat is jullie missie?',
     'Hoe werkt de customer journey?', 'Hebben jullie een AFM vergunning?', 'Welke blogs zijn er?',
-    'Hoe gaan jullie om met privacy?', 'Wat is de samenhang tussen hypotheek en vermogen?',
+    'Hoe werkt box 3?', 'Wat is vermogensbelasting?', 'Hoe gaan jullie om met privacy?', 'Wat is de samenhang tussen hypotheek en vermogen?',
     'Waarom werken jullie met a.s.r.?', 'Waarom werken jullie met ASN Bank?',
   ]) {
     const answer = getChatAnswer(question);
     assert.ok(answer.text.length && answer.links.length, question);
     assert.doesNotMatch(answer.text.join(' '), /geen betrouwbaar websiteantwoord/, question);
     for (const [href, label] of answer.links) {
-      assert.match(href, /^[a-z-]+\.html(?:#[a-z-]+)?$/);
+      assert.match(href, /^[a-z-]+\.html(?:#[a-z0-9-]+)?$/);
       assert.ok(label.length > 8);
       const [file, hash] = href.split('#');
       const target = read(`src/pages/${file}`);
@@ -223,7 +223,7 @@ test('the build includes one closed helper and versioned assets on every public 
   assert.equal(files.length, 24);
   for (const name of files) {
     const html = read(name);
-    if (name === 'intranet.html') {
+    if (name === 'intranet.html' || name === 'budgetplanner.html') {
       assert.doesNotMatch(html, /id="site-chat"|src="chat-assistant|href="chat-assistant/);
       continue;
     }
