@@ -134,3 +134,17 @@ main p a:not(.button):hover,main li a:hover,.brand-promise a:hover{color:#426e55
 .service-overview-grid>a>span:last-child{margin-top:auto}
 .service-overview-grid>a:focus-visible{outline:3px solid var(--green);outline-offset:4px}
 @media(max-width:1000px){.service-entry-grid.service-overview-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Selected mortgage providers, with equal space for their offer and conditions. */
+.mortgage-provider-grid{align-items:stretch}
+.mortgage-provider-grid .provider-card{display:flex;flex-direction:column;min-width:0;padding:clamp(24px,3vw,38px)}
+.mortgage-provider-grid h3{font-family:var(--serif);font-size:42px;line-height:1.15;letter-spacing:-.025em;margin:0;color:var(--green)}
+.mortgage-provider-grid .provider-focus{font-family:var(--serif);font-size:27px;line-height:1.3;color:var(--green);margin:14px 0 24px}
+.mortgage-provider-grid p:not(.provider-focus){font-size:16px;line-height:1.85}
+.mortgage-provider-grid .provider-source{align-self:flex-start;max-width:100%;margin-top:auto;padding-top:24px}
+.provider-source svg,.provider-benefits .button svg{flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.provider-benefits{padding:clamp(26px,4vw,48px);margin-block:18px 32px;background:var(--leaf-panel,#e1ecda);border:1px solid #b9cdae;border-top:4px solid var(--forest-edge,#607f54);border-radius:10px}
+.provider-benefits h2{font-size:clamp(30px,3.5vw,42px);line-height:1.2;margin-bottom:24px}
+.provider-benefits>p:not(.eyebrow){max-width:920px;font-size:17px;line-height:1.85;color:var(--muted);margin-top:18px}
+.provider-benefits>p.provider-promise{font-family:var(--serif);font-size:clamp(25px,2.7vw,32px);line-height:1.4;color:var(--green);margin-top:28px}
+@media(max-width:800px){.mortgage-provider-grid{grid-template-columns:minmax(0,1fr)}.mortgage-provider-grid .provider-focus{font-size:25px}.provider-benefits>p:not(.eyebrow){font-size:16px}}

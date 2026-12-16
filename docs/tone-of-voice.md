@@ -6,6 +6,8 @@ Gebruik geen onnodige nadrukaccenten. Schrijf voor, en, een en echt zonder extra
 
 Maas & Hof is volgens de laatste gebruikersinstructie een echt financieel advieskantoor. Beschrijf de dienstverlening en tarieven als actueel. De vroegere concept- en 2027-teksten zijn vervallen. Financiële planning is geen afzonderlijke aangeboden dienst. De actuele tarieven en afbakening staan in [het verdienmodel](revenue-model.md). Verzin geen registratie- of vergunningnummers, partnernamen of btw-behandeling.
 
+De gebruiker heeft a.s.r. en ASN Bank aangeleverd als geselecteerde hypotheekaanbieders. Hun beschrijving staat op de partnerpagina. Neem alleen door de gebruiker aangeleverde samenwerkingen op; voeg geen andere banknamen of vergoedingsafspraken toe. Zie [hypotheekaanbieders en bronnen](mortgage-providers.md).
+
 # Tekststijl — 3 december 2026
 
 De teksten spreken jonge ondernemers van 25 tot 40 jaar direct aan met je/jij. Dit geldt ook voor alle persoonlijke teamteksten: gebruik je, jij en jouw in plaats van u en uw. Ook starters, doorstromers en andere werkenden kunnen zich in de beschreven situaties herkennen. Gebruik korte zinnen, concrete woorden en één hoofdgedachte per alinea. Koppen noemen een herkenbare vraag of ambitie; knoppen benoemen de volgende stap.

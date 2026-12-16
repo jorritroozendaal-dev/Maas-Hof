@@ -64,6 +64,7 @@ test('curated questions cover the main website subjects and all links exist', ()
     'Wat is de duurzaamheidsstrategie?', 'Wie zijn jullie?', 'Wat is jullie missie?',
     'Hoe werkt de customer journey?', 'Hebben jullie een AFM vergunning?', 'Welke blogs zijn er?',
     'Hoe gaan jullie om met privacy?', 'Wat is de samenhang tussen hypotheek en vermogen?',
+    'Waarom werken jullie met a.s.r.?', 'Waarom werken jullie met ASN Bank?',
   ]) {
     const answer = getChatAnswer(question);
     assert.ok(answer.text.length && answer.links.length, question);

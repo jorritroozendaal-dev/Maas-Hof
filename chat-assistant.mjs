@@ -173,12 +173,12 @@ const answers = {
   },
   "partners": {
     "text": [
-      "Bij een woning of belegging kunnen ook andere partijen betrokken zijn, zoals een geldverstrekker, taxateur, notaris of bewaarpartij. We bespreken wie wat doet en welke kosten apart gelden. Een verwijzing vervangt geen duidelijke opdracht- en prijsafspraken."
+      "Voor hypotheekadvies werken we met a.s.r. en ASN Bank. Op onze partnerpagina lees je waarom we deze aanbieders hebben gekozen en welke verduurzamingsmogelijkheden zij bieden. We bespreken ook de rol en kosten van andere betrokken partijen."
     ],
     "links": [
       [
-        "partners.html",
-        "Lees over rollen en samenwerking"
+        "partners.html#hypotheekaanbieders",
+        "Bekijk onze hypotheekaanbieders"
       ],
       [
         "tarieven.html#aanvullende-kosten",
@@ -381,7 +381,7 @@ export function getChatAnswer(question) {
   if (/meenemen|voorbereid|welke documenten|welke gegevens|jaarstukken|jaarcijfers/.test(q)) return answers.preparation;
   if (/financiele planning|diensten|producten|wat doen jullie|waarmee helpen|dienstverlening/.test(q)) return answers.services;
   if (/vergunning|afm|kifid|registr|vergelijkingskaart|status/.test(q)) return answers.status;
-  if (/partner|notaris|taxateur|samenwerking/.test(q)) return answers.partners;
+  if (/\ba\.?s\.?r\.?\b|\basn\b|hypotheekaanbieders?|partner|notaris|taxateur|samenwerking/.test(q)) return answers.partners;
   if (/rente|rentepercentage/.test(q)) return answers.rates;
   if (/hypothe|woning|huis kopen/.test(q) && /beleg|vermogen/.test(q)) return answers.whole;
   if (/budget|boodschappen|gas.water|netto|uitgaven|maandbudget/.test(q)) return answers.budget;
