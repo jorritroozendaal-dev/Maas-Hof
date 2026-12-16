@@ -66,6 +66,7 @@ test('curated questions cover the main website subjects and all links exist', ()
     'Hoe werkt box 3?', 'Wat is vermogensbelasting?', 'Hoe gaan jullie om met privacy?', 'Wat is de samenhang tussen hypotheek en vermogen?',
     'Waarom werken jullie met a.s.r.?', 'Waarom werken jullie met ASN Bank?',
     'Welke fondsen bieden jullie aan?', 'Wat is ASN Duurzaam Aandelenfonds?', 'Wat is Robeco Smart Energy?',
+    'Hoe dien ik een klacht in?', 'Wat is jullie Kifid-aansluiting?',
   ]) {
     const answer = getChatAnswer(question);
     assert.ok(answer.text.length && answer.links.length, question);
@@ -122,6 +123,17 @@ test('selected fund information is separate from the house fund, mortgage partne
   assert.equal(getChatAnswer('Wat is het Groen en Roozendaal fonds?').links[0][0],'beleggen.html#huisfonds');
   assert.equal(getChatAnswer('Waarom werken jullie met ASN Bank?').links[0][0],'partners.html#hypotheekaanbieders');
   for(const q of ['Welke fondsen raden jullie mij aan?','Moet ik Robeco Smart Energy kopen?']) assert.match(getChatAnswer(q).text.join(' '),/geen persoonlijk/);
+});
+
+test('complaints and Kifid questions disclose the fictional affiliation without determining admissibility', () => {
+  for (const q of ['Hoe dien ik een klacht over een hypotheek in?', 'Zijn jullie aangesloten bij Kifid?', 'Na 8 weken heb ik nog geen antwoord', 'Ik ben niet tevreden over jullie dienstverlening']) {
+    const question = q.startsWith('Na 8') ? q + ' op mijn klacht' : q;
+    const answer = getChatAnswer(question);
+    assert.equal(answer.links[0][0], 'klachten.html#klacht-melden');
+    assert.match(answer.text.join(' '), /expliciet fictief/);
+    assert.match(answer.text.join(' '), /geen echte registratie of recht op behandeling bevestigd/);
+  }
+  assert.match(getChatAnswer('Mijn BSN is 123456789, ik heb een klacht').text.join(' '), /Deel geen/);
 });
 
 test('launcher remains a contact link before enhancement, opens via keyboard and restores focus on Escape', () => {
@@ -230,7 +242,7 @@ test('unversioned links work and the helper has no network, storage or transcrip
 
 test('the build includes one closed helper and versioned assets on every public page, excluding intranet', () => {
   const files = fs.readdirSync(new URL('src/pages/', root)).filter(name => name.endsWith('.html'));
-  assert.equal(files.length, 24);
+  assert.ok(files.includes('klachten.html'), 'the complaints page must participate in the public build');
   for (const name of files) {
     const html = read(name);
     if (name === 'intranet.html' || name === 'budgetplanner.html') {

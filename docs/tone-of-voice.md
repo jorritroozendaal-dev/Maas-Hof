@@ -10,6 +10,8 @@ De gebruiker heeft a.s.r. en ASN Bank aangeleverd als geselecteerde hypotheekaan
 
 De gebruiker heeft ook vier geselecteerde beleggingsfondsen en hun aanbieders aangeleverd: ASN Duurzaam Aandelenfonds, BNP Paribas Funds Global Bond Opportunities, Robeco Smart Energy en Amundi CPR Climate Action. De toelichting staat op de beleggingspagina. Verzin geen verdeling, aandelenklasse, productkosten of samenstelling van het huisfonds. Zie [de fondsselectie](investment-funds.md).
 
+Voor de Kifid-vermelding vroeg de gebruiker expliciet om een fictieve aansluiting. Die is op de klachtenpagina duidelijk als fictief voorbeeld gemarkeerd; DEMO-MH is geen officieel nummer. Behoud die zichtbare uitleg in alle verwijzingen en de chatbot. De klachtenprocedure volgt de gelezen Kifid-bronnen, zonder een echte registratie of wettelijke goedkeuring te suggereren. Zie [de klachtenregeling](complaints.md).
+
 # Tekststijl — 3 december 2026
 
 De teksten spreken jonge ondernemers van 25 tot 40 jaar direct aan met je/jij. Dit geldt ook voor alle persoonlijke teamteksten: gebruik je, jij en jouw in plaats van u en uw. Ook starters, doorstromers en andere werkenden kunnen zich in de beschreven situaties herkennen. Gebruik korte zinnen, concrete woorden en één hoofdgedachte per alinea. Koppen noemen een herkenbare vraag of ambitie; knoppen benoemen de volgende stap.

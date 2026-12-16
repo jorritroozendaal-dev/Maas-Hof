@@ -361,6 +361,15 @@ const answers = {
       ]
     ]
   },
+  "complaints": {
+    "text": [
+      "Een klacht leg je eerst aan Maas & Hof voor via Contact@maasenhof.nl. Onze klachtenregeling beschrijft de stappen, reactietermijnen en mogelijke vervolgstappen. De Kifid-aansluiting op deze website is expliciet fictief; er is geen echte registratie of recht op behandeling bevestigd. Kifid bepaalt zelf of een klacht binnen zijn voorwaarden valt."
+    ],
+    "links": [
+      ["klachten.html#klacht-melden", "Zo meld je een klacht"],
+      ["klachten.html#kifid", "Voorwaarden en termijnen van Kifid"]
+    ]
+  },
   "selectedFunds": {
     "text": [
       "Op onze beleggingspagina lees je over vier geselecteerde fondsen: duurzame aandelen, wereldwijde obligaties, de energietransitie en klimaat. We leggen uit waarom ze bij onze aanpak passen. Welke keuze voor jou geschikt is, hangt af van je persoonlijke situatie."
@@ -383,6 +392,7 @@ export function getChatAnswer(question) {
   const q = question.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
   if (!q) return answers.welcome;
   if (/\b(bsn|iban|paspoort|wachtwoord|intranet|privacy|persoonsgegevens|opslaan|opgeslagen|bewaren|bewaard)\b|@/.test(q)) return answers.privacy;
+  if (/klacht|kifid|geschillen|niet tevreden|ontevreden/.test(q)) return answers.complaints;
   const catalogue = /\b(jullie|onze|geselecteerde|aangeboden)\b/.test(q) && /(?:beleggings)?fonds(?:en)?/.test(q);
   if (catalogue && !/moet ik|kopen|voor mij|geschikt|past.*mij|aanrad|raad|raden|gegarand|zeker rendement/.test(q)) return answers.selectedFunds;
   if (/welk(e)? (aandelen?|fonds|etf|belegging)|moet ik .*(kopen|beleggen)|gegarandeerd|garandeer|zeker rendement|belastingadvies|fiscaal advies/.test(q)) return answers.advice;
@@ -398,7 +408,7 @@ export function getChatAnswer(question) {
   if (/evaluat|jaarlijkse check|nazorg|jaargesprek/.test(q)) return answers.evaluation;
   if (/meenemen|voorbereid|welke documenten|welke gegevens|jaarstukken|jaarcijfers/.test(q)) return answers.preparation;
   if (/financiele planning|diensten|producten|wat doen jullie|waarmee helpen|dienstverlening/.test(q)) return answers.services;
-  if (/vergunning|afm|kifid|registr|vergelijkingskaart|status/.test(q)) return answers.status;
+  if (/vergunning|afm|registr|vergelijkingskaart|status/.test(q)) return answers.status;
   if (/\basn.*(?:impact|aandelenfonds)|global bond opportunities|smart energy|climate action|\b(robeco|amundi|cpram)\b/.test(q)) return answers.selectedFunds;
   if (/\ba\.?s\.?r\.?\b|\basn\b|hypotheekaanbieders?|partner|notaris|taxateur|samenwerking/.test(q)) return answers.partners;
   if (/rente|rentepercentage/.test(q)) return answers.rates;

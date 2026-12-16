@@ -5,7 +5,7 @@ const LABELS = {
   'tarieven.html': 'Tarieven', 'hypotheekadvies.html': 'Hypotheekadvies', 'beleggen.html': 'Beleggen en vermogen',
   'partners.html': 'Partners', 'werkwijze.html': 'Onze aanpak', 'vergelijkingskaart.html': 'Vergelijkingskaart',
   'rekentools.html': 'Rekentools', 'blog.html': 'Blog',
-  'contact.html': 'Contact', 'privacy.html': 'Privacy', 'veelgestelde-vragen.html': 'Veelgestelde vragen',
+  'contact.html': 'Contact', 'privacy.html': 'Privacy', 'veelgestelde-vragen.html': 'Veelgestelde vragen', 'klachten.html': 'Klachtenregeling',
 };
 export const canonicalFor = name => SITE_BASE + (name === 'index.html' ? '' : name);
 export function decodeHtml(value) {
