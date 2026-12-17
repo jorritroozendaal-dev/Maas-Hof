@@ -372,7 +372,7 @@ const answers = {
   },
   "selectedFunds": {
     "text": [
-      "Op onze beleggingspagina lees je over vier geselecteerde fondsen: duurzame aandelen, wereldwijde obligaties, de energietransitie en klimaat. We leggen uit waarom ze bij onze aanpak passen. Welke keuze voor jou geschikt is, hangt af van je persoonlijke situatie."
+      "Op onze beleggingspagina lees je over vier geselecteerde fondsen: duurzame aandelen, wereldwijde staatsobligaties, de energietransitie en impactbeleggingen. We leggen uit waarom ze bij onze aanpak passen. Welke keuze voor jou geschikt is, hangt af van je persoonlijke situatie."
     ],
     "links": [
       [
@@ -409,7 +409,7 @@ export function getChatAnswer(question) {
   if (/meenemen|voorbereid|welke documenten|welke gegevens|jaarstukken|jaarcijfers/.test(q)) return answers.preparation;
   if (/financiele planning|diensten|producten|wat doen jullie|waarmee helpen|dienstverlening/.test(q)) return answers.services;
   if (/vergunning|afm|registr|vergelijkingskaart|status/.test(q)) return answers.status;
-  if (/\basn.*(?:impact|aandelenfonds)|global bond opportunities|smart energy|climate action|\b(robeco|amundi|cpram)\b/.test(q)) return answers.selectedFunds;
+  if (/\basn.*(?:impact|aandelenfonds)|global dynamic duration|smart energy|global equities impact|\b(robeco|triodos)\b/.test(q)) return answers.selectedFunds;
   if (/\ba\.?s\.?r\.?\b|\basn\b|hypotheekaanbieders?|partner|notaris|taxateur|samenwerking/.test(q)) return answers.partners;
   if (/rente|rentepercentage/.test(q)) return answers.rates;
   if (/hypothe|woning|huis kopen/.test(q) && /beleg|vermogen/.test(q)) return answers.whole;

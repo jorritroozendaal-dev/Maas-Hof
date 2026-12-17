@@ -8,7 +8,7 @@ Maas & Hof is volgens de laatste gebruikersinstructie een echt financieel advies
 
 De gebruiker heeft a.s.r. en ASN Bank aangeleverd als geselecteerde hypotheekaanbieders. Hun beschrijving staat op de partnerpagina. Neem alleen door de gebruiker aangeleverde samenwerkingen op; voeg geen andere banknamen of vergoedingsafspraken toe. Zie [hypotheekaanbieders en bronnen](mortgage-providers.md).
 
-De gebruiker heeft ook vier geselecteerde beleggingsfondsen en hun aanbieders aangeleverd: ASN Duurzaam Aandelenfonds, BNP Paribas Funds Global Bond Opportunities, Robeco Smart Energy en Amundi CPR Climate Action. De toelichting staat op de beleggingspagina. Verzin geen verdeling, aandelenklasse, productkosten of samenstelling van het huisfonds. Zie [de fondsselectie](investment-funds.md).
+De gebruiker heeft ook vier geselecteerde beleggingsfondsen en hun aanbieders aangeleverd: ASN Duurzaam Aandelenfonds, Robeco QI Global Dynamic Duration, Robeco Smart Energy en Triodos Global Equities Impact Fund. De twee nieuwe teksten vervangen de eerdere obligatie- en klimaatfondskaarten. De toelichting staat op de beleggingspagina. Verzin geen verdeling, aandelenklasse, productkosten of samenstelling van het huisfonds. Zie [de fondsselectie](investment-funds.md).
 
 Voor de Kifid-vermelding vroeg de gebruiker expliciet om een fictieve aansluiting. Die is op de klachtenpagina duidelijk als fictief voorbeeld gemarkeerd; DEMO-MH is geen officieel nummer. Behoud die zichtbare uitleg in alle verwijzingen en de chatbot. De klachtenprocedure volgt de gelezen Kifid-bronnen, zonder een echte registratie of wettelijke goedkeuring te suggereren. Zie [de klachtenregeling](complaints.md).
 
