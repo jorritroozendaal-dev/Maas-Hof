@@ -4,8 +4,8 @@ De gebruiker heeft de eerdere bronaanname over een adviesconcept en een start in
 
 | Dienst | Tarief |
 | --- | --- |
-| Kennismaking | Gratis en vrijblijvend |
-| Hypotheekadvies | € 3.000 per dossier |
+| Kennismaking | Op onze kosten en vrijblijvend |
+| Hypotheekadvies en bemiddeling | € 3.000 per dossier aan advies- en bemiddelingskosten |
 | Doorlopend beleggingsadvies | 1,0% per jaar over het belegde vermogen |
 | Afzonderlijke jaarlijkse financiële evaluatie | € 350 per opdracht |
 

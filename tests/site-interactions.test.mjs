@@ -15,6 +15,7 @@ function page(name, version = 'testversion') {
   const nodes = new Map();
   const controls = [];
   const articles = [];
+  const sections = [];
   const radios = [];
   const doc = { activeElement: null };
   class Element {
@@ -37,15 +38,16 @@ function page(name, version = 'testversion') {
   }
   for (const match of html.matchAll(/<[a-z][^>]*>/g)) {
     const a = attrs(match[0]);
-    if (!a.id && a.type !== 'radio' && !('data-blog-filter' in a) && !('data-blog-topic' in a)) continue;
+    if (!a.id && a.type !== 'radio' && !('data-blog-filter' in a) && !('data-blog-topic' in a) && !('data-blog-section' in a)) continue;
     const node = new Element(a);
     if (a.id) nodes.set(a.id, node);
     if (a.type === 'radio') radios.push(node);
     if ('data-blog-filter' in a) controls.push(node);
     if ('data-blog-topic' in a) articles.push(node);
+    if ('data-blog-section' in a) sections.push(node);
   }
   doc.querySelector = s => nodes.get(s.slice(1)) ?? null;
-  doc.querySelectorAll = s => { assert.equal(s, '[data-blog-topic]'); return articles; };
+  doc.querySelectorAll = s => { assert.ok(['[data-blog-topic]', '[data-blog-section]'].includes(s)); return s === '[data-blog-topic]' ? articles : sections; };
   doc.createElement = () => new Element({});
   const form = nodes.get('start-route-form');
   if (form) {
@@ -58,7 +60,7 @@ function page(name, version = 'testversion') {
   }
   if (nodes.has('blog-filters')) nodes.get('blog-filters').querySelectorAll = s => { assert.equal(s, '[data-blog-filter]'); return controls; };
   return {
-    doc, nodes, form, radios, controls, articles, html,
+    doc, nodes, form, radios, controls, articles, sections, html,
     choose(group, value) { for (const r of radios.filter(r => r.attrs.name === group)) r.checked = r.value === value; form.fire('change'); },
     filter(topic) { controls.find(b => b.dataset.blogFilter === topic).fire('click'); },
     text(id) { return nodes.get(id).textContent; },
@@ -143,11 +145,11 @@ test('unversioned source links work and an incomplete choice does not retain a v
 test('blog filters include the featured article, update counts and expose exactly one pressed control', () => {
   const p = page('blog.html');
   assert.equal(p.nodes.get('blog-filters').hidden, true);
-  assert.equal(p.articles.length, 4);
+  assert.equal(p.articles.length, 6);
   assert.ok(p.articles.every(a => !a.hidden));
   initializeBlogFilters(p.doc);
   assert.equal(p.nodes.get('blog-filters').hidden, false);
-  for (const [topic, count] of [['wonen', 2], ['vermogen', 1], ['duurzaam', 1], ['all', 4]]) {
+  for (const [topic, count] of [['ondernemen', 2], ['wonen', 2], ['vermogen', 1], ['duurzaam', 1], ['all', 6]]) {
     p.filter(topic);
     const visible = p.articles.filter(a => !a.hidden);
     assert.equal(visible.length, count);
@@ -155,6 +157,8 @@ test('blog filters include the featured article, update counts and expose exactl
     assert.match(p.text('blog-filter-count'), new RegExp(`^${count} ${count === 1 ? 'artikel ·' : 'artikelen ·'}`));
     assert.equal(p.controls.filter(b => b.getAttribute('aria-pressed') === 'true').length, 1);
     assert.equal(p.controls.find(b => b.dataset.blogFilter === topic).getAttribute('aria-pressed'), 'true');
+    assert.equal(p.sections.find(s => s.dataset.blogSection === 'ondernemen').hidden, !['all', 'ondernemen'].includes(topic));
+    assert.equal(p.sections.find(s => s.dataset.blogSection === 'algemeen').hidden, topic === 'ondernemen');
   }
   assert.equal(p.text('blog-list-title'), 'Meer om over na te denken.');
 });

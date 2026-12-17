@@ -20,13 +20,13 @@ const TOPICS = {
       title: 'Breng werk en privé samen.',
       description: 'Lees hoe ondernemerschap, wisselend inkomen en woonplannen samenhangen. Breng je vragen en de benodigde gegevens voor een adviesgesprek in beeld.',
       primary: ['hypotheekadvies.html#onze-aanpak', 'Verken je hypotheek als ondernemer'],
-      secondary: ['voor-wie.html', 'Lees over ondernemen en privé'],
+      secondary: ['blog-hypotheek-als-ondernemer.html', 'Lees over je hypotheek als ondernemer'],
     },
     concreet: {
       title: 'Maak je ondernemersvraag concreet.',
       description: 'Gaat je vraag over wonen, je privébudget of geld voor later? Schrijf op wat je wilt begrijpen en bespreek welke begeleiding daarbij mogelijk is.',
       primary: ['contact.html#contactformulier', 'Bespreek je vraag'],
-      secondary: ['werkwijze.html', 'Bekijk onze aanpak'],
+      secondary: ['contact.html#documenten-ondernemers', 'Bekijk de documenten voor ondernemers'],
     },
   },
   vermogen: {
@@ -129,8 +129,9 @@ export function initializeBlogFilters(doc = document) {
   if (!controls) return;
   const buttons = [...controls.querySelectorAll('[data-blog-filter]')];
   const articles = [...doc.querySelectorAll('[data-blog-topic]')];
+  const sections = [...doc.querySelectorAll('[data-blog-section]')];
   if (!buttons.length || !articles.length) return;
-  const labels = { all: 'alle onderwerpen', wonen: 'wonen', vermogen: 'vermogen', duurzaam: 'duurzaam wonen' };
+  const labels = { all: 'alle onderwerpen', ondernemen: 'ondernemen', wonen: 'wonen', vermogen: 'vermogen', duurzaam: 'duurzaam wonen' };
 
   function select(topic) {
     if (!Object.hasOwn(labels, topic)) return;
@@ -140,6 +141,9 @@ export function initializeBlogFilters(doc = document) {
       if (!article.hidden) count += 1;
     }
     for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.blogFilter === topic));
+    for (const section of sections) {
+      section.hidden = section.dataset.blogSection === 'ondernemen' ? topic !== 'all' && topic !== 'ondernemen' : topic === 'ondernemen';
+    }
     doc.querySelector('#blog-filter-count').textContent = `${count} ${count === 1 ? 'artikel' : 'artikelen'} · ${labels[topic]}`;
     doc.querySelector('#blog-list-title').textContent = topic === 'all' ? 'Meer om over na te denken.' : `Artikelen over ${labels[topic]}.`;
   }

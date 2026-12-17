@@ -14,7 +14,9 @@ Voor de Kifid-vermelding vroeg de gebruiker expliciet om een fictieve aansluitin
 
 # Tekststijl — 3 december 2026
 
-De teksten spreken jonge ondernemers van 25 tot 40 jaar direct aan met je/jij. Dit geldt ook voor alle persoonlijke teamteksten: gebruik je, jij en jouw in plaats van u en uw. Ook starters, doorstromers en andere werkenden kunnen zich in de beschreven situaties herkennen. Gebruik korte zinnen, concrete woorden en één hoofdgedachte per alinea. Koppen noemen een herkenbare vraag of ambitie; knoppen benoemen de volgende stap.
+De teksten spreken jonge ondernemers van 25 tot 40 jaar direct aan met je/jij. Dit is onze hoofdpositionering; presenteer werkenden, starters en doorstromers niet als afzonderlijke hoofdgroepen. Dit geldt ook voor alle persoonlijke teamteksten: gebruik je, jij en jouw in plaats van u en uw. Gebruik korte zinnen, concrete woorden en een hoofdgedachte per alinea. Koppen noemen een herkenbare vraag of ambitie; knoppen benoemen de volgende stap.
+
+Gebruik sinds de feedback van 17 december 2026 ‘Diensten en tarieven’ en ‘Hoe gaan wij te werk?’ als paginanamen. Kennismaken is ‘op onze kosten’. De € 3.000 per hypotheekdossier zijn advies- en bemiddelingskosten. Laat steeds terugkomen dat we naar financieel verantwoord handelen kijken, naast wat haalbaar is. Zie [de uitgewerkte feedback en bronnen](entrepreneur-feedback.md).
 
 De homepage volgt deze volgorde:
 

@@ -9,7 +9,7 @@ const answers = {
   "contact": {
     "text": [
       "Je kunt ons bereiken via 06 4913 4208 of Contact@maasenhof.nl. Onze contacturen zijn maandag tot en met vrijdag van 09.00 tot 17.30 uur.",
-      "Een eerste kennismaking is gratis en vrijblijvend. Via de contactpagina kun je een vraag stellen of een kennismaking met voorkeursdatum en -tijd aanvragen."
+      "Een eerste kennismaking is op onze kosten en vrijblijvend. Via de contactpagina kun je een vraag stellen of een kennismaking met voorkeursdatum en -tijd aanvragen."
     ],
     "links": [
       [
@@ -20,7 +20,7 @@ const answers = {
   },
   "booking": {
     "text": [
-      "Vraag een gratis kennismaking aan op de contactpagina. Kies je voorkeursdatum en -tijd en vertel kort waarover je wilt spreken. Het gekozen moment is een aanvraag: wij nemen contact op om de afspraak te bevestigen. Wil je iets wijzigen of afzeggen, neem dan contact met ons op."
+      "Vraag een kennismaking op onze kosten aan op de contactpagina. Kies je voorkeursdatum en -tijd en vertel kort waarover je wilt spreken. Het gekozen moment is een aanvraag: wij nemen contact op om de afspraak te bevestigen. Wil je iets wijzigen of afzeggen, neem dan contact met ons op."
     ],
     "links": [
       [
@@ -35,7 +35,7 @@ const answers = {
   },
   "services": {
     "text": [
-      "Maas & Hof helpt je met hypotheekadvies, doorlopend beleggingsadvies en een afzonderlijke jaarlijkse financiële evaluatie. We verbinden je onderneming, privéleven, woning en vermogen. We richten ons in het bijzonder op jonge ondernemers van 25 tot 40 jaar. Een eerste kennismaking is gratis."
+      "Maas & Hof helpt je met hypotheekadvies en bemiddeling, doorlopend beleggingsadvies en een afzonderlijke jaarlijkse financiële evaluatie. We verbinden je onderneming, privéleven, woning en vermogen. We richten ons op jonge ondernemers van 25 tot 40 jaar. Een eerste kennismaking is op onze kosten."
     ],
     "links": [
       [
@@ -44,19 +44,19 @@ const answers = {
       ],
       [
         "tarieven.html",
-        "Bekijk onze tarieven"
+        "Bekijk diensten en tarieven"
       ]
     ]
   },
   "costs": {
     "text": [
-      "Kennismaken is gratis. Hypotheekadvies kost € 3.000 per dossier. Een afzonderlijke jaarlijkse financiële evaluatie kost € 350 per opdracht.",
+      "Het kennismakingsgesprek is op onze kosten. Hypotheekadvies en bemiddeling kosten € 3.000 per dossier. Een afzonderlijke jaarlijkse financiële evaluatie kost € 350 per opdracht.",
       "Doorlopend beleggingsadvies kost 1,0% per jaar over het belegde vermogen, geen percentage van je winst. We maken vooraf afspraken over de werkzaamheden, de totaalprijs, eventuele btw en afzonderlijke productkosten."
     ],
     "links": [
       [
         "tarieven.html#tarieven",
-        "Bekijk onze tarieven"
+        "Bekijk diensten en tarieven"
       ],
       [
         "tarieven.html#verdienmodel",
@@ -81,13 +81,13 @@ const answers = {
   },
   "mortgage": {
     "text": [
-      "Als ondernemer kan je inkomen wisselen. Jaaromzet is daarom niet hetzelfde als persoonlijk toetsinkomen. Voor een hypotheek worden onder meer je inkomenshistorie, verplichtingen, eigen geld en de voorwaarden van de geldverstrekker beoordeeld.",
-      "Begin met de tool Maximaal lenen en leg de uitkomst naast je werkelijke uitgaven. Wat je maximaal kunt lenen, is niet automatisch wat prettig of verantwoord is om te besteden."
+      "Als ondernemer kan je inkomen wisselen. Jaaromzet is daarom niet hetzelfde als persoonlijk toetsinkomen. Daarom worden onder meer je inkomenshistorie, de gezondheid van je bedrijf, verplichtingen en de voorwaarden van de geldverstrekker beoordeeld. Jaarrekeningen, belastingaangiften en recente cijfers kunnen daarvoor nodig zijn.",
+      "De tool Maximaal lenen is alleen een eerste indicatie en beoordeelt niet de bestendigheid van je ondernemersinkomen. Leg de uitkomst naast je werkelijke uitgaven en buffer. Wat je maximaal kunt lenen, is niet automatisch wat prettig of verantwoord is om te besteden."
     ],
     "links": [
       [
         "hypotheekadvies.html",
-        "Bekijk ons hypotheekadvies"
+        "Bekijk hypotheekadvies en bemiddeling"
       ],
       [
         "rekentools.html#hypotheek-berekenen",
@@ -97,7 +97,7 @@ const answers = {
   },
   "entrepreneur": {
     "text": [
-      "We hebben bijzondere aandacht voor jonge ondernemers van 25 tot 40 jaar. Je onderneming, privéleven en vermogen beïnvloeden elkaar. We brengen je inkomen, vaste lasten, buffer en plannen in samenhang in beeld, zodat keuzes passen bij je leven en financieel verantwoord blijven."
+      "Wij zijn er voor jonge ondernemers van 25 tot 40 jaar. Je onderneming, privéleven en vermogen beïnvloeden elkaar. We brengen je inkomen, vaste lasten, buffer en plannen in samenhang in beeld, zodat keuzes passen bij je leven en financieel verantwoord blijven."
     ],
     "links": [
       [
@@ -158,17 +158,11 @@ const answers = {
   },
   "preparation": {
     "text": [
-      "Een eerste gesprek begint bij je vraag, wensen en toekomstplannen. Noteer globaal je inkomsten, vaste lasten en gewenste buffer. Onderneem je, benoem dan ook hoe je bedrijf en privésituatie samenhangen. Een compleet dossier is nog niet nodig. Verstuur geen identiteitsbewijzen, rekeningnummers of financiële documenten via het openbare formulier of deze chat."
+      "Voor de kennismaking op onze kosten zijn je woonwensen, vragen, een globaal overzicht van inkomen, lasten en buffer en een toelichting op je onderneming genoeg. Later kunnen jaarrekeningen, aangiften inkomstenbelasting, een KvK-uittreksel en recente cijfers of een inkomensverklaring nodig zijn. De exacte lijst hangt af van je onderneming en de aanbieder. Stuur geen gevoelige stukken via de chat of het openbare formulier."
     ],
     "links": [
-      [
-        "werkwijze.html#samen-vooruit",
-        "Bereid je kennismaking voor"
-      ],
-      [
-        "contact.html#contactformulier",
-        "Vraag een kennismaking aan"
-      ]
+      ["contact.html#kennismaking-voorbereiden", "Voorbereiding voor de kennismaking"],
+      ["contact.html#documenten-ondernemers", "Documenten voor ondernemers"]
     ]
   },
   "partners": {
@@ -270,7 +264,7 @@ const answers = {
   },
   "journey": {
     "text": [
-      "Begin met oriënteren en een gratis kennismaking. Voor een betaalde vervolgstap leggen we de opdracht, werkzaamheden en kosten duidelijk vast. De customer journey laat per fase zien wat jij kunt voorbereiden, welke begeleiding je krijgt en welke afspraken nodig zijn."
+      "Begin met oriënteren en een kennismaking op onze kosten. Voor een betaalde vervolgstap leggen we de opdracht, werkzaamheden en kosten duidelijk vast. Op de pagina ‘Hoe gaan wij te werk?’ lees je per fase wat jij kunt voorbereiden, welke begeleiding je krijgt en welke afspraken nodig zijn."
     ],
     "links": [
       [
@@ -410,7 +404,7 @@ export function getChatAnswer(question) {
   if (/afspraak|voorkeurs|datum|tijdstip|tijd kiezen|verzetten|annuleren|kennismak/.test(q)) return answers.booking;
   if (/huisfonds|fondsaanbod|inschrijven|instappen|deelnemen|groen\s*(?:&|en)?\s*roozendaal/.test(q)) return answers.fund;
   if (/evaluat|jaarlijkse check|nazorg|jaargesprek/.test(q)) return answers.evaluation;
-  if (/meenemen|voorbereid|welke documenten|welke gegevens|jaarstukken|jaarcijfers/.test(q)) return answers.preparation;
+  if (/meenemen|voorbereid|documenten|stukkenlijst|welke gegevens|jaarstukken|jaarcijfers|kvk|inkomensverklaring/.test(q)) return answers.preparation;
   if (/financiele planning|diensten|producten|wat doen jullie|waarmee helpen|dienstverlening/.test(q)) return answers.services;
   if (/vergunning|afm|registr|vergelijkingskaart|status/.test(q)) return answers.status;
   if (/\basn.*(?:impact|aandelenfonds)|global dynamic duration|smart energy|global equities impact|\b(robeco|triodos)\b/.test(q)) return answers.selectedFunds;
@@ -426,7 +420,7 @@ export function getChatAnswer(question) {
   if (/beleg|vermogen|sparen|rendement|risico/.test(q)) return answers.investment;
   if (/ondernem|zzp|zakelijk|doelgroep/.test(q)) return answers.entrepreneur;
   if (/missie|visie|slogan|strategie|voor later/.test(q)) return answers.mission;
-  if (/journey|werkwijze|aanpak|stappen|traject/.test(q)) return answers.journey;
+  if (/journey|werkwijze|te werk|aanpak|stappen|traject/.test(q)) return answers.journey;
   if (/blog|artikel/.test(q)) return answers.blog;
   if (/contact|telefoon|bellen|bereikbaar|openingstijd|mail|gratis|vrijblijvend|medewerker|adviseur spreken/.test(q)) return answers.contact;
   if (/^(hoi|hallo|hey|goedemorgen|goedemiddag|goedenavond|bedankt|dank je)[!.\s]*$/.test(q)) return answers.welcome;

@@ -2,8 +2,8 @@ export const SITE_BASE = 'https://jorritroozendaal-dev.github.io/Maas-Hof/';
 const LABELS = {
   'over-ons.html': 'Over ons', 'voor-wie.html': 'Voor wie?', 'missie-visie-strategie.html': 'Missie en visie',
   'duurzaamheidsstrategie.html': 'Duurzaamheidsstrategie', 'team.html': 'Het team', 'diensten.html': 'Producten & diensten',
-  'tarieven.html': 'Tarieven', 'hypotheekadvies.html': 'Hypotheekadvies', 'beleggen.html': 'Beleggen en vermogen',
-  'partners.html': 'Partners', 'werkwijze.html': 'Onze aanpak', 'vergelijkingskaart.html': 'Vergelijkingskaart',
+  'tarieven.html': 'Diensten en tarieven', 'hypotheekadvies.html': 'Hypotheekadvies', 'beleggen.html': 'Beleggen en vermogen',
+  'partners.html': 'Partners', 'werkwijze.html': 'Hoe gaan wij te werk?', 'vergelijkingskaart.html': 'Vergelijkingskaart',
   'rekentools.html': 'Rekentools', 'blog.html': 'Blog',
   'contact.html': 'Contact', 'privacy.html': 'Privacy', 'veelgestelde-vragen.html': 'Veelgestelde vragen', 'klachten.html': 'Klachtenregeling',
 };
@@ -17,10 +17,10 @@ export function createPageSchema(name, { title, description, image, parent = nul
   const url = canonicalFor(name);
   const office = {
     '@type': 'Organization', '@id': SITE_BASE + '#organization', name: 'Maas & Hof', url: SITE_BASE,
-    description: 'Persoonlijk hypotheek- en beleggingsadvies voor jonge ondernemers.',
+    description: 'Hypotheekadvies, bemiddeling en beleggingsadvies voor jonge ondernemers van 25 tot 40 jaar, met aandacht voor financieel verantwoorde keuzes.',
     telephone: '+31649134208', email: 'Contact@maasenhof.nl',
     image: SITE_BASE + 'assets/team-maas-hof-groepsfoto.png',
-    knowsAbout: ['Hypotheekadvies', 'Beleggingsadvies', 'Jaarlijkse financiële evaluatie'],
+    knowsAbout: ['Hypotheekadvies en bemiddeling', 'Beleggingsadvies', 'Jaarlijkse financiële evaluatie'],
   };
   const site = { '@type': 'WebSite', '@id': SITE_BASE + '#website', name: 'Maas & Hof', url: SITE_BASE, inLanguage: 'nl-NL', publisher: { '@id': office['@id'] } };
   const page = {

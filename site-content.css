@@ -168,6 +168,23 @@ main p a:not(.button):hover,main li a:hover,.brand-promise a:hover{color:#426e55
 .investment-fund-grid p:not(.fund-provider):not(.fund-focus){font-size:16px;line-height:1.85}
 .investment-fund-grid .provider-source{align-self:flex-start;max-width:100%;margin-top:auto;padding-top:24px}
 .investment-benefits{margin-bottom:20px}
+.service-positioning{display:flex;align-items:center;justify-content:space-between;gap:12px 30px}
+.service-positioning>p{margin:0;font-size:13px;line-height:1.6}
+.service-slogan{flex-shrink:0;color:var(--green);font-family:var(--serif);font-size:18px;line-height:1.5}
+.entrepreneur-reasons{grid-template-columns:repeat(3,minmax(0,1fr))}
+.preparation-list{padding-left:22px;margin:18px 0 24px}
+.preparation-list li{padding-left:3px;margin:0 0 14px;line-height:1.8}
+.document-preparation-grid article>p{margin-top:20px}
+.document-preparation-grid{margin-bottom:26px}
+.document-sources{font-size:14px;line-height:1.8;margin-top:24px}
+.blog-entrepreneur-section{padding:32px;margin:0 0 48px;background:var(--cream);border:1px solid var(--line);border-radius:10px;scroll-margin-top:120px}
+.blog-entrepreneur-section>h2{font-size:clamp(29px,3.2vw,40px);margin-bottom:20px}
+.blog-entrepreneur-section>p:not(.eyebrow){max-width:900px;color:var(--muted);margin-bottom:28px;line-height:1.8}
+.blog-related-grid.blog-entrepreneur-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:28px}
+.blog-card .blog-card-media{height:180px;border-radius:6px;margin-bottom:24px;object-fit:cover}
+[data-blog-section][hidden]{display:none!important}
+@media(max-width:1000px){.entrepreneur-reasons{grid-template-columns:minmax(0,1fr)}.service-positioning{align-items:flex-start;flex-direction:column;gap:6px}.service-slogan{font-size:17px}}
+@media(max-width:700px){.blog-entrepreneur-section{padding:24px 18px}.blog-related-grid.blog-entrepreneur-grid{grid-template-columns:minmax(0,1fr)}.service-positioning>p{font-size:12px}.hero-actions .button{max-width:100%}.document-preparation-grid .preparation-list{padding-left:20px}}
 .investment-principles,.investment-partners{scroll-margin-top:120px}
 .investment-principles-grid p+p{margin-top:18px}
 .investment-partner-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}

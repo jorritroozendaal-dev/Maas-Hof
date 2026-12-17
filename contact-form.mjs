@@ -35,7 +35,7 @@ export function prepareContactRequest(values, now = new Date()) {
 }
 
 export function contactMessage(payload) {
-  const lines = [`Hallo Maas & Hof,`, '', payload.requestType === 'Afspraakaanvraag' ? 'Ik wil graag een gratis kennismaking aanvragen.' : 'Ik wil graag een vraag stellen.', '', `Naam: ${payload.name}`, `E-mailadres: ${payload.email}`, `Onderwerp: ${payload.topic}`];
+  const lines = [`Hallo Maas & Hof,`, '', payload.requestType === 'Afspraakaanvraag' ? 'Ik wil graag een kennismaking op jullie kosten aanvragen.' : 'Ik wil graag een vraag stellen.', '', `Naam: ${payload.name}`, `E-mailadres: ${payload.email}`, `Onderwerp: ${payload.topic}`];
   if (payload.preferredDate) lines.push(`Voorkeursdatum: ${payload.preferredDate}`, `Voorkeurtijd: ${payload.preferredTime} uur (Nederlandse tijd)`, 'Dit is een voorkeursmoment; ik ontvang graag jullie bevestiging.');
   if (payload.message) lines.push('', payload.message);
   lines.push('', 'Met vriendelijke groet,', payload.name);
