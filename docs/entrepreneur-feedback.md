@@ -1,6 +1,6 @@
 # Feedback en positionering voor jonge ondernemers — 17 december 2026
 
-De doelgroep is jonge ondernemers van 25 tot 40 jaar. Dit is de hoofdpositionering, geen aanvullende doelgroep naast werkenden, starters en doorstromers. De gedeelde contextbalk noemt deze doelgroep en financieel verantwoord advies. De slogan ‘Voor jou. Met jou. Voor later.’ staat op iedere pagina in de contextbalk en footer. De belangrijkste pagina-introducties verbinden ondernemen met privélasten, wonen en een buffer.
+De doelgroep is jonge ondernemers van 25 tot 40 jaar. Dit is de hoofdpositionering, geen aanvullende doelgroep naast werkenden, starters en doorstromers. De gedeelde contextbalk benadrukt financieel verantwoord advies naast je onderneming. Op later verzoek is de leeftijdsaanduiding uit deze balk verwijderd; de doelgroep blijft in de relevante pagina-inhoud benoemd. De slogan ‘Voor jou. Met jou. Voor later.’ staat op iedere pagina in de contextbalk en footer. De belangrijkste pagina-introducties verbinden ondernemen met privélasten, wonen en een buffer.
 
 ## Navigatie en diensten
 
