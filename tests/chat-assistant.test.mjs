@@ -65,6 +65,7 @@ test('curated questions cover the main website subjects and all links exist', ()
     'Hoe werkt de customer journey?', 'Hebben jullie een AFM vergunning?', 'Welke blogs zijn er?',
     'Hoe werkt box 3?', 'Wat is vermogensbelasting?', 'Hoe gaan jullie om met privacy?', 'Wat is de samenhang tussen hypotheek en vermogen?',
     'Waarom werken jullie met a.s.r.?', 'Waarom werken jullie met ASN Bank?',
+    'Wie zijn jullie beleggingspartners?',
     'Welke fondsen bieden jullie aan?', 'Wat is ASN Duurzaam Aandelenfonds?', 'Wat is Robeco Smart Energy?',
     'Wat is Robeco QI Global Dynamic Duration?', 'Wat is Triodos Global Equities Impact Fund?',
     'Hoe dien ik een klacht in?', 'Wat is jullie Kifid-aansluiting?',

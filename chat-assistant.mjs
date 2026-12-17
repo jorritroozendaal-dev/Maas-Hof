@@ -173,12 +173,16 @@ const answers = {
   },
   "partners": {
     "text": [
-      "Voor hypotheekadvies werken we met a.s.r. en ASN Bank. Op onze partnerpagina lees je waarom we deze aanbieders hebben gekozen en welke verduurzamingsmogelijkheden zij bieden. We bespreken ook de rol en kosten van andere betrokken partijen."
+      "Voor hypotheekadvies werken we met a.s.r. en ASN Bank. Onze beleggingspartners zijn ASN Impact Investors, Robeco en Triodos Investment Management. Op de partnerpagina lees je waarom we deze aanbieders hebben gekozen en welke vier fondsen we hebben geselecteerd. We bespreken ook de rol en kosten van andere betrokken partijen."
     ],
     "links": [
       [
         "partners.html#hypotheekaanbieders",
         "Bekijk onze hypotheekaanbieders"
+      ],
+      [
+        "partners.html#beleggingspartners",
+        "Maak kennis met onze beleggingspartners"
       ],
       [
         "tarieven.html#aanvullende-kosten",

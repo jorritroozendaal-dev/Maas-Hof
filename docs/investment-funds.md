@@ -25,3 +25,9 @@ Bij de technische broncontrole waren de volgende officiële aanbiederpagina's be
 [ASN Impact Investors](https://www.asnimpactinvestors.com/) gaf tijdens de controle time-outs. De link verwijst naar de hoofdpagina, zonder een onbevestigde product-URL toe te voegen. Het gebruikte aanbod en de formulering van de specifieke fondskenmerken zijn overgenomen uit de gebruikerstekst; er wordt geen volledige onafhankelijke controle van fondsdocumentatie geclaimd.
 
 De chatbot geeft bij vragen over deze selectie een korte verwijzing naar het fondsenoverzicht. Huisfonds, ASN Bank als hypotheekaanbieder en vragen om een persoonlijk koopadvies blijven afzonderlijk herkend. De rustige chatstart heeft geen extra knoppen gekregen.
+
+## Partneroverzicht en beleggingskeuzes
+
+`partners.html#beleggingspartners` toont de drie aanbieders achter de vier fondsen: ASN Impact Investors, Robeco (met twee fondsen) en Triodos Investment Management. Elke aanbiederkaart linkt naar de betreffende fondsblokken en naar de officiële aanbieder. De introductie, metadata en ankerknoppen van de partnerpagina behandelen zowel hypotheken als beleggen. De bestaande hypotheekaanbieders en hun voorwaarden blijven staan.
+
+`beleggen.html#beleggingskeuzes` werkt de vier thema's doel en horizon, kosten en spreiding, risico en geschiktheid, en duurzaamheidsvoorkeuren uit. Er staan concrete afwegingen voor ondernemers en links naar de tarieven, aanpak, duurzaamheidsstrategie en partnerpagina. Er zijn geen vaste bufferbedragen, rendementen, portefeuilleverdelingen of nieuwe productclaims toegevoegd. Het bestaande anker `#doel-en-horizon` blijft werken.

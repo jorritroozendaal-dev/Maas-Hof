@@ -168,6 +168,17 @@ main p a:not(.button):hover,main li a:hover,.brand-promise a:hover{color:#426e55
 .investment-fund-grid p:not(.fund-provider):not(.fund-focus){font-size:16px;line-height:1.85}
 .investment-fund-grid .provider-source{align-self:flex-start;max-width:100%;margin-top:auto;padding-top:24px}
 .investment-benefits{margin-bottom:20px}
+.investment-principles,.investment-partners{scroll-margin-top:120px}
+.investment-principles-grid p+p{margin-top:18px}
+.investment-partner-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.investment-partner-grid .investment-partner-card{display:flex;flex-direction:column;min-width:0;padding:clamp(24px,2.4vw,32px)}
+.investment-partner-grid h3{font-family:var(--serif);font-size:clamp(27px,2.5vw,33px);line-height:1.25;letter-spacing:-.025em;margin:0 0 24px;overflow-wrap:break-word}
+.investment-partner-grid p{line-height:1.85}
+.investment-partner-grid .partner-fund-links{list-style:none;padding:0;margin:20px 0 28px;display:grid;gap:12px}
+.investment-partner-grid .text-link{min-height:44px;max-width:100%;overflow-wrap:anywhere}
+.investment-partner-grid .provider-source{align-self:flex-start;margin-top:auto;padding-top:20px}
+.investment-partners>.criteria-grid+p{margin-top:26px}
+@media(max-width:1000px){.investment-partner-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:800px){.investment-fund-grid{grid-template-columns:minmax(0,1fr)}.investment-fund-grid .fund-focus{font-size:23px}}
 .complaint-steps{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:22px}
 .complaint-steps>li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:24px;padding:clamp(24px,3vw,38px);background:var(--cream);border:1px solid var(--line);border-radius:8px}
