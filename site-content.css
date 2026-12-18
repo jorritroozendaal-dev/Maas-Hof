@@ -187,7 +187,7 @@ main p a:not(.button):hover,main li a:hover,.brand-promise a:hover{color:#426e55
 @media(max-width:700px){.blog-entrepreneur-section{padding:24px 18px}.blog-related-grid.blog-entrepreneur-grid{grid-template-columns:minmax(0,1fr)}.service-positioning>p{font-size:12px}.hero-actions .button{max-width:100%}.document-preparation-grid .preparation-list{padding-left:20px}}
 .investment-principles,.investment-partners{scroll-margin-top:120px}
 .investment-principles-grid p+p{margin-top:18px}
-.investment-partner-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.investment-partner-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
 .investment-partner-grid .investment-partner-card{display:flex;flex-direction:column;min-width:0;padding:clamp(24px,2.4vw,32px)}
 .investment-partner-grid h3{font-family:var(--serif);font-size:clamp(27px,2.5vw,33px);line-height:1.25;letter-spacing:-.025em;margin:0 0 24px;overflow-wrap:break-word}
 .investment-partner-grid p{line-height:1.85}
@@ -196,6 +196,25 @@ main p a:not(.button):hover,main li a:hover,.brand-promise a:hover{color:#426e55
 .investment-partner-grid .provider-source{align-self:flex-start;margin-top:auto;padding-top:20px}
 .investment-partners>.criteria-grid+p{margin-top:26px}
 @media(max-width:1000px){.investment-partner-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Make the mission and vision the primary statements, with values in their own section. */
+.mission-statements{margin-block:36px 12px;scroll-margin-top:120px}
+.mission-vision-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.mission-statement{min-width:0;padding:clamp(28px,3.8vw,48px);background:#16463b;color:#fff;border-radius:10px}
+.mission-statement h2{color:#d8e6c6;font-family:var(--sans);font-size:18px;font-weight:700;line-height:1.5;letter-spacing:1.5px;text-transform:uppercase;margin:0 0 25px}
+.mission-statement blockquote{margin:0;padding:0;border:0}
+.mission-statement blockquote p{color:#fff;font-family:var(--serif);font-size:clamp(27px,2.7vw,36px);line-height:1.45;letter-spacing:-.02em;margin:0;overflow-wrap:break-word}
+.mission-statement strong{font-weight:700}
+.team-profile .team-story .team-qualification{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:10px 14px;margin:0 0 24px;background:#fff;border:1px solid #b9cdae;border-radius:6px;color:var(--green);font-size:14px;line-height:1.6}
+.team-qualification>span{color:var(--muted)}
+.team-qualification>strong{font-weight:700}
+.mission-values-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin:0;padding:0}
+.mission-values-list>div{min-width:0;padding:24px 20px;background:var(--cream);border-top:3px solid #9db58b;border-radius:6px}
+.mission-values-list dt{color:var(--green);font-size:18px;font-weight:700;line-height:1.5;margin:0 0 14px;overflow-wrap:break-word}
+.mission-values-list dd{color:var(--muted);font-size:16px;line-height:1.8;margin:0}
+@media(max-width:1100px){.mission-values-list{grid-template-columns:repeat(2,minmax(0,1fr))}.mission-values-list>div:last-child{grid-column:1/-1}}
+@media(max-width:800px){.mission-vision-grid{grid-template-columns:minmax(0,1fr);gap:20px}.mission-statement blockquote p{font-size:clamp(27px,5vw,33px)}}
+@media(max-width:600px){.mission-values-list{grid-template-columns:minmax(0,1fr)}.mission-values-list>div:last-child{grid-column:auto}.mission-statement{padding:28px 25px}.mission-statement h2{font-size:16px}.mission-statements{margin-top:24px}}
 @media(max-width:800px){.investment-fund-grid{grid-template-columns:minmax(0,1fr)}.investment-fund-grid .fund-focus{font-size:23px}}
 .complaint-steps{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:22px}
 .complaint-steps>li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:24px;padding:clamp(24px,3vw,38px);background:var(--cream);border:1px solid var(--line);border-radius:8px}

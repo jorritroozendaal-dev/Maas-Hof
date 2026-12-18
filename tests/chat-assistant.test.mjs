@@ -68,6 +68,8 @@ test('curated questions cover the main website subjects and all links exist', ()
     'Wie zijn jullie beleggingspartners?',
     'Welke fondsen bieden jullie aan?', 'Wat is ASN Duurzaam Aandelenfonds?', 'Wat is Robeco Smart Energy?',
     'Wat is Robeco QI Global Dynamic Duration?', 'Wat is Triodos Global Equities Impact Fund?',
+    'Is Triodos een partner?',
+    'Welke Wft-diploma’s hebben jullie?',
     'Hoe dien ik een klacht in?', 'Wat is jullie Kifid-aansluiting?',
   ]) {
     const answer = getChatAnswer(question);
@@ -124,6 +126,10 @@ test('selected fund information is separate from the house fund, mortgage partne
   }
   assert.equal(getChatAnswer('Wat is het Groen en Roozendaal fonds?').links[0][0],'beleggen.html#huisfonds');
   assert.equal(getChatAnswer('Waarom werken jullie met ASN Bank?').links[0][0],'partners.html#hypotheekaanbieders');
+  const provider = getChatAnswer('Is Triodos een samenwerkingspartner?');
+  assert.match(provider.text.join(' '), /geen samenwerkingspartner/);
+  assert.equal(provider.links[0][0], 'beleggen.html#fonds-triodos');
+  assert.doesNotMatch(getChatAnswer('Wie zijn jullie beleggingspartners?').text.join(' '), /Triodos/);
   for(const q of ['Welke fondsen raden jullie mij aan?','Moet ik Robeco Smart Energy kopen?','Moet ik Triodos Global Equities Impact Fund kopen?']) assert.match(getChatAnswer(q).text.join(' '),/geen persoonlijk/);
 });
 

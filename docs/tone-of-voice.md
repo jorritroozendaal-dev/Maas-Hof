@@ -8,7 +8,7 @@ Maas & Hof is volgens de laatste gebruikersinstructie een echt financieel advies
 
 De gebruiker heeft a.s.r. en ASN Bank aangeleverd als geselecteerde hypotheekaanbieders. Hun beschrijving staat op de partnerpagina. Neem alleen door de gebruiker aangeleverde samenwerkingen op; voeg geen andere banknamen of vergoedingsafspraken toe. Zie [hypotheekaanbieders en bronnen](mortgage-providers.md).
 
-De gebruiker heeft ook vier geselecteerde beleggingsfondsen en hun aanbieders aangeleverd: ASN Duurzaam Aandelenfonds, Robeco QI Global Dynamic Duration, Robeco Smart Energy en Triodos Global Equities Impact Fund. De twee nieuwe teksten vervangen de eerdere obligatie- en klimaatfondskaarten. De toelichting staat op de beleggingspagina. Verzin geen verdeling, aandelenklasse, productkosten of samenstelling van het huisfonds. Zie [de fondsselectie](investment-funds.md).
+De gebruiker heeft ook vier geselecteerde beleggingsfondsen en hun aanbieders aangeleverd: ASN Duurzaam Aandelenfonds, Robeco QI Global Dynamic Duration, Robeco Smart Energy en Triodos Global Equities Impact Fund. Alleen ASN Impact Investors en Robeco zijn beleggingspartners; Triodos is een fondsaanbieder waarvan een fonds is geselecteerd en mag niet als partner worden vermeld. De toelichting staat op de beleggingspagina. Verzin geen verdeling, aandelenklasse, productkosten of samenstelling van het huisfonds. Zie [de fondsselectie](investment-funds.md).
 
 Voor de Kifid-vermelding vroeg de gebruiker expliciet om een fictieve aansluiting. Die is op de klachtenpagina duidelijk als fictief voorbeeld gemarkeerd; DEMO-MH is geen officieel nummer. Behoud die zichtbare uitleg in alle verwijzingen en de chatbot. De klachtenprocedure volgt de gelezen Kifid-bronnen, zonder een echte registratie of wettelijke goedkeuring te suggereren. Zie [de klachtenregeling](complaints.md).
 
@@ -17,6 +17,8 @@ Voor de Kifid-vermelding vroeg de gebruiker expliciet om een fictieve aansluitin
 De teksten spreken jonge ondernemers van 25 tot 40 jaar direct aan met je/jij. Dit is onze hoofdpositionering; presenteer werkenden, starters en doorstromers niet als afzonderlijke hoofdgroepen. Dit geldt ook voor alle persoonlijke teamteksten: gebruik je, jij en jouw in plaats van u en uw. Gebruik korte zinnen, concrete woorden en een hoofdgedachte per alinea. Koppen noemen een herkenbare vraag of ambitie; knoppen benoemen de volgende stap.
 
 Gebruik sinds de feedback van 17 december 2026 ‘Diensten en tarieven’ en ‘Hoe gaan wij te werk?’ als paginanamen. Kennismaken is ‘op onze kosten’. De € 3.000 per hypotheekdossier zijn advies- en bemiddelingskosten. Laat steeds terugkomen dat we naar financieel verantwoord handelen kijken, naast wat haalbaar is. Zie [de uitgewerkte feedback en bronnen](entrepreneur-feedback.md).
+
+De teamleden worden op later verzoek zonder ‘startend’ aangeduid. De gebruiker bevestigde Wft Basis als behaald diploma voor het team; vermeld geen andere kwalificaties of ervaringsjaren. De nieuwe beleggingsvisie en vijf waarden zijn door de gebruiker aangeleverd. Missie en visie staan als duidelijke donkergroene statements, met de waarden apart. Zie [beleggingsvisie en teamcorrecties](brand-investment-team-updates.md).
 
 De homepage volgt deze volgorde:
 

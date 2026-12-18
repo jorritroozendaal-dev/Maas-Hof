@@ -167,7 +167,7 @@ const answers = {
   },
   "partners": {
     "text": [
-      "Voor hypotheekadvies werken we met a.s.r. en ASN Bank. Onze beleggingspartners zijn ASN Impact Investors, Robeco en Triodos Investment Management. Op de partnerpagina lees je waarom we deze aanbieders hebben gekozen en welke vier fondsen we hebben geselecteerd. We bespreken ook de rol en kosten van andere betrokken partijen."
+      "Voor hypotheekadvies werken we met a.s.r. en ASN Bank. Onze beleggingspartners zijn ASN Impact Investors en Robeco. Op de partnerpagina lees je waarom we met deze partijen samenwerken en welke fondsen we van hen hebben geselecteerd. We bespreken ook de rol en kosten van andere betrokken partijen."
     ],
     "links": [
       [
@@ -231,18 +231,18 @@ const answers = {
   },
   "sustainability": {
     "text": [
-      "Bij wonen kijken we naar energiezuinigheid, kosten en betaalbaarheid. Bij beleggen gaat het om je duurzame voorkeuren en om risico, spreiding en kosten. Een duurzaam label is geen garantie op rendement of een passend product."
+      "Bij wonen kijken we naar energiezuinigheid, kosten en betaalbaarheid. Bij beleggen betekent duurzaamheid voor ons ook investeren in toekomstbestendige bedrijven die zich kunnen aanpassen aan maatschappelijke, economische en technologische veranderingen. Je doelen, horizon en risico blijven leidend. Rendement is onzeker en je kunt verlies lijden."
     ],
     "links": [
       [
-        "duurzaamheidsstrategie.html",
+        "duurzaamheidsstrategie.html#bewuste-keuzes-bij-beleggen",
         "Lees onze duurzaamheidsstrategie"
       ]
     ]
   },
   "team": {
     "text": [
-      "Jorrit Roozendaal, Megan Breumelhof, Lars Groen en Wessel Stolk vormen het team achter Maas & Hof. Op de teampagina lees je ieders persoonlijke verhaal en kijk op financieel advies."
+      "Jorrit Roozendaal, Megan Breumelhof, Lars Groen en Wessel Stolk vormen het team achter Maas & Hof. Bij ieder teamlid staat het behaalde diploma Wft Basis vermeld. Op de teampagina lees je ieders persoonlijke verhaal en kijk op financieel advies."
     ],
     "links": [
       [
@@ -368,6 +368,15 @@ const answers = {
       ["klachten.html#kifid", "Voorwaarden en termijnen van Kifid"]
     ]
   },
+  "triodosFundProvider": {
+    "text": [
+      "Triodos is geen samenwerkingspartner van Maas & Hof. We hebben het Triodos Global Equities Impact Fund wel opgenomen in onze fondsselectie. Op de beleggingspagina lees je waarom dit fonds bij onze visie past."
+    ],
+    "links": [
+      ["beleggen.html#fonds-triodos", "Lees over het geselecteerde Triodos-fonds"],
+      ["partners.html#beleggingspartners", "Bekijk onze beleggingspartners"]
+    ]
+  },
   "selectedFunds": {
     "text": [
       "Op onze beleggingspagina lees je over vier geselecteerde fondsen: duurzame aandelen, wereldwijde staatsobligaties, de energietransitie en impactbeleggingen. We leggen uit waarom ze bij onze aanpak passen. Welke keuze voor jou geschikt is, hangt af van je persoonlijke situatie."
@@ -407,6 +416,7 @@ export function getChatAnswer(question) {
   if (/meenemen|voorbereid|documenten|stukkenlijst|welke gegevens|jaarstukken|jaarcijfers|kvk|inkomensverklaring/.test(q)) return answers.preparation;
   if (/financiele planning|diensten|producten|wat doen jullie|waarmee helpen|dienstverlening/.test(q)) return answers.services;
   if (/vergunning|afm|registr|vergelijkingskaart|status/.test(q)) return answers.status;
+  if (/\btriodos\b/.test(q) && /partner|samenwerk/.test(q)) return answers.triodosFundProvider;
   if (/\basn.*(?:impact|aandelenfonds)|global dynamic duration|smart energy|global equities impact|\b(robeco|triodos)\b/.test(q)) return answers.selectedFunds;
   if (/\ba\.?s\.?r\.?\b|\basn\b|hypotheekaanbieders?|partner|notaris|taxateur|samenwerking/.test(q)) return answers.partners;
   if (/rente|rentepercentage/.test(q)) return answers.rates;
@@ -415,7 +425,7 @@ export function getChatAnswer(question) {
   if (fees.test(q)) return answers.costs;
   if (/reken|tool|calculator|spaardoel/.test(q)) return answers.tools;
   if (/hypothe|woning|huis kopen|maandlast|lenen/.test(q)) return answers.mortgage;
-  if (/team|jorrit|megan|lars|wessel|wie zijn/.test(q)) return answers.team;
+  if (/team|jorrit|megan|lars|wessel|wie zijn|diploma|\bwft\b/.test(q)) return answers.team;
   if (/duurza|energ|groen/.test(q)) return answers.sustainability;
   if (/beleg|vermogen|sparen|rendement|risico/.test(q)) return answers.investment;
   if (/ondernem|zzp|zakelijk|doelgroep/.test(q)) return answers.entrepreneur;

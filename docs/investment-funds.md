@@ -1,6 +1,6 @@
 # Geselecteerde beleggingsfondsen
 
-De gebruiker heeft de vier onderstaande fondsen opgegeven als de fondsselectie en beleggingspartners van Maas & Hof, met volledige redactionele tekst over de motivatie. De tekst staat op `beleggen.html#beleggingsfondsen`. De introductie verwijst met een knop naar dit overzicht; de algemene partnerpagina verwijst er ook naar.
+De gebruiker heeft de vier onderstaande fondsen opgegeven als de fondsselectie van Maas & Hof, met volledige redactionele tekst over de motivatie. De beleggingspartners zijn ASN Impact Investors en Robeco. Triodos is volgens de latere verduidelijking geen partner: er is alleen een fonds van geselecteerd. De tekst staat op `beleggen.html#beleggingsfondsen`. De introductie verwijst met een knop naar dit overzicht; de algemene partnerpagina verwijst er ook naar.
 
 | Aanbieder volgens de gebruiker | Fonds |
 | --- | --- |
@@ -15,7 +15,7 @@ De bestaande beschrijving van het Groen & Roozendaal fonds en de bijbehorende vi
 
 ## Herkomst en aanbiederlinks
 
-De bron voor de selectie, samenwerkingsrelatie en fondsbeschrijvingen is de gebruiker. De opgegeven fondskenmerken zijn geen onafhankelijke geschiktheidsbeoordeling door de websitebouwer. Er zijn geen individuele productdocumenten of aandelenklassen door de gebruiker aangeleverd.
+De bron voor de selectie, bevestigde samenwerkingsrelaties en fondsbeschrijvingen is de gebruiker. Selectie van een fonds is geen bevestiging van een partnerschap met de aanbieder. De opgegeven fondskenmerken zijn geen onafhankelijke geschiktheidsbeoordeling door de websitebouwer. Er zijn geen individuele productdocumenten of aandelenklassen door de gebruiker aangeleverd.
 
 Bij de technische broncontrole waren de volgende officiële aanbiederpagina's bereikbaar:
 
@@ -28,6 +28,6 @@ De chatbot geeft bij vragen over deze selectie een korte verwijzing naar het fon
 
 ## Partneroverzicht en beleggingskeuzes
 
-`partners.html#beleggingspartners` toont de drie aanbieders achter de vier fondsen: ASN Impact Investors, Robeco (met twee fondsen) en Triodos Investment Management. Elke aanbiederkaart linkt naar de betreffende fondsblokken en naar de officiële aanbieder. De introductie, metadata en ankerknoppen van de partnerpagina behandelen zowel hypotheken als beleggen. De bestaande hypotheekaanbieders en hun voorwaarden blijven staan.
+`partners.html#beleggingspartners` toont twee beleggingspartners: ASN Impact Investors en Robeco (met twee fondsen). Hun drie fondslinks verwijzen naar de betreffende fondsblokken. Triodos staat niet op de partnerpagina, ook niet in de metadata, maar het geselecteerde Triodos-fonds blijft op de beleggingspagina. De chatbot maakt hetzelfde onderscheid. De bestaande hypotheekaanbieders en hun voorwaarden blijven staan.
 
 `beleggen.html#beleggingskeuzes` werkt de vier thema's doel en horizon, kosten en spreiding, risico en geschiktheid, en duurzaamheidsvoorkeuren uit. Er staan concrete afwegingen voor ondernemers en links naar de tarieven, aanpak, duurzaamheidsstrategie en partnerpagina. Er zijn geen vaste bufferbedragen, rendementen, portefeuilleverdelingen of nieuwe productclaims toegevoegd. Het bestaande anker `#doel-en-horizon` blijft werken.
