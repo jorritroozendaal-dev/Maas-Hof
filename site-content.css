@@ -205,6 +205,16 @@ main p a:not(.button):hover,main li a:hover,.brand-promise a:hover{color:#426e55
 .mission-statement blockquote{margin:0;padding:0;border:0}
 .mission-statement blockquote p{color:#fff;font-family:var(--serif);font-size:clamp(27px,2.7vw,36px);line-height:1.45;letter-spacing:-.02em;margin:0;overflow-wrap:break-word}
 .mission-statement strong{font-weight:700}
+.page-waarom-maas-hof .page-intro-copy>.why-intro-statement{font-family:var(--serif);font-size:clamp(23px,2.2vw,29px);line-height:1.4;color:var(--green);margin-top:22px}
+.why-values-grid>article{padding:clamp(25px,3vw,34px)}
+.why-values-grid>article:last-child{grid-column:1/-1}
+.why-values-grid h3{font-family:var(--serif);font-size:30px;line-height:1.25;margin:0 0 18px}
+.why-values-grid p{line-height:1.85;max-width:950px}
+.why-choice{padding:clamp(28px,4vw,48px);margin-block:20px 50px;border-radius:10px;background:var(--green);color:#fff}
+.why-choice h2{color:#fff;font-size:clamp(30px,3.5vw,44px);line-height:1.2;margin-bottom:26px}
+.why-choice>p{max-width:1000px;color:#e3edde;font-size:17px;line-height:1.85;margin-top:22px}
+.why-choice>.why-final-statement{font-family:var(--serif);font-size:clamp(26px,3vw,39px);line-height:1.4;color:#fff;font-weight:600;margin-top:32px}
+.why-choice .text-link{color:#fff;border-bottom-color:#b9c9b0}
 .team-profile .team-story .team-qualification{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:10px 14px;margin:0 0 24px;background:#fff;border:1px solid #b9cdae;border-radius:6px;color:var(--green);font-size:14px;line-height:1.6}
 .team-qualification>span{color:var(--muted)}
 .team-qualification>strong{font-weight:700}

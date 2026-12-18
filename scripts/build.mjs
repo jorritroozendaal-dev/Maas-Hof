@@ -19,7 +19,7 @@ for (const source of sources.values()) revision.update(source);
 for (const asset of assetContents) revision.update(asset);
 const version = revision.digest('hex').slice(0, 10);
 const unindexedPages = new Set(['intranet.html', 'budgetplanner.html']);
-const aboutPages = new Set(['over-ons.html', 'voor-wie.html', 'missie-visie-strategie.html', 'duurzaamheidsstrategie.html', 'team.html', 'klachten.html']);
+const aboutPages = new Set(['over-ons.html', 'waarom-maas-hof.html', 'voor-wie.html', 'missie-visie-strategie.html', 'duurzaamheidsstrategie.html', 'team.html', 'klachten.html']);
 const servicePages = new Set(['diensten.html', 'tarieven.html', 'hypotheekadvies.html', 'beleggen.html', 'partners.html', 'werkwijze.html', 'vergelijkingskaart.html']);
 for (const name of files) {
   const source = sources.get(name);

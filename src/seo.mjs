@@ -1,6 +1,6 @@
 export const SITE_BASE = 'https://jorritroozendaal-dev.github.io/Maas-Hof/';
 const LABELS = {
-  'over-ons.html': 'Over ons', 'voor-wie.html': 'Voor wie?', 'missie-visie-strategie.html': 'Missie en visie',
+  'over-ons.html': 'Over ons', 'waarom-maas-hof.html': 'Waarom Maas & Hof?', 'voor-wie.html': 'Voor wie?', 'missie-visie-strategie.html': 'Missie en visie',
   'duurzaamheidsstrategie.html': 'Duurzaamheidsstrategie', 'team.html': 'Het team', 'diensten.html': 'Producten & diensten',
   'tarieven.html': 'Diensten en tarieven', 'hypotheekadvies.html': 'Hypotheekadvies', 'beleggen.html': 'Beleggen en vermogen',
   'partners.html': 'Partners', 'werkwijze.html': 'Hoe gaan wij te werk?', 'vergelijkingskaart.html': 'Vergelijkingskaart',
@@ -24,7 +24,7 @@ export function createPageSchema(name, { title, description, image, parent = nul
   };
   const site = { '@type': 'WebSite', '@id': SITE_BASE + '#website', name: 'Maas & Hof', url: SITE_BASE, inLanguage: 'nl-NL', publisher: { '@id': office['@id'] } };
   const page = {
-    '@type': name === 'contact.html' ? 'ContactPage' : ['over-ons.html', 'team.html'].includes(name) ? 'AboutPage' : 'WebPage',
+    '@type': name === 'contact.html' ? 'ContactPage' : ['over-ons.html', 'waarom-maas-hof.html', 'team.html'].includes(name) ? 'AboutPage' : 'WebPage',
     '@id': url + '#webpage', url, name: title, description, inLanguage: 'nl-NL',
     isPartOf: { '@id': site['@id'] }, about: { '@id': office['@id'] },
   };

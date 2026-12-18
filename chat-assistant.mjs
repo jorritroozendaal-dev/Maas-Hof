@@ -368,6 +368,15 @@ const answers = {
       ["klachten.html#kifid", "Voorwaarden en termijnen van Kifid"]
     ]
   },
+  "whyMaasHof": {
+    "text": [
+      "Bij Maas & Hof vormen jouw persoonlijke doelen het uitgangspunt. We willen financiële keuzes begrijpelijk maken en kijken naar wat nu en op lange termijn bij je past. Op ‘Waarom Maas & Hof?’ lees je over onze vijf waarden, persoonlijke betrokkenheid en bewuste keuzes in samenwerkingen."
+    ],
+    "links": [
+      ["waarom-maas-hof.html", "Waarom kiezen voor Maas & Hof?"],
+      ["werkwijze.html", "Zo gaan wij te werk"]
+    ]
+  },
   "triodosFundProvider": {
     "text": [
       "Triodos is geen samenwerkingspartner van Maas & Hof. We hebben het Triodos Global Equities Impact Fund wel opgenomen in onze fondsselectie. Op de beleggingspagina lees je waarom dit fonds bij onze visie past."
@@ -425,6 +434,7 @@ export function getChatAnswer(question) {
   if (fees.test(q)) return answers.costs;
   if (/reken|tool|calculator|spaardoel/.test(q)) return answers.tools;
   if (/hypothe|woning|huis kopen|maandlast|lenen/.test(q)) return answers.mortgage;
+  if (/waarom.*(?:maas\s*(?:&|en)?\s*hof|voor jullie kiezen)|wat maakt jullie/.test(q)) return answers.whyMaasHof;
   if (/team|jorrit|megan|lars|wessel|wie zijn|diploma|\bwft\b/.test(q)) return answers.team;
   if (/duurza|energ|groen/.test(q)) return answers.sustainability;
   if (/beleg|vermogen|sparen|rendement|risico/.test(q)) return answers.investment;

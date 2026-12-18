@@ -70,6 +70,7 @@ test('curated questions cover the main website subjects and all links exist', ()
     'Wat is Robeco QI Global Dynamic Duration?', 'Wat is Triodos Global Equities Impact Fund?',
     'Is Triodos een partner?',
     'Welke Wft-diploma’s hebben jullie?',
+    'Waarom Maas & Hof?', 'Waarom zou ik voor jullie kiezen?',
     'Hoe dien ik een klacht in?', 'Wat is jullie Kifid-aansluiting?',
   ]) {
     const answer = getChatAnswer(question);
